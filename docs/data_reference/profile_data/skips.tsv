@@ -1,0 +1,402 @@
+table	reason
+cust_decode_cbbid	Restricted identity decode. Do not join or profile.
+ethnicity_tables	Sensitive ethnicity, religion, or language attribute. Do not use as a feature.
+language_tables	Sensitive ethnicity, religion, or language attribute. Do not use as a feature.
+preferred_store_proxy	Restricted geography or preferred-store proxy. No values were profiled.
+religion_tables	Sensitive ethnicity, religion, or language attribute. Do not use as a feature.
+wmt-ecomm-analytics.ecomm_traffic.ecomm_session_daily_summary	No eligible live binding verified; metadata denied
+wmt-ecommerce-operations.gpa_wplus_stg.v_message_metadata_cp_adhoc	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-marketing-analytics-prod.RPT_CRM_TARGET.crm_campaign_performance_overall	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-marketing-gcia-prod.cai_core_tables.csol_v4_online	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-marketing-gcia-prod.cai_core_tables.csol_v4_store	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-mnm-core-intel.cds_core.crm_activity	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-mnm-core-intel.cds_core.message_meta_data1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_category_map_v1	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_category_map_v2	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_department_category_v3	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_exposure_daily_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_exposure_monthly_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_llm_labels_draft_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_sends_v1	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_sends_v2	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_sends_v3	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_sends_v4	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_sends_v5	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_sends_v6	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_text_labels_v2	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_text_labels_v3	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.category_hierarchy_v2	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.category_id_map_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_features_level_1.customer_day_rows_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_features_level_1.customer_day_rows_v2	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_features_level_1.customer_demographics_columns_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.customer_demographics_v1	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_features_level_1.customer_geo_keys_v1	Restricted geography or preferred-store proxy. No values were profiled.
+wmt-rev-cdi-prod.campaign_features_level_1.customer_geo_keys_v2	Restricted geography or preferred-store proxy. No values were profiled.
+wmt-rev-cdi-prod.campaign_features_level_1.customer_geo_keys_v3	Restricted geography or preferred-store proxy. No values were profiled.
+wmt-rev-cdi-prod.campaign_features_level_1.customer_geo_keys_v4	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.customer_id_map_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_features_level_1.customer_journey_pool_membership_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.customer_level_cutoffs_v2	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_activity_with_health_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_browsing_v5	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_category_activity_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_category_activity_v2	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_order_days_v3	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_order_days_v4	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_trips_v2	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.department_super_department_map_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.department_super_department_map_v2	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.item_attributes_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.item_category_map_v3	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.item_price_state_weekly_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.item_regular_price_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.message_to_category_v2	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.message_to_department_v2	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.message_types_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.message_types_v2	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.message_types_v3	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.monthly_customer_spend_by_business_unit_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.persona_percentile_grid_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.push_optin_email_customer_map_v1	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_features_level_1.sample_bucket_register_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.sampling_days_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.sampling_days_v2	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.sampling_days_v3	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_1.sampling_days_v4	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_1.untyped_message_items_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_2.brand_price_position_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_labels_v2	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_match_features_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_crep03_d90_v2	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_p1_day_v2	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_p2_credit_v2	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_p3_send_v2	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_p4_band_v2	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_v2	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_text_customer_features_v3	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_features_level_2.category_transition_shares_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_data_store_history_v2	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_features_level_2.customer_data_store_joined_v1	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_features_level_2.customer_data_store_joined_v2	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_features_level_2.customer_data_store_scores_v1	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_features_level_2.customer_data_store_store_v2	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_features_level_2.customer_item_profile_receiver_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_calendar_season_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_campaign_context_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_category_affinity_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_deals_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_fit_statistics_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_journey_behavior_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_last_year_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_membership_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_monthly_matrix_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_monthly_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_past_response_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_payment_household_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_purchase_history_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_send_fatigue_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_svd_basis_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_line_summary_rich_v1	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_features_level_2.customer_line_summary_rich_v2	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_features_level_2.customer_line_summary_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_features_level_2.customer_own_item_history_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_persona_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_returns_cancels_v2	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_features_level_2.customer_returns_cancels_v3	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_features_level_2.customer_spend_history_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.customer_spend_levels_v2	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_features_level_2.department_transition_shares_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_deal_share_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_popularity_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_price_position_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_brand_kind_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_brand_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_by_customer_group_brand_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_by_customer_group_category_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_by_customer_group_department_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_by_customer_group_price_tier_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_by_customer_group_super_department_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_category_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_department_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_fineline_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_item_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_keys_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_price_tier_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_subcategory_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_super_department_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_repeat_buy_rate_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.item_weekly_price_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_features_level_2.spend_same_period_last_year_v1	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_features_level_2.spend_same_period_last_year_v2	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_features_level_2.super_department_transition_shares_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_labels.campaign_credit_labels_health_free_v4	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_labels.campaign_credit_labels_v2	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_labels.campaign_credited_order_dollars_as_of_cut_v3	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_labels.campaign_credited_order_dollars_as_of_cut_v4	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_labels.campaign_credited_order_dollars_full_horizon_v3	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_labels.campaign_credited_order_dollars_full_horizon_v4	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_labels.campaign_credited_order_dollars_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_labels.campaign_labels_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_labels.campaign_outcomes_v1	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_labels.campaign_outcomes_v2	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_labels.campaign_outcomes_v3	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_labels.campaign_outcomes_v4	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_labels.campaign_outcomes_v5	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_labels.campaign_outcomes_v6	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_labels.customer_day_outcomes_v1	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_labels.customer_day_outcomes_v2	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_labels.customer_day_outcomes_v3	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_labels.msg_types_v3	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_labels.outcomes_union_v1	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_labels.outcomes_union_v2	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_raw.campaign_send_history_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.campaign_send_history_v2	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.campaign_send_history_v3	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.campaign_send_history_v4	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_raw.campaign_send_history_v5	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_raw.campaign_setup_text_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_raw.crm_activity_daily_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_activity_slim_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_campaign_daily_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_campaign_groups_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_campaign_groups_window_b_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_campaign_name_types_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_campaign_types_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_campaigns_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_eligibility_flags_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_engagement_daily_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_message_campaign_bridge_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_message_campaign_bridge_window_b_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_message_campaign_names_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_message_campaign_names_window_b_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_message_campaign_types_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_message_days_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_messages_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_order_campaign_map_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_planning_events_daily_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_program_windows_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_push_attempts_daily_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_push_preferences_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_responders_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_sends_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_sends_with_window_v1	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_raw.crm_sent_customer_totals_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_trigger_events_daily_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_unsubscribes_daily_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_visit_campaign_aggregate_20261115_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.crm_visit_campaign_map_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.customer_track_snapshot_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.geo_bls_laus_county_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.geo_cdc_places_zcta_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.geo_census_zcta_county_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.geo_comp_refresh_zcta_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.geo_fema_declarations_v1	Static candidate has a customer or identity-like field; no rows read
+wmt-rev-cdi-prod.campaign_raw.geo_fema_nri_zcta_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.geo_food_access_zcta_v1	Static candidate has a customer or identity-like field; no rows read
+wmt-rev-cdi-prod.campaign_raw.geo_g1_columns_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.geo_g1_zcta_v1	Static candidate has a customer or identity-like field; no rows read
+wmt-rev-cdi-prod.campaign_raw.geo_g4_month_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.geo_input_manifest_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.geo_irs_soi_zip_v1	Static candidate has a customer or identity-like field; no rows read
+wmt-rev-cdi-prod.campaign_raw.geo_noaa_normals_zip_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.geo_store_comp_zcta_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.geo_store_points_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.geo_store_zip_map_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.geo_usda_ruca_zip_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.geo_zbp_zip_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.item_dimension_round2_copy_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.item_dimension_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.item_dimension_with_health_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.item_dimension_with_health_v2	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.online_fulfilment_lines_health_free_v1	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_raw.online_fulfilment_lines_universe_v0	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.online_fulfilment_lines_universe_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_raw.online_fulfilment_lines_with_health_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.online_order_lines_full_universe_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_raw.online_order_lines_health_free_v1	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_raw.online_order_lines_universe_v0	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.online_order_lines_universe_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_raw.online_order_lines_with_health_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.online_order_lines_with_health_v2	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_raw.order_line_price_delivery_v1	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_raw.order_line_price_delivery_v2	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_b20_64_v1	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_health_delta_v1	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_health_free_customer_rows_v1	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_health_free_item_pool_v1	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_health_free_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_older_with_health_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_rich_v1	No verified and bounded recent date partition
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_with_health_v1	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_groups_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_match_best_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_match_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_matches_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_profile_v1	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_receivers_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_windows_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaigns_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaigns_v2	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_raw.segment_r_segment_exports_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.segment_r_segment_facets_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.segment_r_segments_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_raw.site_sessions_signed_in_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_raw.store_order_lines_full_universe_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_raw.store_order_lines_health_free_v1	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_raw.store_order_lines_universe_v0	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.store_order_lines_universe_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_raw.store_order_lines_with_health_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.campaign_raw.store_order_lines_with_health_v2	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.campaign_raw.tender_types_top10_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.campaign_training.campaign_response_training_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_training.campaign_response_training_v2	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_training.campaign_send_rows_v1	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_training.campaign_send_rows_v2	No eligible live binding verified; Not listed in current metadata
+wmt-rev-cdi-prod.campaign_training.customer_level_population_v1	Guarded job refused or unavailable (including the 10 GB profile cap)
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_activity_day_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_crm_eng_day_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_crm_message_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_cust_order_days_v3	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_cust_sbu_month_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_day_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_dim_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_elig_flags_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_exposure_day_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_exposure_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_groups_new_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_groups_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_llm_labels_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_match_features_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_message_bridge_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_message_name_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_message_type_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_message_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_name_type_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_predicted_day_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_push_attempt_day_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_push_pref_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_response_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_send_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_sent_customer_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_slim_bridge_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_slim_message_name_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_track_snap_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_trigger_day_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_types_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_unsub_day_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_windows_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_anchor_calendar_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_anchor_calendar_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_anchor_calendar_v3	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_hier_map_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_hier_map_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_msg_type_labels_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_msg_type_labels_v2	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_order_dollars_fullhorizon_v3	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_order_dollars_fullhorizon_v4	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_order_dollars_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_send_mapstatus_c0831_v3	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_send_spine_c0831_v3	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_send_spine_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_send_spine_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_text_labels_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_text_labels_v3	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_daily_cust_browse_v4	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_daily_cust_node_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_daily_cust_trips_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_dim_item_omni_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_dim_item_omni_v1r2_copy	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_dim_item_omni_withhealth_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_dim_item_omni_withhealth_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_cds_ext_history_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_cds_ext_scores_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_cds_ext_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_cds_ext_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_l0_rich_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_l0_rich_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_scply_p1_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_hier_canon_idmap_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_hier_canon_item_map_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_hier_canon_item_map_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_hier_canon_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_item_week_price_pool_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_coim_price_dlvr_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_coim_price_dlvr_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_fulfil_v0	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_fulfil_withhealth_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_lines_ext2y_norx_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_lines_ext2y_older_withhealth_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_lines_ext2y_withhealth_v1	No safe value read: banned, external, or unresolved view lineage
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_online_lines_v0	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_online_lines_withhealth_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_rich_lines_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_store_lines_v0	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_store_lines_withhealth_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_tender_top10_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_labels_semilong_anchor_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_labels_semilong_anchor_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_labels_semilong_p1_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_labels_semilong_p1_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_labels_semilong_p1_v3	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_optin_email_cuid_c0831_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_p5_daily_wh_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_p5_level_cutoffs_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_p5_levels_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_p5_pop_by_start_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_push_optin_daily_c0831_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_sample_register_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_spine_anchor_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_spine_anchor_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_store_format_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_untyped_msg_items_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.crm_order_cmpgn_map_session_copy_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.crm_visit_cmpgn_map_session_slim_copy_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.segment_campaign_match_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.segmentr_segment_exports_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.segmentr_segment_facets_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.segmentr_segments_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.segr_campaign_info_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_campaign.segx_campaign_group_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.segx_campaign_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.segx_campaign_window_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.segx_receiver_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_campaign.visit_cmpgn_agg_20261115_copy_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_labels_norx_v4	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_labels_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2_crep03_d90	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2_p1_day	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2_p2_credit	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2_p3_send	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2_p4_band	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_text_cust_v3	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_f37_demog_columns_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_f37_demog_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_bls_laus_county_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_cdc_places_zcta_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_census_zcta_county_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_comp_refresh_zcta_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_cust_keys_v1	Restricted geography or preferred-store proxy. No values were profiled.
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_cust_keys_v2	Restricted geography or preferred-store proxy. No values were profiled.
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_cust_keys_v3	Restricted geography or preferred-store proxy. No values were profiled.
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_fema_declarations_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_fema_nri_zcta_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_food_access_zcta_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_g1_columns_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_g1_zcta_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_g4_month_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_input_manifest_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_irs_soi_zip_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_noaa_normals_zip_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_store_comp_zcta_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_store_points_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_store_zip_map_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_usda_ruca_zip_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_zbp_zip_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_h05_x13s_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_idmap_precut_c0831_v1	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_l1_item_hier_v0	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_u_universe_v0	No supported verified native bucket and canonical customer ID; not on static-dimension allowlist
+wmt-rev-cdi-prod.persona_labeling_scratch.pctl_ref_v1	No eligible live binding verified; Unknown; not checked
+wmt-rev-cdi-prod.spark_hive_access_scratch.crm_activity_slim	No eligible live binding verified; Unknown; not checked

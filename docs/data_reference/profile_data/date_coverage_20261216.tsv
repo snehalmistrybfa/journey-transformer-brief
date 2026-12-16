@@ -1,0 +1,120 @@
+table	date_column	first	last	distinct_dates	rows_rounded	bucket_scope	job
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_department_category_v1	campaign_start	2025-11-04	2026-11-15	236	2400	all (no customer bucket)	cd3dcc27-58b2-42ff-9735-804c0ffafeb7
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_department_category_v2	campaign_start	2025-11-04	2026-11-15	236	2400	all (no customer bucket)	7f001f28-7738-4798-a445-ba6a355c6ab1
+wmt-rev-cdi-prod.campaign_features_level_1.customer_demographics_v1	source_snapshot_date	2025-01-31	2025-01-31	1	2053600	0-9	9790eeca-2f4d-4b0e-87da-9fe1a33f5420
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_activity_with_health_v1	visit_date	2025-03-01	2026-11-30	640	84699800	0-9	71a4909a-843a-40b9-95a6-580afb0042fe
+wmt-rev-cdi-prod.campaign_features_level_1.message_types_v1	first_send	2024-12-01	2026-10-18	659	9000	all (no customer bucket)	53f51c74-db44-4f93-9108-d7e4442f1489
+wmt-rev-cdi-prod.campaign_features_level_1.message_types_v2	first_send	2024-12-01	2026-10-18	659	9000	all (no customer bucket)	99c3c911-844f-4ab4-bbe6-b16b7dc1f759
+wmt-rev-cdi-prod.campaign_features_level_1.sampling_days_v1	anchor_date	2024-01-01	2026-12-26	225	200	all (no customer bucket)	aa21ca17-643e-4805-af67-0b30a26a2f03
+wmt-rev-cdi-prod.campaign_features_level_1.store_format_v1	known_at	2025-10-22	2025-10-22	1	4300	all (no customer bucket)	d67c3e3f-5cf1-4120-a92d-af87a4053f96
+wmt-rev-cdi-prod.campaign_features_level_1.untyped_message_items_v1	first_send	2024-12-01	2026-10-18	659	9000	all (no customer bucket)	5b6d1b2f-1940-4fe3-a601-c8c96a95d158
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_crep03_d90_v2	as_of	2026-08-31	2026-08-31	1	647600	0-9	5aa73881-3a04-436b-a8db-bc204aa3f505
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_p1_day_v2	as_of	2026-08-31	2026-08-31	1	669800	0-9	7c6ed867-0938-4325-bb32-3296241108ee
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_p2_credit_v2	as_of	2026-08-31	2026-08-31	1	729600	0-9	863c17fb-3640-4bd0-a739-1412e75cbfe1
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_p3_send_v2	source_end	2026-05-15	2026-05-15	1	928100	0-9	54405a83-8e7b-4b86-977e-bca5c88cae6a
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_p4_band_v2	load_date	2026-08-15	2026-08-15	1	707900	0-9	1d99e69a-3996-49be-8d27-05df2e794fdb
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_v2	as_of	2026-08-31	2026-08-31	1	2053600	0-9	d47282b9-18ce-4994-919f-c994aab1c916
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_text_customer_features_v3	window_end	2026-05-15	2026-05-15	1	696900	0-9	3981daad-87ac-4f80-9f18-ae86a099eff4
+wmt-rev-cdi-prod.campaign_features_level_2.customer_data_store_history_v2	cut_date	2026-05-31	2026-08-31	2	4107100	0-9	e774da6e-b705-4187-a1f3-229bf896c305
+wmt-rev-cdi-prod.campaign_features_level_2.customer_data_store_joined_v1	cut_date	2026-05-31	2026-08-31	2	4107100	0-9	1d2415ce-6d6d-43b3-a2c4-ca7d2c627010
+wmt-rev-cdi-prod.campaign_features_level_2.customer_data_store_scores_v1	cut_date	2026-05-31	2026-08-31	2	4107100	0-9	bbbfffd5-0950-45e9-be7e-5dc006c6d42f
+wmt-rev-cdi-prod.campaign_features_level_2.customer_line_summary_rich_v1	cut_date	2026-05-31	2026-08-31	2	3903100	0-9	10001b1e-311c-47cb-869f-dd40d3a409a8
+wmt-rev-cdi-prod.campaign_features_level_2.customer_line_summary_rich_v2	cut_date	2026-05-31	2026-08-31	2	3903100	0-9	13273bfc-1921-44f8-a0ac-3d9b54ff198c
+wmt-rev-cdi-prod.campaign_features_level_2.item_weekly_price_v1	week_start	2025-08-30	2026-11-28	66	51010400	all (no customer bucket)	032fde24-54d3-419e-b25e-8e56c86fe13b
+wmt-rev-cdi-prod.campaign_features_level_2.spend_same_period_last_year_v1	send_date	2024-12-01	2026-08-31	639	192725100	0-9	910f7729-4a30-48e1-b9a3-99a3f5c328df
+wmt-rev-cdi-prod.campaign_labels.campaign_credit_labels_health_free_v4	as_of	2026-08-31	2026-08-31	1	10071800	0-9	8c97e254-48d6-46c2-882b-3aa00ae6c8ce
+wmt-rev-cdi-prod.campaign_labels.campaign_outcomes_v1	send_date	2024-12-01	2026-10-18	687	109769300	0-9	80a54dc8-6eda-42b7-bd7a-ab51055db0e2
+wmt-rev-cdi-prod.campaign_labels.campaign_outcomes_v2	send_date	2024-12-01	2026-10-18	687	109969600	0-9	5ef0cbf6-5db1-4dad-86c9-45ae31e69a8c
+wmt-rev-cdi-prod.campaign_labels.campaign_outcomes_v3	send_date	2024-12-01	2026-08-31	639	193273600	0-9	2e55d101-269a-4895-aa5d-26e95cfd3aea
+wmt-rev-cdi-prod.campaign_labels.customer_day_outcomes_v1	send_date	2024-06-04	2026-12-26	196	53537200	0-9	e301ebf1-2961-4ec3-a41c-6c8757240c94
+wmt-rev-cdi-prod.campaign_labels.customer_day_outcomes_v2	send_date	2024-06-04	2026-12-26	196	53537200	0-9	913be879-63fc-4cee-8c8c-4bbf044ce905
+wmt-rev-cdi-prod.campaign_raw.crm_campaigns_v1	first_date	2025-01-01	2026-11-15	671	9600	all (no customer bucket)	1ff0a596-7751-4c63-95cc-169f6df09dec
+wmt-rev-cdi-prod.campaign_raw.crm_message_campaign_names_v1	first_send	2025-12-01	2026-05-15	165	2900	all (no customer bucket)	fbbad1d4-5c59-464b-be83-e4161ba63b8b
+wmt-rev-cdi-prod.campaign_raw.crm_program_windows_v1	send_start	2025-12-01	2025-12-01	1	0	all (no customer bucket)	57007a64-b3b1-4967-9f75-dc05905305d3
+wmt-rev-cdi-prod.campaign_raw.crm_sent_customer_totals_v1	first_send	2025-12-01	2026-05-15	166	141383000	all (no customer bucket)	9cb4a6ab-b671-4759-aeb3-9778887cc646
+wmt-rev-cdi-prod.campaign_raw.geo_comp_refresh_zcta_v1	last_opening_date	2022-01-14	2026-08-14	86	47500	all (no customer bucket)	86be904e-3202-4283-a917-9f515f31d197
+wmt-rev-cdi-prod.campaign_raw.geo_fema_declarations_v1	declaration_date	2023-01-09	2026-12-02	332	6800	all (no customer bucket)	41a4f5ee-22c5-4067-bb7a-774b90ca1e0f
+wmt-rev-cdi-prod.campaign_raw.geo_g1_zcta_v1	max_date_used	2026-06-30	2026-06-30	1	33800	all (no customer bucket)	65774520-fec1-4957-9e45-5e580d46b519
+wmt-rev-cdi-prod.campaign_raw.geo_g4_month_v1	month	2024-09-01	2026-08-01	24	644900	all (no customer bucket)	99ea38b2-7b6c-40fb-8032-0e78a2478a88
+wmt-rev-cdi-prod.campaign_raw.geo_store_points_v1	openstreetmap_timestamp	2007-10-20	2021-11-08	3704	57800	all (no customer bucket)	d644883b-b1f4-4624-80ca-5981fa5ad608
+wmt-rev-cdi-prod.campaign_raw.geo_store_zip_map_v1	snapshot_end_date	2026-07-31	2026-07-31	1	4600	all (no customer bucket)	fc9000d5-c30d-4e9f-8a5b-e2a2e3019e43
+wmt-rev-cdi-prod.campaign_raw.item_dimension_round2_copy_v1	built_date	2026-12-12	2026-12-12	1	12116900	all (no customer bucket)	a3f32ceb-1236-4044-9d40-753a98135ce9
+wmt-rev-cdi-prod.campaign_raw.item_dimension_v1	built_date	2026-12-12	2026-12-12	1	12116900	all (no customer bucket)	8c72e379-d6f4-46d0-9cf1-e65c88086e68
+wmt-rev-cdi-prod.campaign_raw.item_dimension_with_health_v1	built_date	2026-12-12	2026-12-12	1	12407500	all (no customer bucket)	9ddcded1-87b7-45e3-b04e-7ed82f354c38
+wmt-rev-cdi-prod.campaign_raw.item_dimension_with_health_v2	built_date	2026-12-12	2026-12-12	1	14626200	all (no customer bucket)	d765aaf0-aa2a-48b3-996a-56860261deff
+wmt-rev-cdi-prod.campaign_raw.online_fulfilment_lines_universe_v0	visit_date	2025-09-01	2026-11-30	456	83755700	0-9	6506f4f9-b9b1-47ef-8789-8d614c0bb9e7
+wmt-rev-cdi-prod.campaign_raw.online_fulfilment_lines_with_health_v1	visit_date	2025-09-01	2026-11-30	456	83755700	0-9	29102e98-5bdb-422e-b649-8551188abe79
+wmt-rev-cdi-prod.campaign_raw.online_order_lines_universe_v0	visit_date	2025-09-01	2026-11-30	456	184655000	0-9	29902449-5199-4fdd-9eaf-7e4a15c102f3
+wmt-rev-cdi-prod.campaign_raw.online_order_lines_with_health_v1	visit_date	2025-09-01	2026-11-30	456	185177800	0-9	51a6d921-b1b5-453b-9267-3beb04557440
+wmt-rev-cdi-prod.campaign_raw.order_line_price_delivery_v1	cut_date	2026-05-31	2026-08-31	2	20983100	0-9	72181e4a-34c6-443a-aab3-f95c51497fb4
+wmt-rev-cdi-prod.campaign_raw.order_line_price_delivery_v2	cut_date	2026-05-31	2026-08-31	2	20983100	0-9	0f5fbc9f-7989-4a4b-a548-15f630bdd66f
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_health_free_v1	visit_date	2024-06-01	2026-08-31	822	1324011500	0-9	ce1d0859-b975-4811-8745-dc1d4c1baa40
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_older_with_health_v1	visit_date	2024-06-01	2025-08-31	457	18081400	0-9	55f66aa2-96b7-4b29-bb96-8e2798b99dbd
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_rich_v1	cut_date	2026-05-31	2026-08-31	2	1055514700	0-9	57cdcf4b-97d1-4c44-9c09-700a20d9f545
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_groups_v1	built_at	2026-11-19	2026-11-19	1	3500	all (no customer bucket)	ffbee602-beb7-4c06-81a3-e6c072c923e8
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_match_v1	campaign_start	2025-11-04	2026-11-23	243	1700	all (no customer bucket)	16c5d76b-6157-4f26-95cf-c5c4444e4478
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_matches_v1	campaign_start	2025-11-04	2026-11-23	243	900	all (no customer bucket)	dd672f54-3995-4a90-873d-7c4f0e6c1f9d
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_receivers_v1	first_send_dt	2025-12-01	2026-11-17	318	4130160200	all (no customer bucket)	63b39e5a-0fc9-4d29-bbc3-d2c9e6010364
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_windows_v1	first_send_date	2025-11-16	2026-11-16	245	900	all (no customer bucket)	48d91ab7-e9cf-4500-8232-660a3b2b9e63
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaigns_v1	campaign_start	2025-11-04	2026-11-23	243	900	all (no customer bucket)	d7a69cc3-601b-4c3c-a293-29f81be4837a
+wmt-rev-cdi-prod.campaign_raw.segment_r_segments_v1	created_date	2025-11-19	2026-11-18	257	1800	all (no customer bucket)	5b0f0c2b-cb73-4166-aed9-74eb754948d9
+wmt-rev-cdi-prod.campaign_raw.store_order_lines_universe_v0	visit_date	2025-09-01	2026-11-30	456	583046300	0-9	dcfb3920-1fca-47c7-98cb-9037c093f258
+wmt-rev-cdi-prod.campaign_raw.store_order_lines_with_health_v1	visit_date	2025-09-01	2026-11-30	456	585509300	0-9	a9368d7a-8d4b-4e26-ad84-d04e125d2a68
+wmt-mnm-core-intel.cds_core.message_meta_data1	wf_start_dt	2020-04-25	2026-06-06	2117	81600	all (no customer bucket)	eac0194d-e474-4bc2-9451-b4f8780f7cd2
+wmt-ecommerce-operations.gpa_wplus_stg.v_message_metadata_cp_adhoc	wf_start_dt	2020-04-25	2026-11-16	2269	86700	all (no customer bucket)	67b57a93-9ba6-4a6c-b9a7-d58858316811
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_dim_v1	first_date	2025-01-01	2026-11-15	671	9600	all (no customer bucket)	7f804429-acb4-453e-acdd-b4ec96617b3a
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_message_name_v1	first_send	2025-12-01	2026-05-15	165	2900	all (no customer bucket)	5799dff4-ac8a-4657-ac5e-45df9649670e
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_message_type_v1	first_send	2025-12-01	2026-05-15	165	2900	all (no customer bucket)	4fb9f95e-3f4a-4146-aee0-95a583b454d2
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_message_v1	first_send	2025-12-01	2026-05-15	165	2900	all (no customer bucket)	365927a8-53d5-4cf7-898e-43cd3fdd4e96
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_sent_customer_v1	first_send	2025-12-01	2026-05-15	166	141383000	all (no customer bucket)	dd0aabd4-ad04-410d-a953-c2958f92c0c3
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_slim_message_name_v1	send_month	2026-06-01	2026-11-01	6	7600	all (no customer bucket)	2ed23feb-28f4-47f5-95b0-7de513656310
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_windows_v1	send_start	2025-12-01	2025-12-01	1	0	all (no customer bucket)	d6ed8de5-369a-44f9-807c-54c57599e6c1
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_anchor_calendar_v1	anchor_date	2024-01-01	2026-12-26	225	200	all (no customer bucket)	f1d4a241-5ff4-4d1e-9a9c-d307ba677739
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_hier_map_v1	campaign_start	2025-11-04	2026-11-15	236	2400	all (no customer bucket)	b5ad38ec-a56a-4c5a-9851-338fe753668b
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_hier_map_v2	campaign_start	2025-11-04	2026-11-15	236	2400	all (no customer bucket)	7e7598f9-6da5-4221-9521-10e4a1211769
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_msg_type_labels_v1	first_send	2024-12-01	2026-10-18	659	9000	all (no customer bucket)	674a5bb9-cdfe-45d7-9a89-3d09761e0cd0
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_msg_type_labels_v2	first_send	2024-12-01	2026-10-18	659	9000	all (no customer bucket)	b6076e09-46e6-43b5-a3d6-399fc0c94daa
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_send_mapstatus_c0831_v3	cut_date	2026-08-31	2026-08-31	1	2135700	0-9	c4261e7d-a25f-4c71-a753-71f964a1f016
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_dim_item_omni_v1	built_dt	2026-12-12	2026-12-12	1	12116900	all (no customer bucket)	373adffe-14fb-4be6-a18b-acefb0ec0b22
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_dim_item_omni_v1r2_copy	built_dt	2026-12-12	2026-12-12	1	12116900	all (no customer bucket)	a32d0878-ddaf-4d22-bb4c-9b2cc8d04c49
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_dim_item_omni_withhealth_v1	built_dt	2026-12-12	2026-12-12	1	12407500	all (no customer bucket)	dec73e4f-33c7-4cad-8064-668eadbac3cb
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_dim_item_omni_withhealth_v2	built_dt	2026-12-12	2026-12-12	1	14626200	all (no customer bucket)	c7d09af6-e127-41a5-8758-cd690b38ff49
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_cds_ext_history_v2	cut_date	2026-05-31	2026-08-31	2	4107100	0-9	8c5d0e9d-5771-4da0-84ee-16f3ded841a6
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_cds_ext_scores_v1	cut_date	2026-05-31	2026-08-31	2	4107100	0-9	da69645e-5610-47b2-be36-15745fb48471
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_cds_ext_v1	cut_date	2026-05-31	2026-08-31	2	4107100	0-9	b82e7bb3-cbf9-44c0-919d-cd6c8c2acaf0
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_l0_rich_v1	cut_date	2026-05-31	2026-08-31	2	3903100	0-9	9665676f-742a-4b3d-aa75-979fb2ae9efd
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_l0_rich_v2	cut_date	2026-05-31	2026-08-31	2	3903100	0-9	da35d476-3818-4503-9e7a-0db3b2b64f87
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_scply_p1_v1	row_date	2024-12-01	2026-08-31	639	192725100	0-9	83ef9203-d3a2-41d6-b663-c35fdb0c006e
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_coim_price_dlvr_v1	cut_dt	2026-05-31	2026-08-31	2	20983100	0-9	f7234333-bea0-46fc-84cc-262699ec8925
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_coim_price_dlvr_v2	cut_dt	2026-05-31	2026-08-31	2	20983100	0-9	4ef0256c-9518-4cee-b03c-5db88018fc55
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_rich_lines_v1	cut_date	2026-05-31	2026-08-31	2	1055514700	0-9	ed705380-4759-46e5-b1a6-a2d36e190eed
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_labels_semilong_anchor_v1	row_date	2024-06-04	2026-12-26	196	53537200	0-9	83b1c800-3a35-41e7-9404-bb76b421e87a
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_labels_semilong_anchor_v2	row_date	2024-06-04	2026-12-26	196	53537200	0-9	982e154b-e954-4951-a4f6-3449b43de21b
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_labels_semilong_p1_v1	row_date	2024-12-01	2026-10-18	687	109769300	0-9	56d4e194-c682-4b83-8080-6a0d7032d9f5
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_labels_semilong_p1_v2	row_date	2024-12-01	2026-10-18	687	109969600	0-9	fa2e0231-3338-4b56-98a6-1dd9dccab59d
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_labels_semilong_p1_v3	row_date	2024-12-01	2026-08-31	639	193273600	0-9	8a7e9d13-f554-4e43-b403-e729df2fec49
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_store_format_v1	known_at	2025-10-22	2025-10-22	1	4300	all (no customer bucket)	38dad602-cbd8-4aba-bdef-92c1f953c2dd
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_untyped_msg_items_v1	first_send	2024-12-01	2026-10-18	659	9000	all (no customer bucket)	d5e8f180-fe58-476a-a85d-92b382f1b19c
+wmt-rev-cdi-prod.persona_labeling_campaign.segmentr_segments_v1	created_date	2025-11-19	2026-11-18	257	1800	all (no customer bucket)	409a99e5-8ea3-40f4-b500-a8369db6f143
+wmt-rev-cdi-prod.persona_labeling_campaign.segr_campaign_info_v1	campaign_start	2025-11-04	2026-11-23	243	900	all (no customer bucket)	fb2b3761-54cd-4567-bc06-60362e348197
+wmt-rev-cdi-prod.persona_labeling_campaign.segx_campaign_group_v1	built_at	2026-11-19	2026-11-19	1	3500	all (no customer bucket)	407f3d16-8cd1-4dac-8716-cd50f0767e4d
+wmt-rev-cdi-prod.persona_labeling_campaign.segx_campaign_v1	campaign_start	2025-11-04	2026-11-23	243	900	all (no customer bucket)	dd39d9a6-2447-45e8-9fe5-c3680b3a988a
+wmt-rev-cdi-prod.persona_labeling_campaign.segx_campaign_window_v1	first_send_dt	2025-11-16	2026-11-16	245	900	all (no customer bucket)	8cb02218-dd17-4d95-af75-1ad4c2e03c9d
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_labels_norx_v4	as_of	2026-08-31	2026-08-31	1	10071800	0-9	de8289ca-a771-4191-a6ac-a86935d7f92e
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2	as_of	2026-08-31	2026-08-31	1	2053600	0-9	84a2fe22-bc3c-495f-8689-243b86b41581
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2_crep03_d90	as_of	2026-08-31	2026-08-31	1	647600	0-9	0dd2e487-46a9-4e15-8bd4-990ed8f0806e
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2_p1_day	as_of	2026-08-31	2026-08-31	1	669800	0-9	d862d134-33e2-4433-b80d-5e04de321a35
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2_p2_credit	as_of	2026-08-31	2026-08-31	1	729600	0-9	a34e63cf-dbdc-4599-a45c-bbe360181f8b
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2_p3_send	source_end	2026-05-15	2026-05-15	1	928100	0-9	bf8b2841-638b-4385-8aef-3e6fe9373762
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2_p4_band	load_dt	2026-08-15	2026-08-15	1	707900	0-9	0a3c9784-7466-489b-b7e7-719d7efe94ce
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_text_cust_v3	window_end	2026-05-15	2026-05-15	1	696900	0-9	39912ff4-6e1a-474e-8826-fc6859d3f6dd
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_f37_demog_v1	src_snapshot_dt	2025-01-31	2025-01-31	1	2053600	0-9	161d680d-c6d2-4011-bb19-0f1887402180
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_bls_laus_county_v1	month_date	2024-11-01	2026-10-01	24	74200	all (no customer bucket)	d64fcee1-d28c-47df-bdb4-ccb2034d7031
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_comp_refresh_zcta_v1	last_opening_date	2022-01-14	2026-08-14	86	47500	all (no customer bucket)	52d1e6be-d928-4159-91ba-ae9f024ca4e2
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_fema_declarations_v1	declarationDate	2023-01-09	2026-12-02	332	6800	all (no customer bucket)	558fa992-e2f0-421f-949b-741916eeebf7
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_g1_zcta_v1	max_date_used	2026-06-30	2026-06-30	1	33800	all (no customer bucket)	11951a69-e74a-4b03-a28b-fc7097f99031
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_g4_month_v1	month	2024-09-01	2026-08-01	24	644900	all (no customer bucket)	bc3accb0-9d93-4b5b-912a-92ef8cf3231f
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_store_points_v1	osm_timestamp	2007-10-20	2021-11-08	3704	57800	all (no customer bucket)	ff76f1ce-190a-48a9-8fe0-15db9a203695
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_store_zip_map_v1	snapshot_end_dt	2026-07-31	2026-07-31	1	4600	all (no customer bucket)	ad4a3c2c-2966-4795-a35e-c3bf651196ee
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_h05_x13s_v1	max_visit_date	2025-09-01	2026-08-31	365	52907400	0-9	bf2470eb-6872-4af7-bbef-08ee129352b7
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_idmap_precut_c0831_v1	cut_date	2026-08-31	2026-08-31	1	2572500	0-9	4f451f4b-4c71-4a14-b424-013a19e99e2f

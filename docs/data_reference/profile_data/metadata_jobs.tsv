@@ -1,0 +1,86 @@
+scope	metadata_view	job_id	ok	returned_rows	output_capped
+wmt-ecomm-analytics.ecomm_traffic	TABLES		False	0	False
+wmt-ecommerce-operations.ecomm_ops_tables	COLUMNS	798a28f3-4d54-47bb-942d-85f1920a10aa	True	8	False
+wmt-ecommerce-operations.ecomm_ops_tables	COLUMN_FIELD_PATHS	8c764826-4791-49e3-a2f4-fff93bb6c4f9	True	8	False
+wmt-ecommerce-operations.ecomm_ops_tables	PARTITIONS	03318e64-608d-43fd-83bb-42bd73f2a8fc	True	1	False
+wmt-ecommerce-operations.ecomm_ops_tables	TABLES	5a767ec7-dc08-49fc-bf9b-840951f1d75a	True	1	False
+wmt-ecommerce-operations.ecomm_ops_tables	TABLE_OPTIONS	093aa678-acbe-44dc-90f4-53180b8c9eda	True	0	False
+wmt-ecommerce-operations.ecomm_ops_tables	TABLE_STORAGE		False	0	False
+wmt-ecommerce-operations.ecomm_ops_tables	VIEWS	70d46107-9f66-40d4-9a90-f14bc3318efa	True	0	False
+wmt-ecommerce-operations.gpa_wplus_stg	COLUMNS	4c5a5fdb-3d6e-4d1f-b140-7272fdb41c53	True	45	False
+wmt-ecommerce-operations.gpa_wplus_stg	COLUMN_FIELD_PATHS	dbe67005-c6d3-455f-92ad-857306f79379	True	45	False
+wmt-ecommerce-operations.gpa_wplus_stg	PARTITIONS	aedff14e-38ce-4ad2-8fcb-7465c28eb038	True	1	False
+wmt-ecommerce-operations.gpa_wplus_stg	TABLES	c2bb8a85-932e-4282-8201-4850002a8d13	True	1	False
+wmt-ecommerce-operations.gpa_wplus_stg	TABLE_OPTIONS	9b46c314-d3f8-4a71-aa1b-2251c7a17fc1	True	0	False
+wmt-ecommerce-operations.gpa_wplus_stg	TABLE_STORAGE		False	0	False
+wmt-ecommerce-operations.gpa_wplus_stg	VIEWS	87439167-2089-4e54-9c58-3cccc696759c	True	0	False
+wmt-marketing-analytics-prod.RPT_CRM_TARGET	COLUMNS	3b6f96f1-9a03-4c1c-803d-7efd0804d27d	True	60	False
+wmt-marketing-analytics-prod.RPT_CRM_TARGET	COLUMN_FIELD_PATHS	ab68f52d-0758-48a8-b91b-5a850196da56	True	60	False
+wmt-marketing-analytics-prod.RPT_CRM_TARGET	PARTITIONS	2dd66f04-b271-4cf9-b353-4b28eca3b7b6	True	1	False
+wmt-marketing-analytics-prod.RPT_CRM_TARGET	TABLES	74ef2173-d76a-4b99-b391-e43348b9ad3f	True	1	False
+wmt-marketing-analytics-prod.RPT_CRM_TARGET	TABLE_OPTIONS	cf7818a7-6ac5-41ec-ab2c-a56555e10360	True	1	False
+wmt-marketing-analytics-prod.RPT_CRM_TARGET	TABLE_STORAGE		False	0	False
+wmt-marketing-analytics-prod.RPT_CRM_TARGET	VIEWS	a26affe1-4aa5-4075-ae6b-a6f20081c975	True	0	False
+wmt-marketing-gcia-prod.cai_core_tables	COLUMNS	81866793-0c83-4731-864a-9596c36a152a	True	150	False
+wmt-marketing-gcia-prod.cai_core_tables	COLUMN_FIELD_PATHS	9663f66f-359e-49b8-ae2e-0819728db129	True	150	False
+wmt-marketing-gcia-prod.cai_core_tables	PARTITIONS	3b5197c7-a13e-41fe-83c8-dc5ce6ad8f9c	True	2466	False
+wmt-marketing-gcia-prod.cai_core_tables	TABLES	47e72776-242e-4914-af7a-d36a618082df	True	2	False
+wmt-marketing-gcia-prod.cai_core_tables	TABLE_OPTIONS	9f279c01-6093-4736-8c64-549162916e77	True	0	False
+wmt-marketing-gcia-prod.cai_core_tables	TABLE_STORAGE		False	0	False
+wmt-marketing-gcia-prod.cai_core_tables	VIEWS	187196ee-78b0-49a4-9bfb-33f21b17c33e	True	0	False
+wmt-mnm-core-intel.cds_core	COLUMNS	89a36022-2d7f-458f-b1a3-35433a26fd48	True	84	False
+wmt-mnm-core-intel.cds_core	COLUMN_FIELD_PATHS	48981871-b798-4bc9-9a93-fd51362a20a3	True	101	False
+wmt-mnm-core-intel.cds_core	PARTITIONS	1c87681c-3199-4c18-9474-8e1d6caf3d6a	True	167	False
+wmt-mnm-core-intel.cds_core	TABLES	835f348f-103d-475f-9be0-8563293f102a	True	2	False
+wmt-mnm-core-intel.cds_core	TABLE_OPTIONS	e06ce2e0-c4e1-433a-838f-8ff78dde369c	True	0	False
+wmt-mnm-core-intel.cds_core	TABLE_STORAGE		False	0	False
+wmt-mnm-core-intel.cds_core	VIEWS	7292c247-e358-408a-9325-dd0854e0a94e	True	0	False
+wmt-rev-cdi-prod.campaign_features_level_1	COLUMNS	3b09b2ef-a05f-43d7-ab5d-121ad657bf6f	True	831	False
+wmt-rev-cdi-prod.campaign_features_level_1	COLUMN_FIELD_PATHS	7f93efb6-97db-4c65-9cad-bdc3ed80ee36	True	831	False
+wmt-rev-cdi-prod.campaign_features_level_1	PARTITIONS	d9656a29-137a-4f55-a6ee-d3a45d05e13c	True	3609	False
+wmt-rev-cdi-prod.campaign_features_level_1	TABLES	4c9d50ad-e164-4cfb-842f-e001439ffab7	True	41	False
+wmt-rev-cdi-prod.campaign_features_level_1	TABLE_OPTIONS	776804fe-79ec-42c8-95a4-8ac5c3a0f002	True	41	False
+wmt-rev-cdi-prod.campaign_features_level_1	TABLE_STORAGE		False	0	False
+wmt-rev-cdi-prod.campaign_features_level_1	VIEWS	cb209182-63b2-4c23-bae2-b76d783fca57	True	6	False
+wmt-rev-cdi-prod.campaign_features_level_2	COLUMNS	b8ce7dd1-4de6-418b-ba8f-eaafc96ba518	True	1347	False
+wmt-rev-cdi-prod.campaign_features_level_2	COLUMN_FIELD_PATHS	282a95a4-7d4f-4a9c-bbc8-2c763a21b491	True	1347	False
+wmt-rev-cdi-prod.campaign_features_level_2	PARTITIONS	cf7ff785-fdee-4fba-b2f2-4a8003399f3c	True	55	False
+wmt-rev-cdi-prod.campaign_features_level_2	TABLES	f25fdd9c-3b3e-4055-b627-64772fd82835	True	21	False
+wmt-rev-cdi-prod.campaign_features_level_2	TABLE_OPTIONS	851501d4-2bb7-4a37-9b83-bfa45ce54045	True	21	False
+wmt-rev-cdi-prod.campaign_features_level_2	TABLE_STORAGE		False	0	False
+wmt-rev-cdi-prod.campaign_features_level_2	VIEWS	50bc1010-bb2f-4cb5-b58f-12dace6e5651	True	0	False
+wmt-rev-cdi-prod.campaign_labels	COLUMNS	f9617b23-b6bb-466a-b584-b0b4a49e0beb	True	536	False
+wmt-rev-cdi-prod.campaign_labels	COLUMN_FIELD_PATHS	2a8607c4-504e-4d7f-a0eb-69fcccc64375	True	559	False
+wmt-rev-cdi-prod.campaign_labels	PARTITIONS	69c39ba8-feb3-413b-b096-ec884b0698a0	True	1341	False
+wmt-rev-cdi-prod.campaign_labels	TABLES	5f917853-50ea-4981-a07a-d681441cabcb	True	16	False
+wmt-rev-cdi-prod.campaign_labels	TABLE_OPTIONS	9e6f4d0e-49a0-4f57-9730-2e1c041bd682	True	15	False
+wmt-rev-cdi-prod.campaign_labels	TABLE_STORAGE		False	0	False
+wmt-rev-cdi-prod.campaign_labels	VIEWS	805fcfc8-4995-4e28-9d6b-eccf8f7f855f	True	3	False
+wmt-rev-cdi-prod.campaign_raw	COLUMNS	e398e130-72ea-4e17-b26b-1fa47af58e75	True	2706	False
+wmt-rev-cdi-prod.campaign_raw	COLUMN_FIELD_PATHS	cc6d64d2-ad8e-4387-9f32-7d5f78a76914	True	2724	False
+wmt-rev-cdi-prod.campaign_raw	PARTITIONS	2cd331da-aa3c-4a3e-846e-a10175311df5	True	6582	False
+wmt-rev-cdi-prod.campaign_raw	TABLES	85f05769-9552-464a-a159-d702c4fdab9b	True	88	False
+wmt-rev-cdi-prod.campaign_raw	TABLE_OPTIONS	8e815f6d-5490-4129-b43d-a6499063a866	True	88	False
+wmt-rev-cdi-prod.campaign_raw	TABLE_STORAGE		False	0	False
+wmt-rev-cdi-prod.campaign_raw	VIEWS	5096c1e3-072d-41b4-8618-027d3d0f97ff	True	12	False
+wmt-rev-cdi-prod.campaign_training	COLUMNS	fa37cb81-9e57-46fb-8fb1-53cc25fec4f5	True	11	False
+wmt-rev-cdi-prod.campaign_training	COLUMN_FIELD_PATHS	15827572-762f-4775-b476-85881dc0e174	True	11	False
+wmt-rev-cdi-prod.campaign_training	PARTITIONS	bd78d7a0-850c-4a71-97dc-9eeaffcf19f5	True	3	False
+wmt-rev-cdi-prod.campaign_training	TABLES	c2882477-0d67-40d7-92d3-e7073c0bbcca	True	1	False
+wmt-rev-cdi-prod.campaign_training	TABLE_OPTIONS	ef0edd29-1a7e-47a5-8ff7-80b9078c69f6	True	1	False
+wmt-rev-cdi-prod.campaign_training	TABLE_STORAGE		False	0	False
+wmt-rev-cdi-prod.campaign_training	VIEWS	f59d28c5-f059-41da-a07d-127af360be4d	True	0	False
+wmt-rev-cdi-prod.persona_labeling_campaign	COLUMNS	6803b089-5f44-4930-9fc0-9d16f6553e18	True	358	False
+wmt-rev-cdi-prod.persona_labeling_campaign	COLUMN_FIELD_PATHS	5c8cb28c-f1fd-4a5f-a393-5cb5db1cf073	True	367	False
+wmt-rev-cdi-prod.persona_labeling_campaign	PARTITIONS	1fbce3ed-5d49-49c9-be88-5331e9283eb5	True	3772	False
+wmt-rev-cdi-prod.persona_labeling_campaign	TABLES	773b42e7-d16d-4516-8f60-ab1ab2ac089d	True	18	False
+wmt-rev-cdi-prod.persona_labeling_campaign	TABLE_OPTIONS	2ead557b-3918-4f32-8cf4-59276b76599e	True	13	False
+wmt-rev-cdi-prod.persona_labeling_campaign	TABLE_STORAGE		False	0	False
+wmt-rev-cdi-prod.persona_labeling_campaign	VIEWS	73ef7705-e502-461b-858d-0e2dd8c2d81a	True	1	False
+wmt-rev-cdi-prod.persona_labeling_scratch	COLUMNS	ab39b48f-ec9b-4ddc-934e-d32be7f163fc	True	75	False
+wmt-rev-cdi-prod.persona_labeling_scratch	COLUMN_FIELD_PATHS	b0f5b017-5b37-4dab-9cf8-35f60c13d479	True	75	False
+wmt-rev-cdi-prod.persona_labeling_scratch	PARTITIONS	2fcf07ef-538b-48b8-80e6-dd1c1485e50c	True	104	False
+wmt-rev-cdi-prod.persona_labeling_scratch	TABLES	53c20673-5f52-4102-be31-dfa9978fb3ab	True	5	False
+wmt-rev-cdi-prod.persona_labeling_scratch	TABLE_OPTIONS	ea3f37c6-3f9a-4ab3-92a5-3684662d06ce	True	5	False
+wmt-rev-cdi-prod.persona_labeling_scratch	TABLE_STORAGE		False	0	False
+wmt-rev-cdi-prod.persona_labeling_scratch	VIEWS	58bea679-7087-4bf1-97bb-b2b8f777ed73	True	0	False

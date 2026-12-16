@@ -1,0 +1,14 @@
+dry run: 3.03 GB (external tables show 0 here; estimate their size another way)
+job 33af0ffb-e9f0-4e80-a098-a1476cef1a9e: billed 3.03 GB
+budget: 105.015 TB billed since 2026-12-12T08:45Z (pause at 300 TB)
+{'t': 'cutoffs', 'is_return': None, 'is_health_line': None, 'sgn': None, 'qsgn': None, 'n_rows': 4.0, 'customers': None, 'null_ts': None}
+{'t': 'pl', 'is_return': False, 'is_health_line': False, 'sgn': 0.0, 'qsgn': 1.0, 'n_rows': 617100.0, 'customers': 179900.0, 'null_ts': 0}
+{'t': 'pl', 'is_return': False, 'is_health_line': False, 'sgn': 0.0, 'qsgn': 0.0, 'n_rows': 73800.0, 'customers': 55100.0, 'null_ts': 0}
+{'t': 'pl', 'is_return': False, 'is_health_line': False, 'sgn': 1.0, 'qsgn': 1.0, 'n_rows': 50020300.0, 'customers': 1043400.0, 'null_ts': 0}
+{'t': 'pl', 'is_return': False, 'is_health_line': False, 'sgn': 1.0, 'qsgn': 0.0, 'n_rows': 100.0, 'customers': 100.0, 'null_ts': 0}
+{'t': 'pl', 'is_return': False, 'is_health_line': True, 'sgn': 0.0, 'qsgn': 0.0, 'n_rows': 2400.0, 'customers': 2000.0, 'null_ts': 0}
+{'t': 'pl', 'is_return': False, 'is_health_line': True, 'sgn': 0.0, 'qsgn': 1.0, 'n_rows': 200.0, 'customers': 200.0, 'null_ts': 0}
+{'t': 'pl', 'is_return': False, 'is_health_line': True, 'sgn': 1.0, 'qsgn': 1.0, 'n_rows': 1293900.0, 'customers': 391800.0, 'null_ts': 0}
+{'t': 'pl', 'is_return': True, 'is_health_line': False, 'sgn': -1.0, 'qsgn': -1.0, 'n_rows': 112200.0, 'customers': 59000.0, 'null_ts': 0}
+{'t': 'pl', 'is_return': True, 'is_health_line': False, 'sgn': -1.0, 'qsgn': 0.0, 'n_rows': 100.0, 'customers': 100.0, 'null_ts': 0}
+{'t': 'pl', 'is_return': True, 'is_health_line': True, 'sgn': -1.0, 'qsgn': -1.0, 'n_rows': 3800.0, 'customers': 3100.0, 'null_ts': 0}

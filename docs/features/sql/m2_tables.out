@@ -1,0 +1,30 @@
+{'campaign_features_level_1', 'campaign_department_category_v1', 'CLONE'}
+{'campaign_features_level_1', 'campaign_department_category_v2', 'CLONE'}
+{'campaign_features_level_1', 'campaign_exposure_daily_v1', 'CLONE'}
+{'campaign_labels', 'campaign_labels_v1', 'BASE TABLE'}
+{'campaign_raw', 'campaign_send_history_v1', 'CLONE'}
+{'campaign_raw', 'campaign_send_history_v2', 'CLONE'}
+{'campaign_raw', 'campaign_send_history_v3', 'BASE TABLE'}
+{'campaign_features_level_1', 'campaign_sends_v1', 'VIEW'}
+{'campaign_features_level_1', 'campaign_sends_v2', 'VIEW'}
+{'campaign_features_level_1', 'campaign_sends_v3', 'VIEW'}
+{'campaign_features_level_1', 'campaign_sends_v4', 'VIEW'}
+{'campaign_features_level_1', 'campaign_sends_v5', 'VIEW'}
+{'campaign_features_level_1', 'campaign_text_labels_v2', 'CLONE'}
+{'campaign_features_level_1', 'campaign_text_labels_v3', 'CLONE'}
+{'campaign_features_level_1', 'category_hierarchy_v1', 'CLONE'}
+{'campaign_raw', 'crm_activity_daily_v1', 'CLONE'}
+{'campaign_raw', 'crm_engagement_daily_v1', 'CLONE'}
+{'campaign_raw', 'crm_unsubscribes_daily_v1', 'CLONE'}
+{'campaign_features_level_1', 'customer_geo_keys_v1', 'CLONE'}
+{'campaign_features_level_1', 'customer_geo_keys_v2', 'CLONE'}
+{'campaign_features_level_1', 'customer_geo_keys_v3', 'CLONE'}
+{'campaign_features_level_2', 'customer_own_item_history_v0', 'BASE TABLE'}
+{'campaign_features_level_2', 'customer_returns_cancels_v2', 'BASE TABLE'}
+{'campaign_features_level_2', 'customer_returns_cancels_v3', 'BASE TABLE'}
+{'campaign_features_level_1', 'daily_customer_order_days_v3', 'CLONE'}
+{'campaign_raw', 'item_dimension_round2_copy_v1', 'CLONE'}
+{'campaign_raw', 'item_dimension_v1', 'CLONE'}
+{'campaign_raw', 'item_dimension_with_health_v1', 'CLONE'}
+{'campaign_raw', 'item_dimension_with_health_v2', 'CLONE'}
+{'campaign_features_level_1', 'monthly_customer_spend_by_business_unit_v1', 'CLONE'}

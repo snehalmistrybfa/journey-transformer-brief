@@ -1,0 +1,19 @@
+dry run: 21.82 GB (external tables show 0 here; estimate their size another way)
+job 3d793cbb-1573-407e-87e9-a00bdfefd537: billed 21.82 GB
+budget: 105.037 TB billed since 2026-12-12T08:45Z (pause at 300 TB)
+{'source': 'cart', 'surface': 'app_ios', 'event_type': 'cart_add', 'first_d': datetime.date(2026, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'n_rows': 13908300.0, 'customers': 252700.0}
+{'source': 'cart', 'surface': 'app_android', 'event_type': 'cart_add', 'first_d': datetime.date(2026, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'n_rows': 5926500.0, 'customers': 101700.0}
+{'source': 'search', 'surface': 'app_ios', 'event_type': 'search_cart', 'first_d': datetime.date(2026, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'n_rows': 5816600.0, 'customers': 187900.0}
+{'source': 'search', 'surface': 'app_ios', 'event_type': 'search_click', 'first_d': datetime.date(2026, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'n_rows': 4435600.0, 'customers': 299200.0}
+{'source': 'cart', 'surface': 'app_ios', 'event_type': 'cart_remove', 'first_d': datetime.date(2026, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'n_rows': 2824600.0, 'customers': 202700.0}
+{'source': 'search', 'surface': 'app_android', 'event_type': 'search_cart', 'first_d': datetime.date(2026, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'n_rows': 2310500.0, 'customers': 74100.0}
+{'source': 'search', 'surface': 'app_android', 'event_type': 'search_click', 'first_d': datetime.date(2026, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'n_rows': 2178100.0, 'customers': 119600.0}
+{'source': 'cart', 'surface': 'web_desktop', 'event_type': 'cart_add', 'first_d': datetime.date(2026, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'n_rows': 1991800.0, 'customers': 57500.0}
+{'source': 'cart', 'surface': 'app_android', 'event_type': 'cart_remove', 'first_d': datetime.date(2026, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'n_rows': 1047000.0, 'customers': 77500.0}
+{'source': 'cart', 'surface': 'web_mobile', 'event_type': 'cart_add', 'first_d': datetime.date(2026, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'n_rows': 873600.0, 'customers': 49600.0}
+{'source': 'search', 'surface': 'web_desktop', 'event_type': 'search_cart', 'first_d': datetime.date(2026, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'n_rows': 715400.0, 'customers': 36100.0}
+{'source': 'search', 'surface': 'web_desktop', 'event_type': 'search_click', 'first_d': datetime.date(2026, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'n_rows': 431600.0, 'customers': 54000.0}
+{'source': 'search', 'surface': 'web_mobile', 'event_type': 'search_click', 'first_d': datetime.date(2026, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'n_rows': 343500.0, 'customers': 45500.0}
+{'source': 'search', 'surface': 'web_mobile', 'event_type': 'search_cart', 'first_d': datetime.date(2026, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'n_rows': 318700.0, 'customers': 23300.0}
+{'source': 'cart', 'surface': 'web_desktop', 'event_type': 'cart_remove', 'first_d': datetime.date(2026, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'n_rows': 280500.0, 'customers': 37900.0}
+{'source': 'cart', 'surface': 'web_mobile', 'event_type': 'cart_remove', 'first_d': datetime.date(2026, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'n_rows': 180000.0, 'customers': 27400.0}

@@ -1,0 +1,329 @@
+utc	step	worker	file	job_id	gb_dry	gb_billed	status
+2026-12-16T17:58:47Z	dataref	dataref02	cols.sql	7b87e4a3-26ac-4f6a-aa5f-86e43373d410	0.02	0.02	ran
+2026-12-16T17:58:58Z	dataref	dataref02	stor.sql	-	387.80	0.00	refused over cap
+2026-12-16T17:59:01Z	dataref	dataref02	x_ecomm_ops_tables.sql	91709993-3bad-4f72-b0e6-4b1f12ba1404	0.01	0.01	ran
+2026-12-16T17:59:04Z	dataref	dataref02	x_gpa_wplus_stg.sql	c7243504-fd58-4844-afb7-7c7355d50046	0.01	0.01	ran
+2026-12-16T17:59:07Z	dataref	dataref02	x_RPT_CRM_TARGET.sql	ddc30591-f34b-4836-9ea4-ccc7844ad456	0.01	0.01	ran
+2026-12-16T17:59:09Z	dataref	dataref02	x_cai_core_tables.sql	0be1eb69-d8f2-4a62-b84b-6a187629316d	0.01	0.01	ran
+2026-12-16T17:59:12Z	dataref	dataref02	x_cds_core.sql	ff8e112e-643d-4d2a-afd6-5f428c26156e	0.01	0.01	ran
+2026-12-16T17:59:20Z	dataref	dataref02	stor.sql	-	421.81	0.00	refused over cap
+2026-12-16T17:59:35Z	dataref	dataref02	stor.sql	444dc815-651e-41f1-899a-a6c7cd493755	0.00	0.00	ran
+2026-12-16T18:00:27Z	dataref	dataref02	parts.sql	-	0.06	0.00	dry only
+2026-12-16T18:00:54Z	dataref	dataref02	p_campaign_raw.sql	1fe12f90-0dfb-4494-ab2a-0a59384357ab	0.01	0.01	ran
+2026-12-16T18:01:03Z	dataref	dataref02	p_campaign_features_level_1.sql	2fb1a33a-6e47-40b3-ba3a-f03fc42948e7	0.01	0.01	ran
+2026-12-16T18:01:14Z	dataref	dataref02	p_campaign_features_level_2.sql	5d87fdeb-8577-4f1a-afde-dc23a7849832	0.01	0.01	ran
+2026-12-16T18:01:19Z	dataref	dataref02	p_campaign_labels.sql	09fad5c5-7605-469b-ac1c-5fa88d0185c4	0.01	0.01	ran
+2026-12-16T18:01:22Z	dataref	dataref02	p_campaign_training.sql	6f612777-4920-49f5-9e24-e0298142d843	0.01	0.01	ran
+2026-12-16T18:02:07Z	dataref	dataref02	p_persona_labeling_campaign.sql	62a2e7e7-8ebc-4b5a-9733-70e69c6ef34d	0.01	0.01	ran
+2026-12-16T18:02:15Z	dataref	dataref02	p_spark_hive_access_scratch.sql	1193fac4-8762-48b4-bbd8-f68d7f8264b7	0.01	0.01	ran
+2026-12-16T18:02:29Z	dataref	dataref02	p_persona_labeling_scratch.sql	02099e30-80fd-4346-b9e7-402c569bc6b7	0.01	0.01	ran
+2026-12-16T18:05:50Z	dataref	dataref02	chk_wplus.sql	40818ab1-dccb-4935-9df3-5187f3f83538	13.03	13.03	ran
+2026-12-16T18:05:55Z	dataref	dataref02	chk_app.sql	6a6945a0-89e8-4666-b356-42070f905558	1.48	1.48	ran
+2026-12-16T18:05:59Z	dataref	dataref02	chk_store.sql	f163885c-1d50-485e-8af6-aa7574ea643e	1.75	1.75	ran
+2026-12-16T18:06:06Z	dataref	dataref02	chk_fulf.sql	13358932-4fa6-4bf3-847b-c389f7204d60	0.79	0.79	ran
+2026-12-16T18:06:51Z	dataref	dataref02	cov/campaign_features_level_1__campaign_department_category_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:06:53Z	dataref	dataref02	cov/campaign_features_level_1__campaign_department_category_v2.sql	-	0.00	0.00	dry only
+2026-12-16T18:06:55Z	dataref	dataref02	cov/campaign_features_level_1__customer_demographics_v1.sql	-	0.05	0.00	dry only
+2026-12-16T18:06:57Z	dataref	dataref02	cov/campaign_features_level_1__message_types_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:06:59Z	dataref	dataref02	cov/campaign_features_level_1__message_types_v2.sql	-	0.00	0.00	dry only
+2026-12-16T18:07:02Z	dataref	dataref02	cov/campaign_features_level_1__sampling_days_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:07:04Z	dataref	dataref02	cov/campaign_features_level_1__store_format_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:07:06Z	dataref	dataref02	cov/campaign_features_level_1__untyped_message_items_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:07:08Z	dataref	dataref02	cov/campaign_features_level_2__campaign_response_history_crep03_d90_v2.sql	-	0.02	0.00	dry only
+2026-12-16T18:07:10Z	dataref	dataref02	cov/campaign_features_level_2__campaign_response_history_p1_day_v2.sql	-	0.04	0.00	dry only
+2026-12-16T18:07:12Z	dataref	dataref02	cov/campaign_features_level_2__campaign_response_history_p2_credit_v2.sql	-	0.04	0.00	dry only
+2026-12-16T18:07:14Z	dataref	dataref02	cov/campaign_features_level_2__campaign_response_history_p3_send_v2.sql	-	0.08	0.00	dry only
+2026-12-16T18:07:17Z	dataref	dataref02	cov/campaign_features_level_2__campaign_response_history_p4_band_v2.sql	-	0.06	0.00	dry only
+2026-12-16T18:07:19Z	dataref	dataref02	cov/campaign_features_level_2__campaign_response_history_v2.sql	-	0.03	0.00	dry only
+2026-12-16T18:07:23Z	dataref	dataref02	cov/campaign_features_level_2__campaign_text_customer_features_v3.sql	-	0.06	0.00	dry only
+2026-12-16T18:07:25Z	dataref	dataref02	cov/campaign_features_level_2__customer_data_store_history_v2.sql	-	0.10	0.00	dry only
+2026-12-16T18:07:27Z	dataref	dataref02	cov/campaign_features_level_2__customer_data_store_joined_v1.sql	-	0.10	0.00	dry only
+2026-12-16T18:07:30Z	dataref	dataref02	cov/campaign_features_level_2__customer_data_store_scores_v1.sql	-	0.11	0.00	dry only
+2026-12-16T18:07:32Z	dataref	dataref02	cov/campaign_features_level_2__customer_line_summary_rich_v1.sql	-	0.06	0.00	dry only
+2026-12-16T18:07:34Z	dataref	dataref02	cov/campaign_features_level_2__customer_line_summary_rich_v2.sql	-	0.06	0.00	dry only
+2026-12-16T18:07:36Z	dataref	dataref02	cov/campaign_features_level_2__spend_same_period_last_year_v1.sql	-	5.32	0.00	dry only
+2026-12-16T18:07:39Z	dataref	dataref02	cov/campaign_labels__campaign_credit_labels_health_free_v4.sql	-	0.42	0.00	dry only
+2026-12-16T18:07:41Z	dataref	dataref02	cov/campaign_labels__campaign_outcomes_v1.sql	-	1.76	0.00	dry only
+2026-12-16T18:07:43Z	dataref	dataref02	cov/campaign_labels__campaign_outcomes_v2.sql	-	1.76	0.00	dry only
+2026-12-16T18:07:45Z	dataref	dataref02	cov/campaign_labels__campaign_outcomes_v3.sql	-	3.10	0.00	dry only
+2026-12-16T18:07:47Z	dataref	dataref02	cov/campaign_labels__customer_day_outcomes_v1.sql	-	0.86	0.00	dry only
+2026-12-16T18:07:49Z	dataref	dataref02	cov/campaign_labels__customer_day_outcomes_v2.sql	-	0.86	0.00	dry only
+2026-12-16T18:07:51Z	dataref	dataref02	cov/campaign_raw__crm_campaigns_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:07:54Z	dataref	dataref02	cov/campaign_raw__crm_message_campaign_names_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:07:56Z	dataref	dataref02	cov/campaign_raw__crm_program_windows_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:07:58Z	dataref	dataref02	cov/campaign_raw__crm_sent_customer_totals_v1.sql	-	2.26	0.00	dry only
+2026-12-16T18:08:01Z	dataref	dataref02	cov/campaign_raw__geo_comp_refresh_zcta_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:03Z	dataref	dataref02	cov/campaign_raw__geo_fema_declarations_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:05Z	dataref	dataref02	cov/campaign_raw__geo_g1_zcta_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:07Z	dataref	dataref02	cov/campaign_raw__geo_g4_month_v1.sql	-	0.02	0.00	dry only
+2026-12-16T18:08:09Z	dataref	dataref02	cov/campaign_raw__geo_store_points_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:11Z	dataref	dataref02	cov/campaign_raw__geo_store_zip_map_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:14Z	dataref	dataref02	cov/campaign_raw__item_dimension_round2_copy_v1.sql	-	0.10	0.00	dry only
+2026-12-16T18:08:16Z	dataref	dataref02	cov/campaign_raw__item_dimension_v1.sql	-	0.10	0.00	dry only
+2026-12-16T18:08:18Z	dataref	dataref02	cov/campaign_raw__item_dimension_with_health_v1.sql	-	0.10	0.00	dry only
+2026-12-16T18:08:20Z	dataref	dataref02	cov/campaign_raw__item_dimension_with_health_v2.sql	-	0.12	0.00	dry only
+2026-12-16T18:08:22Z	dataref	dataref02	cov/campaign_raw__order_line_price_delivery_v1.sql	-	0.50	0.00	dry only
+2026-12-16T18:08:25Z	dataref	dataref02	cov/campaign_raw__order_line_price_delivery_v2.sql	-	0.50	0.00	dry only
+2026-12-16T18:08:27Z	dataref	dataref02	cov/campaign_raw__purchase_lines_rich_v1.sql	-	25.36	0.00	dry only
+2026-12-16T18:08:29Z	dataref	dataref02	cov/campaign_raw__segment_r_campaign_groups_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:31Z	dataref	dataref02	cov/campaign_raw__segment_r_campaign_matches_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:33Z	dataref	dataref02	cov/campaign_raw__segment_r_campaign_windows_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:36Z	dataref	dataref02	cov/campaign_raw__segment_r_campaigns_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:38Z	dataref	dataref02	cov/campaign_raw__segment_r_segments_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:40Z	dataref	dataref02	cov/cds_core__message_meta_data1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:42Z	dataref	dataref02	cov/gpa_wplus_stg__v_message_metadata_cp_adhoc.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:44Z	dataref	dataref02	cov/persona_labeling_campaign__campaign_dim_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:47Z	dataref	dataref02	cov/persona_labeling_campaign__campaign_message_name_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:49Z	dataref	dataref02	cov/persona_labeling_campaign__campaign_message_type_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:51Z	dataref	dataref02	cov/persona_labeling_campaign__campaign_message_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:53Z	dataref	dataref02	cov/persona_labeling_campaign__campaign_sent_customer_v1.sql	-	2.26	0.00	dry only
+2026-12-16T18:08:55Z	dataref	dataref02	cov/persona_labeling_campaign__campaign_slim_message_name_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:57Z	dataref	dataref02	cov/persona_labeling_campaign__campaign_windows_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:08:59Z	dataref	dataref02	cov/persona_labeling_campaign__cce_anchor_calendar_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:09:02Z	dataref	dataref02	cov/persona_labeling_campaign__cce_camp_hier_map_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:09:04Z	dataref	dataref02	cov/persona_labeling_campaign__cce_camp_hier_map_v2.sql	-	0.00	0.00	dry only
+2026-12-16T18:09:06Z	dataref	dataref02	cov/persona_labeling_campaign__cce_camp_msg_type_labels_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:09:08Z	dataref	dataref02	cov/persona_labeling_campaign__cce_camp_msg_type_labels_v2.sql	-	0.00	0.00	dry only
+2026-12-16T18:09:10Z	dataref	dataref02	cov/persona_labeling_campaign__cce_camp_send_mapstatus_c0831_v3.sql	-	0.04	0.00	dry only
+2026-12-16T18:09:12Z	dataref	dataref02	cov/persona_labeling_campaign__cce_dim_item_omni_v1.sql	-	0.10	0.00	dry only
+2026-12-16T18:09:14Z	dataref	dataref02	cov/persona_labeling_campaign__cce_dim_item_omni_v1r2_copy.sql	-	0.10	0.00	dry only
+2026-12-16T18:09:17Z	dataref	dataref02	cov/persona_labeling_campaign__cce_dim_item_omni_withhealth_v1.sql	-	0.10	0.00	dry only
+2026-12-16T18:09:19Z	dataref	dataref02	cov/persona_labeling_campaign__cce_dim_item_omni_withhealth_v2.sql	-	0.12	0.00	dry only
+2026-12-16T18:09:21Z	dataref	dataref02	cov/persona_labeling_campaign__cce_f_cds_ext_history_v2.sql	-	0.10	0.00	dry only
+2026-12-16T18:09:23Z	dataref	dataref02	cov/persona_labeling_campaign__cce_f_cds_ext_scores_v1.sql	-	0.11	0.00	dry only
+2026-12-16T18:09:25Z	dataref	dataref02	cov/persona_labeling_campaign__cce_f_cds_ext_v1.sql	-	0.10	0.00	dry only
+2026-12-16T18:09:27Z	dataref	dataref02	cov/persona_labeling_campaign__cce_f_l0_rich_v1.sql	-	0.06	0.00	dry only
+2026-12-16T18:09:29Z	dataref	dataref02	cov/persona_labeling_campaign__cce_f_l0_rich_v2.sql	-	0.06	0.00	dry only
+2026-12-16T18:09:32Z	dataref	dataref02	cov/persona_labeling_campaign__cce_f_scply_p1_v1.sql	-	5.32	0.00	dry only
+2026-12-16T18:09:34Z	dataref	dataref02	cov/persona_labeling_campaign__cce_l0_coim_price_dlvr_v1.sql	-	0.50	0.00	dry only
+2026-12-16T18:09:36Z	dataref	dataref02	cov/persona_labeling_campaign__cce_l0_coim_price_dlvr_v2.sql	-	0.50	0.00	dry only
+2026-12-16T18:09:38Z	dataref	dataref02	cov/persona_labeling_campaign__cce_l0_rich_lines_v1.sql	-	25.36	0.00	dry only
+2026-12-16T18:09:41Z	dataref	dataref02	cov/persona_labeling_campaign__cce_labels_semilong_anchor_v1.sql	-	0.86	0.00	dry only
+2026-12-16T18:09:42Z	dataref	dataref02	cov/campaign_features_level_1__campaign_department_category_v2.sql	7f001f28-7738-4798-a445-ba6a355c6ab1	0.00	0.01	ran
+2026-12-16T18:09:42Z	dataref	dataref02	cov/persona_labeling_campaign__campaign_message_name_v1.sql	5799dff4-ac8a-4657-ac5e-45df9649670e	0.00	0.01	ran
+2026-12-16T18:09:42Z	dataref	dataref02	cov/persona_labeling_campaign__campaign_dim_v1.sql	7f804429-acb4-453e-acdd-b4ec96617b3a	0.00	0.01	ran
+2026-12-16T18:09:42Z	dataref	dataref02	cov/persona_labeling_campaign__campaign_message_type_v1.sql	4fb9f95e-3f4a-4146-aee0-95a583b454d2	0.00	0.01	ran
+2026-12-16T18:09:42Z	dataref	dataref02	cov/campaign_features_level_1__campaign_department_category_v1.sql	cd3dcc27-58b2-42ff-9735-804c0ffafeb7	0.00	0.01	ran
+2026-12-16T18:09:43Z	dataref	dataref02	cov/campaign_labels__campaign_credit_labels_health_free_v4.sql	8c97e254-48d6-46c2-882b-3aa00ae6c8ce	0.42	0.42	ran
+2026-12-16T18:09:43Z	dataref	dataref02	cov/persona_labeling_campaign__cce_labels_semilong_anchor_v2.sql	-	0.86	0.00	dry only
+2026-12-16T18:09:46Z	dataref	dataref02	cov/persona_labeling_campaign__campaign_message_v1.sql	365927a8-53d5-4cf7-898e-43cd3fdd4e96	0.00	0.01	ran
+2026-12-16T18:09:46Z	dataref	dataref02	cov/persona_labeling_campaign__cce_labels_semilong_p1_v1.sql	-	1.76	0.00	dry only
+2026-12-16T18:09:47Z	dataref	dataref02	cov/campaign_features_level_2__campaign_response_history_crep03_d90_v2.sql	5aa73881-3a04-436b-a8db-bc204aa3f505	0.02	0.02	ran
+2026-12-16T18:09:47Z	dataref	dataref02	cov/campaign_labels__campaign_outcomes_v1.sql	80a54dc8-6eda-42b7-bd7a-ab51055db0e2	1.76	1.76	ran
+2026-12-16T18:09:47Z	dataref	dataref02	cov/campaign_labels__campaign_outcomes_v2.sql	5ef0cbf6-5db1-4dad-86c9-45ae31e69a8c	1.76	1.76	ran
+2026-12-16T18:09:47Z	dataref	dataref02	cov/campaign_features_level_2__campaign_response_history_p1_day_v2.sql	7c6ed867-0938-4325-bb32-3296241108ee	0.04	0.01	ran
+2026-12-16T18:09:48Z	dataref	dataref02	cov/campaign_labels__campaign_outcomes_v3.sql	2e55d101-269a-4895-aa5d-26e95cfd3aea	3.10	3.10	ran
+2026-12-16T18:09:49Z	dataref	dataref02	cov/persona_labeling_campaign__cce_labels_semilong_p1_v2.sql	-	1.76	0.00	dry only
+2026-12-16T18:09:50Z	dataref	dataref02	cov/campaign_features_level_2__campaign_response_history_p2_credit_v2.sql	863c17fb-3640-4bd0-a739-1412e75cbfe1	0.04	0.01	ran
+2026-12-16T18:09:51Z	dataref	dataref02	cov/persona_labeling_campaign__cce_labels_semilong_p1_v3.sql	-	3.09	0.00	dry only
+2026-12-16T18:09:51Z	dataref	dataref02	cov/campaign_features_level_2__campaign_response_history_p4_band_v2.sql	1d99e69a-3996-49be-8d27-05df2e794fdb	0.06	0.03	ran
+2026-12-16T18:09:51Z	dataref	dataref02	cov/campaign_features_level_2__campaign_response_history_p3_send_v2.sql	54405a83-8e7b-4b86-977e-bca5c88cae6a	0.08	0.03	ran
+2026-12-16T18:09:51Z	dataref	dataref02	cov/persona_labeling_campaign__campaign_slim_message_name_v1.sql	2ed23feb-28f4-47f5-95b0-7de513656310	0.00	0.01	ran
+2026-12-16T18:09:52Z	dataref	dataref02	cov/campaign_features_level_2__campaign_response_history_v2.sql	d47282b9-18ce-4994-919f-c994aab1c916	0.03	0.03	ran
+2026-12-16T18:09:54Z	dataref	dataref02	cov/persona_labeling_campaign__cce_store_format_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:09:54Z	dataref	dataref02	cov/campaign_features_level_2__campaign_text_customer_features_v3.sql	3981daad-87ac-4f80-9f18-ae86a099eff4	0.06	0.02	ran
+2026-12-16T18:09:54Z	dataref	dataref02	cov/persona_labeling_campaign__campaign_sent_customer_v1.sql	dd0aabd4-ad04-410d-a953-c2958f92c0c3	2.26	2.26	ran
+2026-12-16T18:09:55Z	dataref	dataref02	cov/persona_labeling_campaign__campaign_windows_v1.sql	d6ed8de5-369a-44f9-807c-54c57599e6c1	0.00	0.01	ran
+2026-12-16T18:09:55Z	dataref	dataref02	cov/persona_labeling_campaign__cce_anchor_calendar_v1.sql	f1d4a241-5ff4-4d1e-9a9c-d307ba677739	0.00	0.01	ran
+2026-12-16T18:09:55Z	dataref	dataref02	cov/persona_labeling_campaign__cce_camp_hier_map_v1.sql	b5ad38ec-a56a-4c5a-9851-338fe753668b	0.00	0.01	ran
+2026-12-16T18:09:55Z	dataref	dataref02	click.sql	336755e9-2dd7-42d6-bd57-7ac759c0ebb4	0.00	0.02	ran
+2026-12-16T18:09:56Z	dataref	dataref02	cov/persona_labeling_campaign__cce_camp_hier_map_v2.sql	7e7598f9-6da5-4221-9521-10e4a1211769	0.00	0.01	ran
+2026-12-16T18:09:57Z	dataref	dataref02	cov/persona_labeling_campaign__cce_untyped_msg_items_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:09:58Z	dataref	dataref02	cov/persona_labeling_campaign__cce_camp_msg_type_labels_v1.sql	674a5bb9-cdfe-45d7-9a89-3d09761e0cd0	0.00	0.01	ran
+2026-12-16T18:09:59Z	dataref	dataref02	cov/persona_labeling_campaign__cce_camp_msg_type_labels_v2.sql	b6076e09-46e6-43b5-a3d6-399fc0c94daa	0.00	0.01	ran
+2026-12-16T18:09:59Z	dataref	dataref02	cov/persona_labeling_scratch__cce_camp_resp_v2.sql	84a2fe22-bc3c-495f-8689-243b86b41581	0.03	0.03	ran
+2026-12-16T18:09:59Z	dataref	dataref02	cov/persona_labeling_campaign__segmentr_segments_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:09:59Z	dataref	dataref02	cov/persona_labeling_scratch__cce_camp_labels_norx_v4.sql	de8289ca-a771-4191-a6ac-a86935d7f92e	0.42	0.42	ran
+2026-12-16T18:09:59Z	dataref	dataref02	cov/persona_labeling_scratch__cce_camp_resp_v2_crep03_d90.sql	0dd2e487-46a9-4e15-8bd4-990ed8f0806e	0.02	0.02	ran
+2026-12-16T18:10:00Z	dataref	dataref02	cov/persona_labeling_scratch__cce_camp_resp_v2_p1_day.sql	d862d134-33e2-4433-b80d-5e04de321a35	0.04	0.01	ran
+2026-12-16T18:10:03Z	dataref	dataref02	cov/persona_labeling_campaign__segr_campaign_info_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:10:04Z	dataref	dataref02	cov/persona_labeling_scratch__cce_camp_resp_v2_p2_credit.sql	a34e63cf-dbdc-4599-a45c-bbe360181f8b	0.04	0.01	ran
+2026-12-16T18:10:04Z	dataref	dataref02	cov/persona_labeling_scratch__cce_camp_resp_v2_p3_send.sql	bf8b2841-638b-4385-8aef-3e6fe9373762	0.08	0.03	ran
+2026-12-16T18:10:05Z	dataref	dataref02	cov/persona_labeling_scratch__cce_camp_resp_v2_p4_band.sql	0a3c9784-7466-489b-b7e7-719d7efe94ce	0.06	0.03	ran
+2026-12-16T18:10:05Z	dataref	dataref02	cov/persona_labeling_scratch__cce_camp_text_cust_v3.sql	39912ff4-6e1a-474e-8826-fc6859d3f6dd	0.06	0.02	ran
+2026-12-16T18:10:05Z	dataref	dataref02	cov/persona_labeling_campaign__cce_camp_send_mapstatus_c0831_v3.sql	c4261e7d-a25f-4c71-a753-71f964a1f016	0.04	0.04	ran
+2026-12-16T18:10:05Z	dataref	dataref02	cov/persona_labeling_campaign__segx_campaign_group_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:10:06Z	dataref	dataref02	cov/persona_labeling_campaign__cce_dim_item_omni_v1.sql	373adffe-14fb-4be6-a18b-acefb0ec0b22	0.10	0.10	ran
+2026-12-16T18:10:08Z	dataref	dataref02	cov/persona_labeling_campaign__segx_campaign_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:10:08Z	dataref	dataref02	cov/persona_labeling_campaign__cce_dim_item_omni_v1r2_copy.sql	a32d0878-ddaf-4d22-bb4c-9b2cc8d04c49	0.10	0.10	ran
+2026-12-16T18:10:09Z	dataref	dataref02	cov/persona_labeling_campaign__cce_dim_item_omni_withhealth_v1.sql	dec73e4f-33c7-4cad-8064-668eadbac3cb	0.10	0.10	ran
+2026-12-16T18:10:09Z	dataref	dataref02	cov/persona_labeling_scratch__cce_f37_demog_v1.sql	161d680d-c6d2-4011-bb19-0f1887402180	0.05	0.06	ran
+2026-12-16T18:10:09Z	dataref	dataref02	cov/persona_labeling_campaign__cce_dim_item_omni_withhealth_v2.sql	c7d09af6-e127-41a5-8758-cd690b38ff49	0.12	0.12	ran
+2026-12-16T18:10:10Z	dataref	dataref02	cov/persona_labeling_campaign__cce_f_cds_ext_history_v2.sql	8c5d0e9d-5771-4da0-84ee-16f3ded841a6	0.10	0.10	ran
+2026-12-16T18:10:11Z	dataref	dataref02	cov/persona_labeling_campaign__segx_campaign_window_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:10:11Z	dataref	dataref02	cov/persona_labeling_campaign__cce_f_cds_ext_scores_v1.sql	da69645e-5610-47b2-be36-15745fb48471	0.11	0.11	ran
+2026-12-16T18:10:12Z	dataref	dataref02	browse.sql	147af42e-4d0f-4fba-a3d9-51e42f8253c6	16.54	16.54	ran
+2026-12-16T18:10:12Z	dataref	dataref02	cov/persona_labeling_campaign__cce_f_cds_ext_v1.sql	b82e7bb3-cbf9-44c0-919d-cd6c8c2acaf0	0.10	0.10	ran
+2026-12-16T18:10:13Z	dataref	dataref02	cov/persona_labeling_campaign__cce_f_l0_rich_v1.sql	9665676f-742a-4b3d-aa75-979fb2ae9efd	0.06	0.06	ran
+2026-12-16T18:10:13Z	dataref	dataref02	cov/persona_labeling_scratch__cce_camp_labels_norx_v4.sql	-	0.42	0.00	dry only
+2026-12-16T18:10:14Z	dataref	dataref02	cov/persona_labeling_campaign__cce_f_l0_rich_v2.sql	da35d476-3818-4503-9e7a-0db3b2b64f87	0.06	0.06	ran
+2026-12-16T18:10:14Z	dataref	dataref02	cov/persona_labeling_scratch__cce_geo_bls_laus_county_v1.sql	d64fcee1-d28c-47df-bdb4-ccb2034d7031	0.00	0.01	ran
+2026-12-16T18:10:14Z	dataref	dataref02	cov/persona_labeling_scratch__cce_geo_comp_refresh_zcta_v1.sql	52d1e6be-d928-4159-91ba-ae9f024ca4e2	0.00	0.01	ran
+2026-12-16T18:10:15Z	dataref	dataref02	cov/persona_labeling_campaign__cce_f_scply_p1_v1.sql	83ef9203-d3a2-41d6-b663-c35fdb0c006e	5.32	5.32	ran
+2026-12-16T18:10:16Z	dataref	dataref02	cov/persona_labeling_scratch__cce_camp_resp_v2.sql	-	0.03	0.00	dry only
+2026-12-16T18:10:16Z	dataref	dataref02	cov/persona_labeling_scratch__cce_geo_fema_declarations_v1.sql	558fa992-e2f0-421f-949b-741916eeebf7	0.00	0.01	ran
+2026-12-16T18:10:16Z	dataref	dataref02	cov/persona_labeling_scratch__cce_geo_g1_zcta_v1.sql	11951a69-e74a-4b03-a28b-fc7097f99031	0.00	0.01	ran
+2026-12-16T18:10:18Z	dataref	dataref02	cov/persona_labeling_scratch__cce_geo_store_zip_map_v1.sql	ad4a3c2c-2966-4795-a35e-c3bf651196ee	0.00	0.01	ran
+2026-12-16T18:10:18Z	dataref	dataref02	cov/persona_labeling_scratch__cce_geo_store_points_v1.sql	ff76f1ce-190a-48a9-8fe0-15db9a203695	0.00	0.01	ran
+2026-12-16T18:10:18Z	dataref	dataref02	cov/persona_labeling_scratch__cce_camp_resp_v2_crep03_d90.sql	-	0.02	0.00	dry only
+2026-12-16T18:10:19Z	dataref	dataref02	cov/persona_labeling_scratch__cce_geo_g4_month_v1.sql	bc3accb0-9d93-4b5b-912a-92ef8cf3231f	0.02	0.02	ran
+2026-12-16T18:10:20Z	dataref	dataref02	cov/persona_labeling_scratch__cce_idmap_precut_c0831_v1.sql	4f451f4b-4c71-4a14-b424-013a19e99e2f	0.05	0.05	ran
+2026-12-16T18:10:21Z	dataref	dataref02	cov/persona_labeling_scratch__cce_camp_resp_v2_p1_day.sql	-	0.04	0.00	dry only
+2026-12-16T18:10:21Z	dataref	dataref02	cov/persona_labeling_campaign__cce_l0_coim_price_dlvr_v1.sql	f7234333-bea0-46fc-84cc-262699ec8925	0.50	0.50	ran
+2026-12-16T18:10:21Z	dataref	dataref02	cov/persona_labeling_scratch__cce_h05_x13s_v1.sql	bf2470eb-6872-4af7-bbef-08ee129352b7	0.87	0.87	ran
+2026-12-16T18:10:22Z	dataref	dataref02	cov/persona_labeling_campaign__cce_l0_coim_price_dlvr_v2.sql	4ef0256c-9518-4cee-b03c-5db88018fc55	0.50	0.50	ran
+2026-12-16T18:10:23Z	dataref	dataref02	cov/persona_labeling_scratch__cce_camp_resp_v2_p2_credit.sql	-	0.04	0.00	dry only
+2026-12-16T18:10:23Z	dataref	dataref02	cov/persona_labeling_campaign__cce_labels_semilong_anchor_v1.sql	83b1c800-3a35-41e7-9404-bb76b421e87a	0.86	0.86	ran
+2026-12-16T18:10:24Z	dataref	dataref02	cov/persona_labeling_campaign__cce_labels_semilong_anchor_v2.sql	982e154b-e954-4951-a4f6-3449b43de21b	0.86	0.86	ran
+2026-12-16T18:10:24Z	dataref	dataref02	cov/persona_labeling_campaign__cce_l0_rich_lines_v1.sql	ed705380-4759-46e5-b1a6-a2d36e190eed	25.36	25.36	ran
+2026-12-16T18:10:25Z	dataref	dataref02	cov/persona_labeling_campaign__cce_labels_semilong_p1_v1.sql	56d4e194-c682-4b83-8080-6a0d7032d9f5	1.76	1.76	ran
+2026-12-16T18:10:25Z	dataref	dataref02	cov/persona_labeling_campaign__cce_labels_semilong_p1_v2.sql	fa2e0231-3338-4b56-98a6-1dd9dccab59d	1.76	1.76	ran
+2026-12-16T18:10:26Z	dataref	dataref02	cov/persona_labeling_scratch__cce_camp_resp_v2_p3_send.sql	-	0.08	0.00	dry only
+2026-12-16T18:10:26Z	dataref	dataref02	cov/persona_labeling_campaign__cce_labels_semilong_p1_v3.sql	8a7e9d13-f554-4e43-b403-e729df2fec49	3.09	3.09	ran
+2026-12-16T18:10:27Z	dataref	dataref02	cov/persona_labeling_campaign__cce_store_format_v1.sql	38dad602-cbd8-4aba-bdef-92c1f953c2dd	0.00	0.01	ran
+2026-12-16T18:10:28Z	dataref	dataref02	cov/persona_labeling_campaign__cce_untyped_msg_items_v1.sql	d5e8f180-fe58-476a-a85d-92b382f1b19c	0.00	0.01	ran
+2026-12-16T18:10:28Z	dataref	dataref02	cov/campaign_raw__crm_campaigns_v1.sql	1ff0a596-7751-4c63-95cc-169f6df09dec	0.00	0.01	ran
+2026-12-16T18:10:29Z	dataref	dataref02	cov/persona_labeling_scratch__cce_camp_resp_v2_p4_band.sql	-	0.06	0.00	dry only
+2026-12-16T18:10:29Z	dataref	dataref02	cov/campaign_raw__crm_program_windows_v1.sql	57007a64-b3b1-4967-9f75-dc05905305d3	0.00	0.01	ran
+2026-12-16T18:10:29Z	dataref	dataref02	cov/campaign_raw__crm_message_campaign_names_v1.sql	fbbad1d4-5c59-464b-be83-e4161ba63b8b	0.00	0.01	ran
+2026-12-16T18:10:31Z	dataref	dataref02	cov/persona_labeling_scratch__cce_camp_text_cust_v3.sql	-	0.06	0.00	dry only
+2026-12-16T18:10:31Z	dataref	dataref02	cov/campaign_raw__crm_sent_customer_totals_v1.sql	9cb4a6ab-b671-4759-aeb3-9778887cc646	2.26	2.26	ran
+2026-12-16T18:10:32Z	dataref	dataref02	cov/campaign_features_level_2__customer_data_store_history_v2.sql	e774da6e-b705-4187-a1f3-229bf896c305	0.10	0.10	ran
+2026-12-16T18:10:33Z	dataref	dataref02	cov/campaign_features_level_2__customer_data_store_joined_v1.sql	1d2415ce-6d6d-43b3-a2c4-ca7d2c627010	0.10	0.10	ran
+2026-12-16T18:10:33Z	dataref	dataref02	cov/campaign_labels__customer_day_outcomes_v2.sql	913be879-63fc-4cee-8c8c-4bbf044ce905	0.86	0.86	ran
+2026-12-16T18:10:33Z	dataref	dataref02	cov/campaign_features_level_2__customer_data_store_scores_v1.sql	bbbfffd5-0950-45e9-be7e-5dc006c6d42f	0.11	0.11	ran
+2026-12-16T18:10:33Z	dataref	dataref02	cov/persona_labeling_scratch__cce_f37_demog_v1.sql	-	0.05	0.00	dry only
+2026-12-16T18:10:34Z	dataref	dataref02	cov/campaign_labels__customer_day_outcomes_v1.sql	e301ebf1-2961-4ec3-a41c-6c8757240c94	0.86	0.86	ran
+2026-12-16T18:10:35Z	dataref	dataref02	cov/campaign_features_level_2__customer_line_summary_rich_v1.sql	10001b1e-311c-47cb-869f-dd40d3a409a8	0.06	0.06	ran
+2026-12-16T18:10:35Z	dataref	dataref02	cov/campaign_features_level_1__customer_demographics_v1.sql	9790eeca-2f4d-4b0e-87da-9fe1a33f5420	0.05	0.06	ran
+2026-12-16T18:10:36Z	dataref	dataref02	cov/persona_labeling_scratch__cce_geo_bls_laus_county_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:10:36Z	dataref	dataref02	cov/campaign_features_level_2__customer_line_summary_rich_v2.sql	13273bfc-1921-44f8-a0ac-3d9b54ff198c	0.06	0.06	ran
+2026-12-16T18:10:36Z	dataref	dataref02	cov/campaign_raw__geo_fema_declarations_v1.sql	41a4f5ee-22c5-4067-bb7a-774b90ca1e0f	0.00	0.01	ran
+2026-12-16T18:10:37Z	dataref	dataref02	cov/campaign_raw__geo_comp_refresh_zcta_v1.sql	86be904e-3202-4283-a917-9f515f31d197	0.00	0.01	ran
+2026-12-16T18:10:37Z	dataref	dataref02	cov/campaign_raw__geo_g1_zcta_v1.sql	65774520-fec1-4957-9e45-5e580d46b519	0.00	0.01	ran
+2026-12-16T18:10:39Z	dataref	dataref02	cov/persona_labeling_scratch__cce_geo_comp_refresh_zcta_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:10:39Z	dataref	dataref02	cov/campaign_raw__geo_store_points_v1.sql	d644883b-b1f4-4624-80ca-5981fa5ad608	0.00	0.01	ran
+2026-12-16T18:10:40Z	dataref	dataref02	cov/campaign_raw__geo_store_zip_map_v1.sql	fc9000d5-c30d-4e9f-8a5b-e2a2e3019e43	0.00	0.01	ran
+2026-12-16T18:10:40Z	dataref	dataref02	cov/campaign_raw__geo_g4_month_v1.sql	99ea38b2-7b6c-40fb-8032-0e78a2478a88	0.02	0.02	ran
+2026-12-16T18:10:40Z	dataref	dataref02	cov/campaign_raw__item_dimension_round2_copy_v1.sql	a3f32ceb-1236-4044-9d40-753a98135ce9	0.10	0.10	ran
+2026-12-16T18:10:41Z	dataref	dataref02	cov/campaign_raw__item_dimension_v1.sql	8c72e379-d6f4-46d0-9cf1-e65c88086e68	0.10	0.10	ran
+2026-12-16T18:10:41Z	dataref	dataref02	cov/persona_labeling_scratch__cce_geo_fema_declarations_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:10:41Z	dataref	dataref02	cov/campaign_raw__item_dimension_with_health_v1.sql	9ddcded1-87b7-45e3-b04e-7ed82f354c38	0.10	0.10	ran
+2026-12-16T18:10:43Z	dataref	dataref02	cov/campaign_raw__item_dimension_with_health_v2.sql	d765aaf0-aa2a-48b3-996a-56860261deff	0.12	0.12	ran
+2026-12-16T18:10:44Z	dataref	dataref02	cov/persona_labeling_scratch__cce_geo_g1_zcta_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:10:44Z	dataref	dataref02	cov/campaign_features_level_1__message_types_v1.sql	53f51c74-db44-4f93-9108-d7e4442f1489	0.00	0.01	ran
+2026-12-16T18:10:44Z	dataref	dataref02	cov/campaign_features_level_1__message_types_v2.sql	99c3c911-844f-4ab4-bbe6-b16b7dc1f759	0.00	0.01	ran
+2026-12-16T18:10:44Z	dataref	dataref02	cov/cds_core__message_meta_data1.sql	eac0194d-e474-4bc2-9451-b4f8780f7cd2	0.00	0.01	ran
+2026-12-16T18:10:45Z	dataref	dataref02	cov/campaign_raw__order_line_price_delivery_v1.sql	72181e4a-34c6-443a-aab3-f95c51497fb4	0.50	0.50	ran
+2026-12-16T18:10:46Z	dataref	dataref02	cov/campaign_raw__order_line_price_delivery_v2.sql	0f5fbc9f-7989-4a4b-a548-15f630bdd66f	0.50	0.50	ran
+2026-12-16T18:10:46Z	dataref	dataref02	cov/persona_labeling_scratch__cce_geo_g4_month_v1.sql	-	0.02	0.00	dry only
+2026-12-16T18:10:48Z	dataref	dataref02	cov/campaign_raw__segment_r_campaign_groups_v1.sql	ffbee602-beb7-4c06-81a3-e6c072c923e8	0.00	0.01	ran
+2026-12-16T18:10:48Z	dataref	dataref02	cov/campaign_raw__segment_r_campaign_matches_v1.sql	dd672f54-3995-4a90-873d-7c4f0e6c1f9d	0.00	0.01	ran
+2026-12-16T18:10:48Z	dataref	dataref02	cov/campaign_features_level_1__sampling_days_v1.sql	aa21ca17-643e-4805-af67-0b30a26a2f03	0.00	0.01	ran
+2026-12-16T18:10:48Z	dataref	dataref02	cov/campaign_raw__segment_r_campaign_windows_v1.sql	48d91ab7-e9cf-4500-8232-660a3b2b9e63	0.00	0.01	ran
+2026-12-16T18:10:49Z	dataref	dataref02	cov/persona_labeling_scratch__cce_geo_store_points_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:10:49Z	dataref	dataref02	cov/campaign_raw__segment_r_campaigns_v1.sql	d7a69cc3-601b-4c3c-a293-29f81be4837a	0.00	0.01	ran
+2026-12-16T18:10:50Z	dataref	dataref02	cov/campaign_raw__purchase_lines_rich_v1.sql	57cdcf4b-97d1-4c44-9c09-700a20d9f545	25.36	25.36	ran
+2026-12-16T18:10:51Z	dataref	dataref02	cov/campaign_raw__segment_r_segments_v1.sql	5b0f0c2b-cb73-4166-aed9-74eb754948d9	0.00	0.01	ran
+2026-12-16T18:10:52Z	dataref	dataref02	cov/persona_labeling_campaign__segmentr_segments_v1.sql	409a99e5-8ea3-40f4-b500-a8369db6f143	0.00	0.01	ran
+2026-12-16T18:10:52Z	dataref	dataref02	cov/persona_labeling_scratch__cce_geo_store_zip_map_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:10:52Z	dataref	dataref02	cov/persona_labeling_campaign__segx_campaign_group_v1.sql	407f3d16-8cd1-4dac-8716-cd50f0767e4d	0.00	0.01	ran
+2026-12-16T18:10:53Z	dataref	dataref02	cov/persona_labeling_campaign__segx_campaign_v1.sql	dd39d9a6-2447-45e8-9fe5-c3680b3a988a	0.00	0.01	ran
+2026-12-16T18:10:54Z	dataref	dataref02	cov/persona_labeling_campaign__segr_campaign_info_v1.sql	fb2b3761-54cd-4567-bc06-60362e348197	0.00	0.01	ran
+2026-12-16T18:10:54Z	dataref	dataref02	cov/persona_labeling_scratch__cce_h05_x13s_v1.sql	-	0.87	0.00	dry only
+2026-12-16T18:10:54Z	dataref	dataref02	cov/persona_labeling_campaign__segx_campaign_window_v1.sql	8cb02218-dd17-4d95-af75-1ad4c2e03c9d	0.00	0.01	ran
+2026-12-16T18:10:55Z	dataref	dataref02	cov/campaign_features_level_1__store_format_v1.sql	d67c3e3f-5cf1-4120-a92d-af87a4053f96	0.00	0.01	ran
+2026-12-16T18:10:56Z	dataref	dataref02	cov/persona_labeling_scratch__cce_idmap_precut_c0831_v1.sql	-	0.05	0.00	dry only
+2026-12-16T18:10:56Z	dataref	dataref02	cov/gpa_wplus_stg__v_message_metadata_cp_adhoc.sql	67b57a93-9ba6-4a6c-b9a7-d58858316811	0.00	0.01	ran
+2026-12-16T18:10:57Z	dataref	dataref02	cov/campaign_features_level_2__spend_same_period_last_year_v1.sql	910f7729-4a30-48e1-b9a3-99a3f5c328df	5.32	5.32	ran
+2026-12-16T18:10:57Z	dataref	dataref02	cov/campaign_features_level_1__untyped_message_items_v1.sql	5b6d1b2f-1940-4fe3-a601-c8c96a95d158	0.00	0.01	ran
+2026-12-16T18:12:29Z	dataref	dataref02	acc1.sql	-	0.00	0.00	dry only
+2026-12-16T18:12:31Z	dataref	dataref02	acc2.sql	-	0.00	0.00	dry only
+2026-12-16T18:12:35Z	dataref	dataref02	acc4.sql	-	0.00	0.00	dry only
+2026-12-16T18:13:04Z	dataref	dataref02	acc5.sql	-	0.00	0.00	dry only
+2026-12-16T18:13:47Z	dataref	dataref02	cov/persona_labeling_campaign__cce_item_week_price_pool_v1.sql	-	0.41	0.00	dry only
+2026-12-16T18:13:49Z	dataref	dataref02	cov/persona_labeling_campaign__cce_l0_fulfil_v0.sql	-	1.39	0.00	dry only
+2026-12-16T18:13:51Z	dataref	dataref02	cov/persona_labeling_campaign__cce_l0_fulfil_withhealth_v1.sql	-	1.39	0.00	dry only
+2026-12-16T18:13:54Z	dataref	dataref02	cov/persona_labeling_campaign__cce_l0_lines_ext2y_norx_v1.sql	-	21.28	0.00	dry only
+2026-12-16T18:13:56Z	dataref	dataref02	cov/persona_labeling_campaign__cce_l0_lines_ext2y_older_withhealth_v1.sql	-	0.33	0.00	dry only
+2026-12-16T18:13:58Z	dataref	dataref02	cov/persona_labeling_campaign__cce_l0_online_lines_v0.sql	-	3.02	0.00	dry only
+2026-12-16T18:14:00Z	dataref	dataref02	cov/persona_labeling_campaign__cce_l0_online_lines_withhealth_v1.sql	-	2.98	0.00	dry only
+2026-12-16T18:14:02Z	dataref	dataref02	cov/persona_labeling_campaign__cce_l0_store_lines_v0.sql	-	9.46	0.00	dry only
+2026-12-16T18:14:04Z	dataref	dataref02	cov/persona_labeling_campaign__cce_l0_store_lines_withhealth_v1.sql	-	9.41	0.00	dry only
+2026-12-16T18:14:06Z	dataref	dataref02	cov/persona_labeling_campaign__cce_p5_daily_wh_v1.sql	-	1.43	0.00	dry only
+2026-12-16T18:14:08Z	dataref	dataref02	cov/campaign_features_level_1__daily_customer_activity_with_health_v1.sql	-	1.43	0.00	dry only
+2026-12-16T18:14:10Z	dataref	dataref02	cov/campaign_features_level_2__item_weekly_price_v1.sql	-	0.41	0.00	dry only
+2026-12-16T18:14:12Z	dataref	dataref02	cov/campaign_raw__online_fulfilment_lines_universe_v0.sql	-	1.39	0.00	dry only
+2026-12-16T18:14:14Z	dataref	dataref02	cov/campaign_raw__online_fulfilment_lines_with_health_v1.sql	-	1.39	0.00	dry only
+2026-12-16T18:14:17Z	dataref	dataref02	cov/campaign_raw__online_order_lines_universe_v0.sql	-	3.02	0.00	dry only
+2026-12-16T18:14:19Z	dataref	dataref02	cov/campaign_raw__online_order_lines_with_health_v1.sql	-	2.98	0.00	dry only
+2026-12-16T18:14:21Z	dataref	dataref02	cov/campaign_raw__purchase_lines_health_free_v1.sql	-	21.28	0.00	dry only
+2026-12-16T18:14:23Z	dataref	dataref02	cov/campaign_raw__purchase_lines_older_with_health_v1.sql	-	0.33	0.00	dry only
+2026-12-16T18:14:25Z	dataref	dataref02	cov/persona_labeling_campaign__segment_campaign_match_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:14:27Z	dataref	dataref02	cov/campaign_raw__segment_r_campaign_match_v1.sql	-	0.00	0.00	dry only
+2026-12-16T18:14:29Z	dataref	dataref02	cov/campaign_raw__segment_r_campaign_receivers_v1.sql	-	33.04	0.00	dry only
+2026-12-16T18:14:31Z	dataref	dataref02	cov/persona_labeling_campaign__segx_receiver_v1.sql	-	33.04	0.00	dry only
+2026-12-16T18:14:33Z	dataref	dataref02	cov/campaign_raw__store_order_lines_universe_v0.sql	-	9.46	0.00	dry only
+2026-12-16T18:14:35Z	dataref	dataref02	cov/campaign_raw__store_order_lines_with_health_v1.sql	-	9.41	0.00	dry only
+2026-12-16T18:14:45Z	dataref	dataref02	cov/campaign_features_level_1__daily_customer_activity_with_health_v1.sql	71a4909a-843a-40b9-95a6-580afb0042fe	1.43	1.43	ran
+2026-12-16T18:14:45Z	dataref	dataref02	cov/campaign_features_level_2__item_weekly_price_v1.sql	032fde24-54d3-419e-b25e-8e56c86fe13b	0.41	0.41	ran
+2026-12-16T18:14:45Z	dataref	dataref02	cov/campaign_raw__online_order_lines_with_health_v1.sql	51a6d921-b1b5-453b-9267-3beb04557440	2.98	2.99	ran
+2026-12-16T18:14:45Z	dataref	dataref02	cov/campaign_raw__online_fulfilment_lines_universe_v0.sql	6506f4f9-b9b1-47ef-8789-8d614c0bb9e7	1.39	1.39	ran
+2026-12-16T18:14:45Z	dataref	dataref02	cov/campaign_raw__online_order_lines_universe_v0.sql	29902449-5199-4fdd-9eaf-7e4a15c102f3	3.02	3.02	ran
+2026-12-16T18:14:45Z	dataref	dataref02	cov/campaign_raw__online_fulfilment_lines_with_health_v1.sql	29102e98-5bdb-422e-b649-8551188abe79	1.39	1.39	ran
+2026-12-16T18:14:49Z	dataref	dataref02	cov/campaign_raw__purchase_lines_older_with_health_v1.sql	55f66aa2-96b7-4b29-bb96-8e2798b99dbd	0.33	0.33	ran
+2026-12-16T18:14:49Z	dataref	dataref02	cov/campaign_raw__segment_r_campaign_match_v1.sql	16c5d76b-6157-4f26-95cf-c5c4444e4478	0.00	0.01	ran
+2026-12-16T18:14:52Z	dataref	dataref02	cov/campaign_raw__purchase_lines_health_free_v1.sql	ce1d0859-b975-4811-8745-dc1d4c1baa40	21.28	21.28	ran
+2026-12-16T18:14:52Z	dataref	dataref02	cov/campaign_raw__store_order_lines_with_health_v1.sql	a9368d7a-8d4b-4e26-ad84-d04e125d2a68	9.41	9.41	ran
+2026-12-16T18:14:53Z	dataref	dataref02	cov/campaign_raw__store_order_lines_universe_v0.sql	dcfb3920-1fca-47c7-98cb-9037c093f258	9.46	9.47	ran
+2026-12-16T18:14:57Z	dataref	dataref02	cov/campaign_raw__segment_r_campaign_receivers_v1.sql	63b39e5a-0fc9-4d29-bbc3-d2c9e6010364	33.04	33.04	ran
+2026-12-16T18:17:09Z	dataref	dataref02	rpc/campaign_outcomes_v3.sql	-	4.65	0.00	dry only
+2026-12-16T18:17:11Z	dataref	dataref02	rpc/campaign_send_history_v3.sql	-	24.69	0.00	dry only
+2026-12-16T18:17:13Z	dataref	dataref02	rpc/customer_day_rows_v2.sql	-	1.25	0.00	dry only
+2026-12-16T18:17:15Z	dataref	dataref02	rpc/online_order_lines_with_health_v1.sql	-	4.48	0.00	dry only
+2026-12-16T18:17:18Z	dataref	dataref02	rpc/purchase_lines_health_free_v1.sql	-	18.19	0.00	dry only
+2026-12-16T18:17:20Z	dataref	dataref02	rpc/store_order_lines_with_health_v1.sql	-	14.11	0.00	dry only
+2026-12-16T18:17:38Z	dataref	dataref02	rpc/crm_activity_daily_v1.sql	-	235.89	0.00	refused over cap
+2026-12-16T18:17:38Z	dataref	dataref02	rpc/crm_engagement_daily_v1.sql	-	329.95	0.00	refused over cap
+2026-12-16T18:17:40Z	dataref	dataref02	rpc/campaign_outcomes_v3.sql	23a5d15a-b714-4f94-b446-8fd654c1bcff	4.65	4.65	ran
+2026-12-16T18:17:41Z	dataref	dataref02	rpc/customer_day_rows_v2.sql	bc442e91-c294-4ca9-a898-6d93608844ad	1.25	1.25	ran
+2026-12-16T18:17:41Z	dataref	dataref02	rpc/campaign_send_history_v3.sql	6dfc534d-9dd1-48c7-8ae6-77ea573b3a5b	24.69	24.69	ran
+2026-12-16T18:17:43Z	dataref	dataref02	rpc/daily_customer_category_activity_v1.sql	04c788ab-92b3-405a-bb6b-a51d0dee34df	42.09	42.09	ran
+2026-12-16T18:17:43Z	dataref	dataref02	rpc/daily_customer_trips_v1.sql	858a6e5e-4940-4276-b14c-4152eb4a58c3	5.02	5.02	ran
+2026-12-16T18:17:43Z	dataref	dataref02	rpc/online_order_lines_with_health_v1.sql	daf7178b-2028-4b6e-996c-fef7964e649b	4.48	4.48	ran
+2026-12-16T18:17:44Z	dataref	dataref02	rpc/daily_customer_order_days_v3.sql	53e307c0-5f95-427f-b01f-8768fbe6b945	112.53	112.53	ran
+2026-12-16T18:17:45Z	dataref	dataref02	rpc/purchase_lines_health_free_v1.sql	940b732e-3681-47e0-8745-b7207fdda294	18.19	18.19	ran
+2026-12-16T18:17:45Z	dataref	dataref02	rpc/store_order_lines_with_health_v1.sql	4a0eae36-8266-4b0e-b52f-595cb960c8ea	14.11	14.11	ran
+2026-12-16T18:18:08Z	dataref	dataref02	rpc/crm_engagement_daily_v1.sql	53dd0272-83da-479d-b102-11c4ae07e101	329.95	329.95	ran
+2026-12-16T18:18:10Z	dataref	dataref02	rpc/crm_activity_daily_v1.sql	5cb5c21d-4900-4f71-acd5-ad1893608294	235.89	235.89	ran
+2026-12-16T18:19:18Z	dataref	dataref02	cov2/cdi_anallytics_ms__acc_page_clickstream.sql	-	0.00	0.00	dry only
+2026-12-16T18:19:20Z	dataref	dataref02	cov2/cdi_anallytics_ms__cpc_clickstream.sql	-	0.00	0.00	dry only
+2026-12-16T18:19:22Z	dataref	dataref02	cov2/campaign_raw__crm_sends_with_window_v1.sql	-	108.12	0.00	dry only
+2026-12-16T18:19:24Z	dataref	dataref02	cov2/campaign_labels__customer_day_outcomes_v3.sql	-	0.86	0.00	dry only
+2026-12-16T18:19:27Z	dataref	dataref02	cov2/campaign_features_level_1__customer_day_rows_with_split_v2.sql	-	1.35	0.00	dry only
+2026-12-16T18:19:29Z	dataref	dataref02	cov2/campaign_labels__customer_day_spend_outcomes_v2.sql	-	1.29	0.00	dry only
+2026-12-16T18:19:31Z	dataref	dataref02	cov2/campaign_labels__customer_day_stage_outcomes_v3.sql	-	1.29	0.00	dry only
+2026-12-16T18:19:33Z	dataref	dataref02	cov2/campaign_labels__customer_day_walmart_plus_signup_outcomes_v2.sql	-	0.00	0.00	dry only
+2026-12-16T18:19:35Z	dataref	dataref02	cov2/cds_core__message_meta_data1.sql	-	0.00	0.00	dry only
+2026-12-16T18:19:37Z	dataref	dataref02	cov2/campaign_labels__outcomes_union_v1.sql	-	2.62	0.00	dry only
+2026-12-16T18:19:40Z	dataref	dataref02	cov2/campaign_labels__outcomes_union_v2.sql	-	3.96	0.00	dry only
+2026-12-16T18:19:42Z	dataref	dataref02	cov2/campaign_raw__purchase_lines_b20_64_v1.sql	-	0.10	0.00	dry only
+2026-12-16T18:19:44Z	dataref	dataref02	cov2/campaign_raw__purchase_lines_health_delta_v1.sql	-	0.35	0.00	dry only
+2026-12-16T18:19:47Z	dataref	dataref02	cov2/campaign_raw__purchase_lines_health_free_customer_rows_v1.sql	-	46.64	0.00	dry only
+2026-12-16T18:19:49Z	dataref	dataref02	cov2/campaign_raw__purchase_lines_health_free_item_pool_v1.sql	-	0.53	0.00	dry only
+2026-12-16T18:19:51Z	dataref	dataref02	cov2/gpa_wplus_stg__v_message_metadata_cp_adhoc.sql	-	0.00	0.00	dry only
+2026-12-16T18:20:01Z	dataref	dataref02	cov2/cdi_anallytics_ms__acc_page_clickstream.sql	d8ace457-d634-4cf9-812f-0bc376396d71	0.00	0.01	ran
+2026-12-16T18:20:01Z	dataref	dataref02	cov2/cdi_anallytics_ms__cpc_clickstream.sql	a4186e94-18a0-4d7c-99c2-390548d91de1	0.00	0.01	ran
+2026-12-16T18:20:02Z	dataref	dataref02	cov2/campaign_features_level_1__customer_day_rows_with_split_v2.sql	b204c99a-4d44-4f3f-8f33-fbf5d9e77af2	1.35	1.35	ran
+2026-12-16T18:20:04Z	dataref	dataref02	cov2/campaign_labels__customer_day_spend_outcomes_v2.sql	a2aeeb81-26c2-4984-a41f-2ec820fd261a	1.29	1.29	ran
+2026-12-16T18:20:04Z	dataref	dataref02	cov2/campaign_labels__customer_day_outcomes_v3.sql	a7be0972-09b0-42a2-97c4-f20643c9f99f	0.86	0.86	ran
+2026-12-16T18:20:05Z	dataref	dataref02	cov2/campaign_labels__customer_day_walmart_plus_signup_outcomes_v2.sql	ed933e88-e3cf-4cc9-b1bf-9e17dfdc3641	0.00	0.00	ran
+2026-12-16T18:20:07Z	dataref	dataref02	cov2/cds_core__message_meta_data1.sql	2928f339-26bb-49fd-aa1f-01c591a391bb	0.00	0.01	ran
+2026-12-16T18:20:07Z	dataref	dataref02	cov2/campaign_labels__customer_day_stage_outcomes_v3.sql	903dd2ab-e981-43f8-9c23-d8fc017ccf90	1.29	1.29	ran
+2026-12-16T18:20:09Z	dataref	dataref02	cov2/campaign_labels__outcomes_union_v1.sql	f2f67906-f5ef-4050-8e91-d90efb389d10	2.62	2.62	ran
+2026-12-16T18:20:10Z	dataref	dataref02	cov2/campaign_labels__outcomes_union_v2.sql	3212d0d2-03cd-4264-b815-4b2213459182	3.96	3.96	ran
+2026-12-16T18:20:11Z	dataref	dataref02	cov2/campaign_raw__purchase_lines_health_delta_v1.sql	34b3a4ba-e75f-4b01-8eb6-977de9ffbc96	0.35	0.36	ran
+2026-12-16T18:20:11Z	dataref	dataref02	cov2/campaign_raw__purchase_lines_health_free_item_pool_v1.sql	fe907200-7969-4d94-bfd7-58ca97ce3e9d	0.53	0.53	ran
+2026-12-16T18:20:14Z	dataref	dataref02	cov2/gpa_wplus_stg__v_message_metadata_cp_adhoc.sql	12e04b79-a1a7-4eaa-bc80-97868a6a8bed	0.00	0.01	ran
+2026-12-16T18:20:21Z	dataref	dataref02	cov2/campaign_raw__purchase_lines_health_free_customer_rows_v1.sql	e06f767a-d3dd-4ce7-b700-636c5e98fd45	46.64	46.64	ran
+2026-12-16T18:20:28Z	dataref	dataref02	cov2/campaign_raw__crm_sends_with_window_v1.sql	3a338624-d7d0-489f-8cc8-c40e9bc7ac78	108.12	108.12	ran

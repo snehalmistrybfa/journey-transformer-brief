@@ -1,0 +1,101 @@
+# Default modeling settings. Reasoning: docs/experiments/DECISION_LOG.md
+sampling:
+  pool: train_buckets_0_4_and_20_99          # about 27M ids
+  budget_customers: 5000000
+  unit: whole_customer
+  strata_from: pre_year_only                  # 2024-06-01..2025-05-31 for the 2025-06 window; roll forward each refit
+  tiers:                                      # rate relative to the lowest tier
+    inactive_pre_year: 1.0                    # pre-year level 0, incl. new-in-window ids
+    casual: 3.0                               # pre-year level 1 (added 2026-12-16; see DECISION_LOG.md s1)
+    active_no_sends: 2.0                      # pre-year level 2-4 and 0 sends in the pre-year
+    active_with_sends: 3.0                    # pre-year level 2-4 and 1+ sends
+  # rates and kish_share below were measured for the THREE-tier rule; re-run py/05_simple_rule.py
+  # with the casual tier before training and replace them.
+  measured_rates: {inactive_pre_year: 0.101, active_no_sends: 0.202, active_with_sends: 0.302}
+  weight_range: [3.3, 9.9]
+  kish_share: 0.83
+  tier_as_input_token: true
+  eval_buckets_5_9: {keep_all: true, weight: 1.0}
+  label_only_topup: {w_plus_trial: false}     # open question 1
+weights:
+  sampling_weight_in_loss: false              # stored on rows; Hajek estimates only
+  sampling_weight_if_on: {normalise: mean_1, clip: [0.5, 2.0]}
+  anchor_ipw_in_loss: false
+  transition:
+    class_weight: inverse_sqrt_share_within_start_level
+    class_weight_cap: 4.0
+    grow_bonus: 1.5
+    jump_bonus: 1.25
+  rare_binary_pos_weight: {rule: "min(10, sqrt((1-p)/p))", p_from: measured_train_share}
+  item_surprise: {rule: "min(-log p_freq, 5)", normalise: batch_mean}
+  per_customer_factor: inverse_sqrt_positions
+  max_within_task_ratio: 10.0
+  task_reduction: weighted_mean_in_batch      # sum(w*l)/sum(w), masked rows excluded
+  task_normaliser: {kind: early_loss, steps: [200, 1000], freeze_after: 1000}
+  task_weights: {transitions: 3.0, campaign_response: 2.0, w_plus: 2.0, new_items_subcats: 1.5,
+                 how_they_buy: 1.0, spend: 1.0, next_basket_all_items: 1.0, add_to_cart: 0.5,
+                 repeat_items: 0.3}
+  max_task_weight_ratio: 10.0
+  learned_task_balancing: off                 # uncertainty | gradnorm as options
+losses:
+  rare_binary: {kind: weighted_bce, bias_init: prior_log_odds, inference_shift: minus_log_pos_weight,
+                calibrate: isotonic_bucket_9}
+  transitions: {kind: weighted_softmax_ce, bias_init: log_class_share, inference_shift: minus_log_class_weight,
+                calibrate: per_class_isotonic_bucket_9, compare: [logit_adjusted_tau_1, focal_gamma_2, class_balanced_0_999]}
+  spend: {kind: huber, target: log1p, delta: 1.0}
+  counts: {kind: poisson_nll}
+  hours_to_next_session: {kind: huber, target: log1p, mask_if_none_30d: true}
+items:
+  vocab: about_100k
+  explore_head: {kind: full_softmax, kernel: cut_cross_entropy, target: multi_hot_normalised,
+                 target_weight: surprise_x_decay, decay_half_life_days: 7, temperature: {init: 0.07, clamp: [0.03, 1.0]},
+                 tie_embeddings: true}
+  new_item_head: {same_as: explore_head, mask_own_history: true}
+  repeat_head: {kind: asl, candidates: own_history, gamma_pos: 0, gamma_neg: 4, clip_m: 0.05, miss_weight: 4.0}
+  hierarchy: {subcategory: {kind: multi_hot_softmax, weight: 0.3}, category: {kind: multi_hot_softmax, weight: 0.1}}
+  gate: {kind: bce_on_repeat_share, weight: 0.2}
+  basket_size: {kind: poisson_nll, weight: 0.2}
+  fallback_no_cce: {kind: sampled_softmax, negatives: 8192, sampler: popularity_pow_0.75,
+                    logq: negatives_only, reject_positive_collisions: true}
+  inference: {score: one_matmul_all_items, mix: "g*q_repeat + (1-g)*p_explore", topk_per_head: 200,
+              dedupe: true, final_k: predicted_basket_size, calibrate: isotonic_bucket_9}
+batching:
+  stratify_by: tier
+  rare_quota_per_batch: {w_plus_any_positive: 1, email_click_positive: 2, transition_grow: 8}
+  customers_per_step: 512
+  grad_accum_to: 4096
+  pack_sequences: {max_tokens: 4096, attention: block_diagonal}
+  skip_heads_without_labels: true
+stability:
+  optimizer: {name: adamw, beta1: 0.9, beta2: 0.95, weight_decay: 0.05, no_decay: [bias, norm, embedding]}
+  lr_schedule: {warmup: linear, warmup_frac: 0.02, warmup_min_steps: 2000, decay: cosine, final_frac: 0.1}
+  grad_clip_norm: 1.0
+  precision: {compute: bf16, fp32: [logits_in_cce, loss_sums, softmax, task_normaliser]}
+  monitor: {every_steps: 100, batch_ess_share_min: 0.30, spike_rule: "loss > 3x 200-step mean"}
+  sim_test: {seeds: 5, configs: [natural_plain, three_tier_default, three_tier_weighted_loss],
+             pass: {metric_seed_spread_max_points: 1.5, spikes_after_warmup: 0, vs_single_task_max_drop: 0.10,
+                    calibration_rel_error_per_tier: 0.10}}
+
+# Browse heads (added 2026-12-16, after the session browsing source was confirmed readable).
+# Source and rules: docs/features/BROWSE_FEATURES_AND_LABELS.md
+heads:
+  add_to_cart:
+    enabled: true                 # was an optional extra task; now on by default
+    weight: 0.5
+    targets: [binary_next_session, line_count_next_session]
+    anchors: every_session
+    reads_up_to: t_minus_1
+  cart_abandoned_7d: {enabled: false, weight: 0.3}
+  session_to_order_1d: {enabled: false, weight: 0.3}
+  oos_then_switch_14d: {enabled: false, weight: 0.3}
+  first_app_use: {enabled: true, left_censored_before: 2023-03-15}
+browse_inputs:
+  source: annie.genai_ecomm_session_daily_summary_v_vw   # one row per session, from 2023-03-15
+  copy_to: campaign_raw.browse_sessions_v1               # read each day once, build from the copy
+  join: {from: cust_id, to: persona_labeling_scratch.idmap_pcid_all_v1.pg_cust_id}
+  drop_rows: [bot_excl_ind, sps_bot_ind, internal_sess_ind, exclude_session, bstc_dup_ind]
+  lookbacks_days: [7, 28, 91, 365]
+  identification_guard:
+    app_share_as_feature: true    # app sessions ~93-96 in 100 identified, website ~22-28 in 100
+    ablation_required: true       # re-run cold-start slices with browse features off
+  unidentified_sessions: {count_them: true, label_rows: false}   # never read as "no add-to-cart"

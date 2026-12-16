@@ -1,0 +1,9 @@
+{'table_schema': 'persona_labeling_scratch', 'table_name': 'cce_geo_fema_declarations_v1', 'cols': 'declarationTitle'}
+{'table_schema': 'persona_labeling_scratch', 'table_name': 'cce_geo_zbp_zip_v1', 'cols': 'naics_title'}
+{'table_schema': 'persona_labeling_scratch', 'table_name': 'cce_item_attr_v1', 'cols': 'prod_nm'}
+{'table_schema': 'persona_labeling_scratch', 'table_name': 'cce_item_attr_v1_1', 'cols': 'prod_nm'}
+{'table_schema': 'persona_labeling_scratch', 'table_name': 'cce_item_attr_v1_2', 'cols': 'prod_nm'}
+{'table_schema': 'persona_labeling_scratch', 'table_name': 'cce_vtext_item_names_v1', 'cols': 'prod_nm'}
+{'table_schema': 'campaign_raw', 'table_name': 'geo_fema_declarations_v1', 'cols': 'declaration_title'}
+{'table_schema': 'campaign_raw', 'table_name': 'geo_zbp_zip_v1', 'cols': 'industry_classification_title'}
+{'table_schema': 'persona_labeling_scratch', 'table_name': 'harm_d251_2bf712_distilled', 'cols': 'prod_nm'}

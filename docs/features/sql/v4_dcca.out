@@ -1,0 +1,7 @@
+dry run: 162.85 GB (external tables show 0 here; estimate their size another way)
+job 4d57a40b-b3af-4190-ae7f-19e818f9ecac: billed 162.85 GB
+budget: 104.820 TB billed since 2026-12-12T08:45Z (pause at 300 TB)
+{'hierarchy_level': 'subcategory', 'first_d': datetime.date(2024, 6, 1), 'last_d': datetime.date(2026, 11, 30), 'customers': 2565500.0, 'nodes': 6727.0, 'deal_rows': 0, 'neg_return_rows': 3076019, 'pos_return_rows': 26}
+{'hierarchy_level': 'all', 'first_d': datetime.date(2024, 6, 1), 'last_d': datetime.date(2026, 11, 30), 'customers': 2565500.0, 'nodes': 1.0, 'deal_rows': 0, 'neg_return_rows': 2228751, 'pos_return_rows': 23}
+{'hierarchy_level': 'category', 'first_d': datetime.date(2024, 6, 1), 'last_d': datetime.date(2026, 11, 30), 'customers': 2565500.0, 'nodes': 1771.0, 'deal_rows': 0, 'neg_return_rows': 2943250, 'pos_return_rows': 26}
+{'hierarchy_level': 'dept', 'first_d': datetime.date(2024, 6, 1), 'last_d': datetime.date(2026, 11, 30), 'customers': 2565500.0, 'nodes': 69.0, 'deal_rows': 0, 'neg_return_rows': 2644366, 'pos_return_rows': 26}

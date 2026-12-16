@@ -1,0 +1,5 @@
+-- buckets: none
+SELECT table_schema, table_name, STRING_AGG(column_name || ':' || data_type, ' ' ORDER BY ordinal_position) AS cols
+FROM `wmt-rev-cdi-prod`.`region-us`.INFORMATION_SCHEMA.COLUMNS
+WHERE table_name IN ('campaign_sends_v6','campaign_send_history_v4','item_attributes_v1','item_price_state_weekly_v1','item_deal_share_v1','customer_geo_keys_v4','category_hierarchy_v2','campaign_labels_v2','crm_visit_cmpgn_map_session_slim_copy_v1','store_order_lines_with_health_v1','online_order_lines_with_health_v1','purchase_lines_with_health_v1','customer_line_summary_rich_v2','item_weekly_price_v1','item_price_position_v1','daily_customer_order_days_v4','crm_activity_daily_v1','customer_data_store_history_v2','customer_level_cutoffs_v2','spend_same_period_last_year_v2','customer_own_item_history_v1','item_popularity_v1','geo_g1_zcta_v1','store_order_lines_full_universe_v1','daily_customer_browsing_v5','customer_spend_levels_v2','brand_price_position_v1','pspc_scores_v1')
+GROUP BY 1,2 ORDER BY 2,1

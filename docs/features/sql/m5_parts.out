@@ -1,0 +1,38 @@
+dry run: 0.06 GB (external tables show 0 here; estimate their size another way)
+job 5255d52a-6a2b-4c7e-9e29-1e0579be8889: billed 0.06 GB
+budget: 104.921 TB billed since 2026-12-12T08:45Z (pause at 300 TB)
+{'cdi_anallytics_ms', 'acc_page_clickstream', None, None, 1, 42286, (2025, 8, 7, 18, 21, 14, 860000)}
+{'campaign_features_level_1', 'campaign_department_category_v2', None, None, 1, 2386, (2026, 12, 13, 5, 3, 44, 870000)}
+{'campaign_features_level_1', 'campaign_exposure_daily_v1', '20260601', '20261116', 170, 3491118739, (2026, 11, 18, 14, 6, 46, 165000)}
+{'campaign_raw', 'campaign_send_history_v3', '20260531', '20260831', 2, 9228562610, (2026, 12, 13, 6, 35, 22, 642000)}
+{'campaign_features_level_1', 'campaign_text_labels_v3', None, None, 1, 2235, (2026, 12, 13, 5, 11, 32, 501000)}
+{'persona_labeling_campaign', 'cce_f_cds_ext_history_v2', None, None, 1, 4107106, (2026, 12, 12, 4, 34, 48, 794000)}
+{'persona_labeling_scratch', 'cce_h04_u02_pspc_v1', None, None, 1, 17069034, (2026, 12, 8, 1, 48, 46, 961000)}
+{'cdi_anallytics_ms', 'cpc_clickstream', None, None, 1, 306, (2025, 8, 11, 23, 14, 54, 835000)}
+{'campaign_raw', 'crm_activity_daily_v1', '20251201', '20260515', 167, 15822280350, (2026, 11, 17, 9, 31, 36, 295000)}
+{'campaign_raw', 'crm_activity_slim_v1', '20241201', '20261117', 565, 360585390210, (2026, 11, 19, 3, 40, 48, 164000)}
+{'campaign_raw', 'crm_engagement_daily_v1', '20250803', '20261031', 456, 20621923115, (2026, 11, 18, 16, 59, 29, 407000)}
+{'campaign_raw', 'crm_order_campaign_map_v1', '20240201', '20261210', 1044, 118772982, (2026, 12, 12, 10, 16, 33, 402000)}
+{'campaign_raw', 'crm_unsubscribes_daily_v1', '20251201', '20260515', 167, 722124, (2026, 11, 17, 12, 49, 11, 620000)}
+{'persona_labeling_campaign', 'crm_visit_cmpgn_map_session_slim_copy_v1', '20250501', '20261130', 579, 30815766691, (2026, 12, 12, 10, 16, 26, 47000)}
+{'persona_labeling_scratch', 'crm_visit_cmpgn_map_session_slim_copy_v1', '20250501', '20261130', 579, 30815766691, (2026, 12, 12, 2, 29, 56, 100000)}
+{'campaign_features_level_2', 'customer_data_store_history_v2', None, None, 1, 4107106, (2026, 12, 12, 4, 34, 48, 794000)}
+{'campaign_features_level_2', 'customer_data_store_scores_v1', None, None, 1, 4107106, (2026, 12, 12, 4, 29, 20, 637000)}
+{'campaign_features_level_1', 'customer_day_rows_v2', '20240604', '20261226', 196, 481555908, (2026, 12, 12, 11, 41, 0, 421000)}
+{'campaign_features_level_2', 'customer_line_summary_rich_v2', None, None, 1, 35113050, (2026, 12, 12, 8, 47, 41, 288000)}
+{'campaign_features_level_2', 'customer_own_item_history_v0', '20260531', '20260831', 2, 3891662, (2026, 12, 13, 6, 38, 31, 7000)}
+{'campaign_features_level_2', 'customer_returns_cancels_v3', '20260531', '20260831', 2, 35110046, (2026, 12, 13, 6, 41, 23, 61000)}
+{'campaign_features_level_2', 'customer_spend_levels_v2', '20260228', '20260831', 3, 65904910, (2026, 12, 12, 9, 38, 51, 345000)}
+{'campaign_features_level_1', 'daily_customer_order_days_v3', '20241201', '20261115', 716, 9375699822, (2026, 11, 17, 20, 17, 18, 275000)}
+{'campaign_features_level_1', 'daily_customer_push_optin_v1', '20260730', '20260831', 33, 612139919, (2026, 12, 12, 9, 21, 21, 380000)}
+{'campaign_features_level_1', 'daily_customer_trips_v1', '20240601', '20261130', 913, 1140630740, (2026, 12, 12, 11, 37, 5, 350000)}
+{'campaign_raw', 'geo_g1_zcta_v1', None, None, 1, 33791, (2026, 12, 7, 1, 6, 8, 972000)}
+{'campaign_raw', 'item_dimension_with_health_v2', None, None, 1, 14626250, (2026, 12, 12, 9, 22, 28, 366000)}
+{'campaign_features_level_2', 'item_weekly_price_v1', '202508', '202611', 16, 51010371, (2026, 12, 12, 9, 33, 53, 685000)}
+{'campaign_features_level_1', 'monthly_customer_spend_by_business_unit_v1', '20250801', '20261001', 16, 1639481497, (2026, 11, 18, 6, 19, 6, 659000)}
+{'campaign_raw', 'online_fulfilment_lines_with_health_v1', '202509', '202611', 15, 795080227, (2026, 12, 12, 8, 51, 27, 658000)}
+{'campaign_raw', 'online_order_lines_with_health_v1', '202509', '202611', 15, 1760299776, (2026, 12, 12, 8, 48, 17, 699000)}
+{'campaign_raw', 'purchase_lines_health_free_v1', '202406', '202608', 27, 6625613491, (2026, 12, 12, 4, 40, 40, 161000)}
+{'campaign_features_level_2', 'spend_same_period_last_year_v1', None, None, 1, 192725139, (2026, 12, 12, 17, 29, 35, 810000)}
+{'campaign_raw', 'store_order_lines_with_health_v1', '202509', '202611', 15, 5564796797, (2026, 12, 12, 9, 7, 58, 781000)}
+{'persona_labeling_scratch', 'test_customer_geo_keys_v4_df1', None, None, 1, 2053553, (2026, 12, 14, 20, 54, 32, 137000)}

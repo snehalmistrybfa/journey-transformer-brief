@@ -1,0 +1,402 @@
+table	status	first	last	partition	cadence	gaps	job_or_origin
+wmt-ecomm-analytics.ecomm_traffic.ecomm_session_daily_summary	metadata denied	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-ecommerce-operations.ecomm_ops_tables.store_dim	BASE TABLE	—	—		Unpartitioned	Not verified	03318e64-608d-43fd-83bb-42bd73f2a8fc
+wmt-ecommerce-operations.gpa_wplus_stg.v_message_metadata_cp_adhoc	BASE TABLE	—	—		Unpartitioned	Not verified	aedff14e-38ce-4ad2-8fcb-7465c28eb038
+wmt-marketing-analytics-prod.RPT_CRM_TARGET.crm_campaign_performance_overall	BASE TABLE	—	—		Unpartitioned	Not verified	2dd66f04-b271-4cf9-b353-4b28eca3b7b6
+wmt-marketing-gcia-prod.cai_core_tables.csol_v4_online	BASE TABLE	2023-08-01	2026-12-14	visit_date	Daily partition ID	None between observed partitions	3b5197c7-a13e-41fe-83c8-dc5ce6ad8f9c
+wmt-marketing-gcia-prod.cai_core_tables.csol_v4_store	BASE TABLE	2023-08-01	2026-12-14	visit_date	Daily partition ID	None between observed partitions	3b5197c7-a13e-41fe-83c8-dc5ce6ad8f9c
+wmt-mnm-core-intel.cds_core.crm_activity	BASE TABLE	2025-12-01	2026-05-15	date_string	Daily partition ID	None between observed partitions	1c87681c-3199-4c18-9474-8e1d6caf3d6a
+wmt-mnm-core-intel.cds_core.message_meta_data1	BASE TABLE	—	—		Unpartitioned	Not verified	1c87681c-3199-4c18-9474-8e1d6caf3d6a
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_category_map_v1	VIEW	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_category_map_v2	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_department_category_v1	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_department_category_v2	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_department_category_v3	Not listed in current metadata	—	—	label_run_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_exposure_daily_v1	CLONE	2026-06-01	2026-11-16	day	Daily partition ID	None between observed partitions	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_exposure_monthly_v1	CLONE	2025-12-01	2026-11-01	window_month	Daily partition ID	324 missing periods; boundaries: 2025-12-01 → 2026-01-01; 2026-01-01 → 2026-02-01; 2026-02-01 → 2026-03-01; 2026-03-01 → 2026-04-01; 2026-04-01 → 2026-05-01; 2026-05-01 → 2026-06-01; 2026-06-01 → 2026-07-01; 2026-07-01 → 2026-08-01; see partition TSV for all boundaries	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_llm_labels_draft_v1	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_send_match_status_v3	BASE TABLE	2026-05-31	2026-08-31	cut_date	Daily partition ID	91 missing periods; boundaries: 2026-05-31 → 2026-08-31	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_sends_v1	VIEW	—	—	send_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_sends_v2	VIEW	—	—	send_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_sends_v3	VIEW	—	—	send_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_sends_v4	VIEW	—	—	send_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_sends_v5	VIEW	—	—	send_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_sends_v6	Not listed in current metadata	—	—	send_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_text_labels_v2	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.campaign_text_labels_v3	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.category_hierarchy_v1	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.category_hierarchy_v2	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.category_id_map_v1	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.customer_day_rows_v1	CLONE	2024-06-04	2026-12-26	anchor_date	Daily partition ID	740 missing periods; boundaries: 2024-06-04 → 2024-06-12; 2024-06-12 → 2024-06-16; 2024-06-16 → 2024-06-20; 2024-06-20 → 2024-06-28; 2024-06-28 → 2024-07-04; 2024-07-04 → 2024-07-06; 2024-07-06 → 2024-07-08; 2024-07-08 → 2024-07-14; see partition TSV for all boundaries	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.customer_day_rows_v2	CLONE	2024-06-04	2026-12-26	anchor_date	Daily partition ID	740 missing periods; boundaries: 2024-06-04 → 2024-06-12; 2024-06-12 → 2024-06-16; 2024-06-16 → 2024-06-20; 2024-06-20 → 2024-06-28; 2024-06-28 → 2024-07-04; 2024-07-04 → 2024-07-06; 2024-07-06 → 2024-07-08; 2024-07-08 → 2024-07-14; see partition TSV for all boundaries	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.customer_demographics_columns_v1	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.customer_demographics_v1	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.customer_geo_keys_v4	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.customer_id_map_v1	BASE TABLE	2026-05-31	2026-08-31	cut_date	Daily partition ID	91 missing periods; boundaries: 2026-05-31 → 2026-08-31	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.customer_journey_pool_membership_v1	Not listed in current metadata	—	—	snapshot_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.customer_level_cutoffs_v2	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_activity_with_health_v1	CLONE	202503	202611	visit_date	Monthly partition ID	None between observed partitions	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_browsing_v4	CLONE	2025-08-01	2026-08-31	event_date	Daily partition ID	None between observed partitions	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_browsing_v5	Not listed in current metadata	—	—	event_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_category_activity_v1	CLONE	2024-06-01	2026-11-30	event_date	Daily partition ID	None between observed partitions	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_category_activity_v2	Not listed in current metadata	—	—	activity_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_order_days_v3	CLONE	2024-12-01	2026-11-15	d	Daily partition ID	None between observed partitions	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_order_days_v4	Not listed in current metadata	—	—	activity_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_push_optin_v1	CLONE	2026-07-30	2026-08-31	snapshot_dt	Daily partition ID	None between observed partitions	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_trips_v1	CLONE	2024-06-01	2026-11-30	event_date	Daily partition ID	None between observed partitions	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_trips_v2	Not listed in current metadata	—	—	activity_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.department_super_department_map_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.department_super_department_map_v2	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.item_attributes_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.item_category_map_v1	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.item_category_map_v2	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.item_category_map_v3	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.item_price_state_weekly_v1	Not listed in current metadata	—	—	week_start (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.item_regular_price_v1	Not listed in current metadata	—	—	valid_from (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.message_to_category_v2	Not listed in current metadata	—	—	label_run_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.message_to_department_v2	Not listed in current metadata	—	—	label_run_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.message_types_v1	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.message_types_v2	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.message_types_v3	Not listed in current metadata	—	—	label_run_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.monthly_customer_spend_by_business_unit_v1	CLONE	2025-08-01	2026-10-01	month_start	Daily partition ID	412 missing periods; boundaries: 2025-08-01 → 2025-09-01; 2025-09-01 → 2025-10-01; 2025-10-01 → 2025-11-01; 2025-11-01 → 2025-12-01; 2025-12-01 → 2026-01-01; 2026-01-01 → 2026-02-01; 2026-02-01 → 2026-03-01; 2026-03-01 → 2026-04-01; see partition TSV for all boundaries	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.persona_percentile_grid_v1	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.push_optin_email_customer_map_v1	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.sample_bucket_register_v1	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.sampling_days_v1	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.sampling_days_v2	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.sampling_days_v3	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.sampling_days_v4	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_1.store_format_v1	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_1.untyped_message_items_v1	CLONE	—	—		Unpartitioned	Not verified	d9656a29-137a-4f55-a6ee-d3a45d05e13c
+wmt-rev-cdi-prod.campaign_features_level_2.brand_price_position_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_labels_v2	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_match_features_v1	CLONE	2025-11-01	2026-11-01	window_month	Daily partition ID	353 missing periods; boundaries: 2025-11-01 → 2025-12-01; 2025-12-01 → 2026-01-01; 2026-01-01 → 2026-02-01; 2026-02-01 → 2026-03-01; 2026-03-01 → 2026-04-01; 2026-04-01 → 2026-05-01; 2026-05-01 → 2026-06-01; 2026-06-01 → 2026-07-01; see partition TSV for all boundaries	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_crep03_d90_v2	CLONE	—	—		Unpartitioned	Not verified	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_p1_day_v2	CLONE	—	—		Unpartitioned	Not verified	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_p2_credit_v2	CLONE	—	—		Unpartitioned	Not verified	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_p3_send_v2	CLONE	—	—		Unpartitioned	Not verified	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_p4_band_v2	CLONE	—	—		Unpartitioned	Not verified	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_response_history_v2	CLONE	—	—		Unpartitioned	Not verified	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.campaign_text_customer_features_v3	CLONE	—	—		Unpartitioned	Not verified	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.category_transition_shares_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_data_store_history_v2	CLONE	—	—		Unpartitioned	Not verified	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.customer_data_store_joined_v1	CLONE	—	—		Unpartitioned	Not verified	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.customer_data_store_joined_v2	CLONE	—	—		Unpartitioned	Not verified	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.customer_data_store_scores_v1	CLONE	—	—		Unpartitioned	Not verified	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.customer_data_store_store_v2	BASE TABLE	2026-05-31	2026-08-31	cut_date	Daily partition ID	91 missing periods; boundaries: 2026-05-31 → 2026-08-31	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.customer_item_profile_receiver_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_calendar_season_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_campaign_context_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_category_affinity_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_deals_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_fit_statistics_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_journey_behavior_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_last_year_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_membership_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_monthly_matrix_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_monthly_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_past_response_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_payment_household_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_purchase_history_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_send_fatigue_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_journey_svd_basis_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_line_summary_rich_v1	CLONE	—	—		Unpartitioned	Not verified	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.customer_line_summary_rich_v2	CLONE	—	—		Unpartitioned	Not verified	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.customer_line_summary_v1	BASE TABLE	2026-05-31	2026-08-31	cut_date	Daily partition ID	91 missing periods; boundaries: 2026-05-31 → 2026-08-31	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.customer_own_item_history_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_persona_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_returns_cancels_v2	BASE TABLE	2026-05-31	2026-08-31	cut_date	Daily partition ID	91 missing periods; boundaries: 2026-05-31 → 2026-08-31	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.customer_returns_cancels_v3	BASE TABLE	2026-05-31	2026-08-31	cut_date	Daily partition ID	91 missing periods; boundaries: 2026-05-31 → 2026-08-31	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.customer_spend_history_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.customer_spend_levels_v2	CLONE	2026-02-28	2026-08-31	cut_date	Daily partition ID	182 missing periods; boundaries: 2026-02-28 → 2026-05-31; 2026-05-31 → 2026-08-31	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.department_transition_shares_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_deal_share_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_popularity_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_price_position_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_brand_kind_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_brand_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_by_customer_group_brand_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_by_customer_group_category_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_by_customer_group_department_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_by_customer_group_price_tier_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_by_customer_group_super_department_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_category_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_department_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_fineline_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_item_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_keys_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_price_tier_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_subcategory_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_profile_super_department_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_repeat_buy_rate_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.item_weekly_price_v1	CLONE	202508	202611	week_start	Monthly partition ID	None between observed partitions	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.spend_same_period_last_year_v1	CLONE	—	—		Unpartitioned	Not verified	cf7ff785-fdee-4fba-b2f2-4a8003399f3c
+wmt-rev-cdi-prod.campaign_features_level_2.spend_same_period_last_year_v2	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_features_level_2.super_department_transition_shares_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_labels.campaign_credit_labels_health_free_v4	CLONE	—	—		Unpartitioned	Not verified	69c39ba8-feb3-413b-b096-ec884b0698a0
+wmt-rev-cdi-prod.campaign_labels.campaign_credit_labels_v2	CLONE	—	—		Unpartitioned	Not verified	69c39ba8-feb3-413b-b096-ec884b0698a0
+wmt-rev-cdi-prod.campaign_labels.campaign_credited_order_dollars_as_of_cut_v3	BASE TABLE	2026-05-31	2026-08-31	cut_date	Daily partition ID	91 missing periods; boundaries: 2026-05-31 → 2026-08-31	69c39ba8-feb3-413b-b096-ec884b0698a0
+wmt-rev-cdi-prod.campaign_labels.campaign_credited_order_dollars_as_of_cut_v4	BASE TABLE	2026-05-31	2026-08-31	cut_date	Daily partition ID	91 missing periods; boundaries: 2026-05-31 → 2026-08-31	69c39ba8-feb3-413b-b096-ec884b0698a0
+wmt-rev-cdi-prod.campaign_labels.campaign_credited_order_dollars_full_horizon_v3	CLONE	2025-09-01	2026-11-17	order_date	Daily partition ID	None between observed partitions	69c39ba8-feb3-413b-b096-ec884b0698a0
+wmt-rev-cdi-prod.campaign_labels.campaign_credited_order_dollars_full_horizon_v4	CLONE	2025-09-01	2026-11-17	order_date	Daily partition ID	None between observed partitions	69c39ba8-feb3-413b-b096-ec884b0698a0
+wmt-rev-cdi-prod.campaign_labels.campaign_credited_order_dollars_v1	CLONE	2025-09-01	2026-11-17	order_date	Daily partition ID	None between observed partitions	69c39ba8-feb3-413b-b096-ec884b0698a0
+wmt-rev-cdi-prod.campaign_labels.campaign_labels_v1	BASE TABLE	2026-12-13	2026-12-13	run_date	Daily partition ID	One observed date partition	69c39ba8-feb3-413b-b096-ec884b0698a0
+wmt-rev-cdi-prod.campaign_labels.campaign_outcomes_v1	CLONE	—	—		Unpartitioned	Not verified	69c39ba8-feb3-413b-b096-ec884b0698a0
+wmt-rev-cdi-prod.campaign_labels.campaign_outcomes_v2	CLONE	—	—		Unpartitioned	Not verified	69c39ba8-feb3-413b-b096-ec884b0698a0
+wmt-rev-cdi-prod.campaign_labels.campaign_outcomes_v3	CLONE	—	—		Unpartitioned	Not verified	69c39ba8-feb3-413b-b096-ec884b0698a0
+wmt-rev-cdi-prod.campaign_labels.campaign_outcomes_v4	Not listed in current metadata	—	—	send_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_labels.campaign_outcomes_v5	Not listed in current metadata	—	—	send_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_labels.campaign_outcomes_v6	Not listed in current metadata	—	—	send_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_labels.customer_day_outcomes_v1	CLONE	—	—		Unpartitioned	Not verified	69c39ba8-feb3-413b-b096-ec884b0698a0
+wmt-rev-cdi-prod.campaign_labels.customer_day_outcomes_v2	CLONE	—	—		Unpartitioned	Not verified	69c39ba8-feb3-413b-b096-ec884b0698a0
+wmt-rev-cdi-prod.campaign_labels.customer_day_outcomes_v3	VIEW	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_labels.msg_types_v3	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_labels.outcomes_union_v1	VIEW	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_labels.outcomes_union_v2	VIEW	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.campaign_send_history_v1	CLONE	2024-12-01	2026-10-18	send_date	Daily partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.campaign_send_history_v2	CLONE	2024-12-01	2026-10-18	send_date	Daily partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.campaign_send_history_v3	BASE TABLE	2026-05-31	2026-08-31	cut_date	Daily partition ID	91 missing periods; boundaries: 2026-05-31 → 2026-08-31	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.campaign_send_history_v4	Not listed in current metadata	—	—	send_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.campaign_send_history_v5	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.campaign_setup_text_v1	Not listed in current metadata	—	—	as_of_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.crm_activity_daily_v1	CLONE	2025-12-01	2026-05-15	activity_date	Daily partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_activity_slim_v1	CLONE	2024-12-01	2026-11-17	activity_date	Daily partition ID	153 missing periods; boundaries: 2025-11-30 → 2026-05-03	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_campaign_daily_v1	CLONE	2025-01-01	2026-11-15	campaign_date	Daily partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_campaign_groups_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_campaign_groups_window_b_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_campaign_name_types_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_campaign_types_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_campaigns_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_eligibility_flags_v1	CLONE	2025-07-20	2026-11-17	load_dt	Daily partition ID	479 missing periods; boundaries: 2025-07-20 → 2026-05-31; 2026-05-31 → 2026-06-24; 2026-06-24 → 2026-07-04; 2026-07-04 → 2026-08-15; 2026-08-15 → 2026-10-31; 2026-10-31 → 2026-11-17	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_engagement_daily_v1	CLONE	2025-08-03	2026-10-31	d	Daily partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_message_campaign_bridge_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_message_campaign_bridge_window_b_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_message_campaign_names_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_message_campaign_names_window_b_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_message_campaign_types_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_message_days_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_messages_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_order_campaign_map_v1	CLONE	2024-02-01	2026-12-10	dt	Daily partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_planning_events_daily_v1	CLONE	2026-01-01	2026-04-30	activity_date	Daily partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_program_windows_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_push_attempts_daily_v1	CLONE	2026-06-01	2026-11-16	day	Daily partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_push_preferences_v1	CLONE	2026-05-31	2026-11-17	load_dt	Daily partition ID	165 missing periods; boundaries: 2026-05-31 → 2026-06-24; 2026-06-24 → 2026-07-04; 2026-07-04 → 2026-08-15; 2026-08-15 → 2026-10-31; 2026-10-31 → 2026-11-17	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_responders_v1	CLONE	2025-01-01	2026-11-15	response_date	Daily partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_sends_v1	CLONE	2025-12-01	2026-05-15	send_date	Daily partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_sends_with_window_v1	VIEW	—	—	send_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.crm_sent_customer_totals_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_trigger_events_daily_v1	CLONE	2026-06-01	2026-11-16	day	Daily partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_unsubscribes_daily_v1	CLONE	2025-12-01	2026-05-15	activity_date	Daily partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_visit_campaign_aggregate_20261115_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.crm_visit_campaign_map_v1	CLONE	2025-05-01	2026-11-30	dt	Daily partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.customer_track_snapshot_v1	CLONE	2024-05-03	2026-07-31	snapshot_end_dt	Daily partition ID	810 missing periods; boundaries: 2024-05-03 → 2024-08-02; 2024-08-02 → 2024-11-01; 2024-11-01 → 2025-01-31; 2025-01-31 → 2025-05-02; 2025-05-02 → 2025-08-01; 2025-08-01 → 2025-10-31; 2025-10-31 → 2026-01-30; 2026-01-30 → 2026-05-01; see partition TSV for all boundaries	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_bls_laus_county_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_cdc_places_zcta_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_census_zcta_county_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_comp_refresh_zcta_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_fema_declarations_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_fema_nri_zcta_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_food_access_zcta_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_g1_columns_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_g1_zcta_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_g4_month_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_input_manifest_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_irs_soi_zip_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_noaa_normals_zip_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_store_comp_zcta_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_store_points_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_store_zip_map_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_usda_ruca_zip_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.geo_zbp_zip_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.item_dimension_round2_copy_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.item_dimension_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.item_dimension_with_health_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.item_dimension_with_health_v2	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.online_fulfilment_lines_health_free_v1	VIEW	—	—	visit_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.online_fulfilment_lines_universe_v0	CLONE	202509	202611	visit_date	Monthly partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.online_fulfilment_lines_universe_v1	Not listed in current metadata	—	—	visit_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.online_fulfilment_lines_with_health_v1	CLONE	202509	202611	visit_date	Monthly partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.online_order_lines_full_universe_v1	Not listed in current metadata	—	—	visit_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.online_order_lines_health_free_v1	VIEW	—	—	visit_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.online_order_lines_universe_v0	CLONE	202509	202611	visit_date	Monthly partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.online_order_lines_universe_v1	Not listed in current metadata	—	—	visit_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.online_order_lines_with_health_v1	CLONE	202509	202611	visit_date	Monthly partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.online_order_lines_with_health_v2	VIEW	—	—	visit_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.order_line_price_delivery_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.order_line_price_delivery_v2	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_b20_64_v1	VIEW	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_health_delta_v1	VIEW	—	—	visit_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_health_free_customer_rows_v1	VIEW	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_health_free_item_pool_v1	VIEW	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_health_free_v1	CLONE	202406	202608	visit_date	Monthly partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_older_with_health_v1	CLONE	202406	202508	visit_date	Monthly partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_rich_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.purchase_lines_with_health_v1	VIEW	—	—	visit_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_groups_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_match_best_v1	Not listed in current metadata	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_match_v1	CLONE	202511	202611	campaign_start	Monthly partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_matches_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_profile_v1	VIEW	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_receivers_v1	CLONE	202512	202611	first_send_dt	Monthly partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaign_windows_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaigns_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.segment_r_campaigns_v2	Not listed in current metadata	—	—	text_cut_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.segment_r_segment_exports_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.segment_r_segment_facets_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.segment_r_segments_v1	CLONE	—	—		Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.site_sessions_signed_in_v1	Not listed in current metadata	—	—	session_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.store_order_lines_full_universe_v1	Not listed in current metadata	—	—	visit_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.store_order_lines_health_free_v1	VIEW	—	—	visit_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.store_order_lines_universe_v0	CLONE	202509	202611	visit_date	Monthly partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.store_order_lines_universe_v1	Not listed in current metadata	—	—	visit_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.store_order_lines_with_health_v1	CLONE	202509	202611	visit_date	Monthly partition ID	None between observed partitions	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_raw.store_order_lines_with_health_v2	VIEW	—	—	visit_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_raw.tender_types_top10_v1	CLONE	—	—	window_end_date (spec)	Unpartitioned	Not verified	2cd331da-aa3c-4a3e-846e-a10175311df5
+wmt-rev-cdi-prod.campaign_training.campaign_response_training_v1	Not listed in current metadata	—	—	send_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_training.campaign_response_training_v2	Not listed in current metadata	—	—	send_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_training.campaign_send_rows_v1	Not listed in current metadata	—	—	send_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_training.campaign_send_rows_v2	Not listed in current metadata	—	—	send_date (spec)	Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.campaign_training.customer_level_population_v1	CLONE	2026-02-28	2026-08-31	cut_date	Daily partition ID	182 missing periods; boundaries: 2026-02-28 → 2026-05-31; 2026-05-31 → 2026-08-31	bd78d7a0-850c-4a71-97dc-9eeaffcf19f5
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_activity_day_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_crm_eng_day_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_crm_message_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_cust_order_days_v3	BASE TABLE	2024-12-01	2026-11-15	d	Daily partition ID	None between observed partitions	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_cust_sbu_month_v1	BASE TABLE	2025-08-01	2026-10-01	month_start	Daily partition ID	412 missing periods; boundaries: 2025-08-01 → 2025-09-01; 2025-09-01 → 2025-10-01; 2025-10-01 → 2025-11-01; 2025-11-01 → 2025-12-01; 2025-12-01 → 2026-01-01; 2026-01-01 → 2026-02-01; 2026-02-01 → 2026-03-01; 2026-03-01 → 2026-04-01; see partition TSV for all boundaries	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_day_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_dim_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_elig_flags_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_exposure_day_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_exposure_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_groups_new_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_groups_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_llm_labels_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_match_features_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_message_bridge_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_message_name_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_message_type_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_message_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_name_type_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_predicted_day_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_push_attempt_day_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_push_pref_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_response_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_send_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_sent_customer_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_slim_bridge_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_slim_message_name_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_track_snap_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_trigger_day_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_types_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_unsub_day_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.campaign_windows_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_anchor_calendar_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_anchor_calendar_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_anchor_calendar_v3	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_hier_map_v1	BASE TABLE	—	—		Unpartitioned	Not verified	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_hier_map_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_msg_type_labels_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_msg_type_labels_v2	BASE TABLE	—	—		Unpartitioned	Not verified	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_order_dollars_fullhorizon_v3	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_order_dollars_fullhorizon_v4	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_order_dollars_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_send_mapstatus_c0831_v3	BASE TABLE	—	—		Unpartitioned	Not verified	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_send_spine_c0831_v3	BASE TABLE	2024-12-01	2026-10-18	send_date	Daily partition ID	None between observed partitions	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_send_spine_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_send_spine_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_text_labels_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_camp_text_labels_v3	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_daily_cust_browse_v4	BASE TABLE	2025-08-01	2026-08-31	event_date	Daily partition ID	None between observed partitions	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_daily_cust_node_v1	BASE TABLE	2024-06-01	2026-11-30	event_date	Daily partition ID	None between observed partitions	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_daily_cust_trips_v1	BASE TABLE	2024-06-01	2026-11-30	event_date	Daily partition ID	None between observed partitions	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_dim_item_omni_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_dim_item_omni_v1r2_copy	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_dim_item_omni_withhealth_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_dim_item_omni_withhealth_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_cds_ext_history_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_cds_ext_scores_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_cds_ext_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_cds_ext_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_l0_rich_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_l0_rich_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_f_scply_p1_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_hier_canon_idmap_v1	BASE TABLE	—	—		Unpartitioned	Not verified	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_hier_canon_item_map_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_hier_canon_item_map_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_hier_canon_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_item_week_price_pool_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_coim_price_dlvr_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_coim_price_dlvr_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_fulfil_v0	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_fulfil_withhealth_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_lines_ext2y_norx_v1	BASE TABLE	202406	202608	visit_date	Monthly partition ID	None between observed partitions	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_lines_ext2y_older_withhealth_v1	BASE TABLE	202406	202508	visit_date	Monthly partition ID	None between observed partitions	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_lines_ext2y_withhealth_v1	VIEW	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_online_lines_v0	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_online_lines_withhealth_v1	BASE TABLE	202509	202611	visit_date	Monthly partition ID	None between observed partitions	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_rich_lines_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_store_lines_v0	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_store_lines_withhealth_v1	BASE TABLE	202509	202611	visit_date	Monthly partition ID	None between observed partitions	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_l0_tender_top10_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_labels_semilong_anchor_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_labels_semilong_anchor_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_labels_semilong_p1_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_labels_semilong_p1_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_labels_semilong_p1_v3	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_optin_email_cuid_c0831_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_p5_daily_wh_v1	BASE TABLE	202503	202611	visit_date	Monthly partition ID	None between observed partitions	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_p5_level_cutoffs_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_p5_levels_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_p5_pop_by_start_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_push_optin_daily_c0831_v1	BASE TABLE	2026-07-30	2026-08-31	snapshot_dt	Daily partition ID	None between observed partitions	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_sample_register_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_spine_anchor_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_spine_anchor_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_store_format_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.cce_untyped_msg_items_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.crm_order_cmpgn_map_session_copy_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.crm_visit_cmpgn_map_session_slim_copy_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.segment_campaign_match_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.segmentr_segment_exports_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.segmentr_segment_facets_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.segmentr_segments_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.segr_campaign_info_v1	BASE TABLE	—	—		Unpartitioned	Not verified	1fbce3ed-5d49-49c9-be88-5331e9283eb5
+wmt-rev-cdi-prod.persona_labeling_campaign.segx_campaign_group_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.segx_campaign_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.segx_campaign_window_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.segx_receiver_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_campaign.visit_cmpgn_agg_20261115_copy_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_labels_norx_v4	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_labels_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2_crep03_d90	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2_p1_day	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2_p2_credit	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2_p3_send	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_resp_v2_p4_band	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_camp_text_cust_v3	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_f37_demog_columns_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_f37_demog_v1	BASE TABLE	—	—		Unpartitioned	Not verified	2fcf07ef-538b-48b8-80e6-dd1c1485e50c
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_bls_laus_county_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_cdc_places_zcta_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_census_zcta_county_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_comp_refresh_zcta_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_fema_declarations_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_fema_nri_zcta_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_food_access_zcta_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_g1_columns_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_g1_zcta_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_g4_month_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_input_manifest_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_irs_soi_zip_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_noaa_normals_zip_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_store_comp_zcta_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_store_points_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_store_zip_map_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_usda_ruca_zip_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_geo_zbp_zip_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_h05_x13s_v1	BASE TABLE	—	—		Unpartitioned	Not verified	2fcf07ef-538b-48b8-80e6-dd1c1485e50c
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_idmap_precut_c0831_v1	BASE TABLE	—	—		Unpartitioned	Not verified	2fcf07ef-538b-48b8-80e6-dd1c1485e50c
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_l1_item_hier_v0	BASE TABLE	—	—		Unpartitioned	Not verified	2fcf07ef-538b-48b8-80e6-dd1c1485e50c
+wmt-rev-cdi-prod.persona_labeling_scratch.cce_u_universe_v0	BASE TABLE	—	—	bucket	Unpartitioned	Not verified	2fcf07ef-538b-48b8-80e6-dd1c1485e50c
+wmt-rev-cdi-prod.persona_labeling_scratch.pctl_ref_v1	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown
+wmt-rev-cdi-prod.spark_hive_access_scratch.crm_activity_slim	Unknown; not checked	—	—		Unknown	Not verified	prior inventory or unknown

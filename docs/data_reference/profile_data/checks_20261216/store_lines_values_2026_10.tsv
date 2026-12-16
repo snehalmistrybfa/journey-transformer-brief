@@ -1,0 +1,33 @@
+# job f163885c-1d50-485e-8af6-aa7574ea643e, billed 1.75 GB, sql below; counts rounded to 100, groups of 50+ customers only
+# -- buckets: 0-9
+# SELECT TO_JSON_STRING(STRUCT(channel, platform_type, fulfillment_method, fulfillment_description, service_name, scan_type, tender_type, lines, customers)) AS j FROM (
+# SELECT channel, platform_type, fulfillment_method, fulfillment_description, service_name, scan_type, tender_type, ROUND(COUNT(*),-2) AS lines, ROUND(COUNT(DISTINCT customer_id),-2) AS customers
+# FROM `wmt-rev-cdi-prod.campaign_raw.store_order_lines_with_health_v1`
+# WHERE customer_bucket BETWEEN 0 AND 9 AND visit_date BETWEEN '2026-10-01' AND '2026-10-07'
+# GROUP BY channel, platform_type, fulfillment_method, fulfillment_description, service_name, scan_type, tender_type
+# HAVING COUNT(DISTINCT customer_id)>=50)
+# ORDER BY lines DESC
+channel	platform_type	fulfillment_method	fulfillment_description	service_name	scan_type	tender_type	lines	customers
+STORE		in_store			0	8	3809800	268000
+STORE		in_store			0	46	2512900	125300
+STORE		in_store			0	1	1207200	102600
+STORE		in_store			0	2	518700	45000
+STORE		in_store			0	6	135500	11500
+STORE		in_store			0	9	127600	11600
+STORE		in_store			0	20	85000	4500
+STORE		in_store			0	12	57500	4500
+STORE		in_store			0	32	30100	2000
+STORE		in_store			0	15	25000	4500
+STORE		in_store			3	8	9300	8700
+STORE		in_store			0	99	5700	700
+STORE		in_store			0	25	5000	600
+STORE		in_store			3	1	4500	4200
+STORE		in_store			0	21	4300	300
+STORE		in_store			3	46	2600	2400
+STORE		in_store			3	2	2200	2000
+STORE		in_store			0	5	1300	100
+STORE		in_store			0	13	1100	100
+STORE		in_store			3	6	500	400
+STORE		in_store			3	9	300	300
+STORE		in_store			3	12	200	200
+STORE		in_store			3	32	100	100

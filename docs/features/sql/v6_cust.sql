@@ -1,0 +1,8 @@
+-- buckets: 0-9
+SELECT 'send_hist_v3' src, channel || '|' || CAST(cut_date AS STRING) v, MIN(send_date) first_d, MAX(send_date) last_d, ROUND(COUNT(*),-2) n FROM `wmt-rev-cdi-prod.campaign_raw.campaign_send_history_v3` WHERE customer_bucket BETWEEN 0 AND 9 GROUP BY 1,2
+UNION ALL SELECT 'cds_scores', CAST(cut_date AS STRING), MIN(snapshot_date), MAX(snapshot_date), ROUND(COUNT(*),-2) FROM `wmt-rev-cdi-prod.campaign_features_level_2.customer_data_store_scores_v1` WHERE customer_bucket BETWEEN 0 AND 9 GROUP BY 1,2
+UNION ALL SELECT 'engagement', channel, MIN(d), MAX(d), ROUND(COUNT(*),-2) FROM (SELECT channel, d, MOD(ABS(FARM_FINGERPRINT(CAST(customer_id AS STRING))),1000) bucket FROM `wmt-rev-cdi-prod.campaign_raw.crm_engagement_daily_v1`) WHERE bucket BETWEEN 0 AND 9 GROUP BY 1,2
+UNION ALL SELECT 'activity_daily', channel, MIN(activity_date), MAX(activity_date), ROUND(COUNT(*),-2) FROM (SELECT channel, activity_date, MOD(ABS(FARM_FINGERPRINT(CAST(customer_id AS STRING))),1000) bucket FROM `wmt-rev-cdi-prod.campaign_raw.crm_activity_daily_v1`) WHERE bucket BETWEEN 0 AND 9 GROUP BY 1,2
+UNION ALL SELECT 'exposure_daily', channel || '|' || key_source, MIN(day), MAX(day), ROUND(COUNT(*),-2) FROM (SELECT channel, key_source, day, MOD(ABS(FARM_FINGERPRINT(CAST(customer_id AS STRING))),1000) bucket FROM `wmt-rev-cdi-prod.campaign_features_level_1.campaign_exposure_daily_v1`) WHERE bucket BETWEEN 0 AND 9 GROUP BY 1,2
+UNION ALL SELECT 'order_days_v3', 'all', MIN(d), MAX(d), ROUND(COUNT(*),-2) FROM (SELECT d, MOD(ABS(FARM_FINGERPRINT(CAST(customer_id AS STRING))),1000) bucket FROM `wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_order_days_v3`) WHERE bucket BETWEEN 0 AND 9 GROUP BY 1,2
+ORDER BY 1,2

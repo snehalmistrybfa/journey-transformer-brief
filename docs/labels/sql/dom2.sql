@@ -1,0 +1,6 @@
+-- buckets: 0-9
+SELECT 'cat' t, hierarchy_level v, CAST(is_health_line AS STRING) x, ROUND(COUNT(*),-2) n FROM `wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_category_activity_v1` WHERE customer_bucket BETWEEN 0 AND 9 AND event_date = '2026-03-10' GROUP BY 1,2,3
+UNION ALL SELECT 'brw', hierarchy_level, cut_id, ROUND(COUNT(*),-2) FROM `wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_browsing_v4` WHERE customer_bucket BETWEEN 0 AND 9 AND event_date = '2026-03-10' GROUP BY 1,2,3
+UNION ALL SELECT 'wplus', walmart_plus_status, CAST(NULL AS STRING), ROUND(COUNT(*),-2) FROM `wmt-rev-cdi-prod.campaign_raw.online_fulfilment_lines_with_health_v1` WHERE customer_bucket BETWEEN 0 AND 9 AND visit_date BETWEEN '2026-03-01' AND '2026-03-31' GROUP BY 1,2,3
+UNION ALL SELECT 'track', CAST(customer_walmart_plus_membership_code AS STRING), CAST(snapshot_end_dt AS STRING), ROUND(COUNT(*),-2) FROM `wmt-rev-cdi-prod.campaign_raw.customer_track_snapshot_v1` WHERE snapshot_end_dt >= '2024-01-01' AND customer_id IN (SELECT customer_id FROM `wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_trips_v1` WHERE customer_bucket BETWEEN 0 AND 9 AND event_date = '2026-03-10') GROUP BY 1,2,3
+ORDER BY 1,2,3

@@ -1,0 +1,2 @@
+dry run: 424.78 GB (external tables show 0 here; estimate their size another way)
+REFUSED: dry run 425 GB is over the cap 200 GB (raise --max-gb, up to 10000)

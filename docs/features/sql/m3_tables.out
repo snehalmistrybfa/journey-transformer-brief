@@ -1,0 +1,130 @@
+{'cdi_anallytics_ms', 'acc_page_clickstream', 'BASE TABLE', (2025, 8, 7)}
+{'persona_labeling_scratch', 'campaign_ext_crm_order_cmpgn_map_session_ae_split', 'EXTERNAL', (2026, 11, 17)}
+{'persona_labeling_scratch', 'campaign_ext_crm_visit_cmpgn_map_session_ae_split', 'EXTERNAL', (2026, 11, 17)}
+{'campaign_features_level_1', 'campaign_llm_labels_draft_v1', 'CLONE', (2026, 12, 13)}
+{'persona_labeling_campaign', 'campaign_llm_labels_v1', 'BASE TABLE', (2026, 11, 17)}
+{'persona_labeling_campaign', 'campaign_track_snap_v1', 'BASE TABLE', (2026, 11, 18)}
+{'persona_labeling_scratch', 'cce_br_browse_event_v1', 'BASE TABLE', (2026, 12, 8)}
+{'persona_labeling_scratch', 'cce_browse_v3_work_pcid_day', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_scratch', 'cce_camp_labels_b_v2', 'BASE TABLE', (2026, 12, 8)}
+{'persona_labeling_scratch', 'cce_camp_labels_norx_v4', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_scratch', 'cce_camp_labels_v1', 'BASE TABLE', (2026, 12, 8)}
+{'persona_labeling_scratch', 'cce_camp_labels_v2', 'BASE TABLE', (2026, 12, 8)}
+{'persona_labeling_campaign', 'cce_daily_cust_browse_v1', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_daily_cust_browse_v2', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_daily_cust_browse_v3', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_daily_cust_browse_v4', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_dim_item_omni_v1', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_scratch', 'cce_dim_item_omni_v1', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_scratch', 'cce_dim_item_omni_v1r2', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_dim_item_omni_v1r2_copy', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_dim_item_omni_withhealth_v1', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_dim_item_omni_withhealth_v2', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_scratch', 'cce_ep1_l1_pdim_items_v0', 'BASE TABLE', (2026, 12, 10)}
+{'persona_labeling_scratch', 'cce_ep_l1_pdim_items_v0', 'BASE TABLE', (2026, 12, 9)}
+{'persona_labeling_scratch', 'cce_ep_l2_item_attrs_v0', 'BASE TABLE', (2026, 12, 9)}
+{'persona_labeling_scratch', 'cce_ep_l2_item_popularity_v0', 'BASE TABLE', (2026, 12, 9)}
+{'persona_labeling_scratch', 'cce_ep_l6_f24_browse_v1', 'BASE TABLE', (2026, 12, 10)}
+{'persona_labeling_campaign', 'cce_f_cds_ext_history_v1', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_f_cds_ext_history_v2', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_f_cds_ext_scores_v1', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_f_cds_ext_store_c0531_v1', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_f_cds_ext_store_c0531_v2', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_f_cds_ext_store_c0831_v1', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_f_cds_ext_store_c0831_v2', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_f_cds_ext_v1', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_f_cds_ext_v2', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_scratch', 'cce_h04_u02_pspc_v1', 'BASE TABLE', (2026, 12, 8)}
+{'persona_labeling_scratch', 'cce_h04_u03_pspc_prev_v1', 'BASE TABLE', (2026, 12, 8)}
+{'persona_labeling_campaign', 'cce_hier_canon_idmap_v1', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_hier_canon_item_map_v1', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_hier_canon_item_map_v2', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_hier_canon_v1', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_scratch', 'cce_item_attr_v1', 'BASE TABLE', (2026, 12, 9)}
+{'persona_labeling_scratch', 'cce_item_attr_v1_1', 'BASE TABLE', (2026, 12, 9)}
+{'persona_labeling_scratch', 'cce_item_attr_v1_2', 'BASE TABLE', (2026, 12, 9)}
+{'persona_labeling_scratch', 'cce_jd_browse_v1', 'BASE TABLE', (2026, 12, 8)}
+{'persona_labeling_scratch', 'cce_jd_browse_v2', 'BASE TABLE', (2026, 12, 8)}
+{'persona_labeling_scratch', 'cce_l1_pdim_items_v0', 'BASE TABLE', (2026, 12, 3)}
+{'persona_labeling_scratch', 'cce_l2_item_attrs_b20', 'BASE TABLE', (2026, 12, 9)}
+{'persona_labeling_scratch', 'cce_l2_item_attrs_v0', 'BASE TABLE', (2026, 12, 3)}
+{'persona_labeling_scratch', 'cce_l2_item_popularity_b20', 'BASE TABLE', (2026, 12, 9)}
+{'persona_labeling_scratch', 'cce_l2_item_popularity_v0', 'BASE TABLE', (2026, 12, 3)}
+{'persona_labeling_scratch', 'cce_l7_scores_v0', 'BASE TABLE', (2026, 12, 3)}
+{'persona_labeling_scratch', 'cce_l7_scores_v3', 'BASE TABLE', (2026, 12, 4)}
+{'persona_labeling_campaign', 'cce_p5_level_cutoffs_v2', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_campaign', 'cce_push_optin_daily_c0831_v1', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_scratch', 'cce_v7p_p2_l7_scores_v3', 'BASE TABLE', (2026, 12, 4)}
+{'persona_labeling_scratch', 'cce_v7p_parity_l7_scores_v3', 'BASE TABLE', (2026, 12, 4)}
+{'persona_labeling_scratch', 'cce_v7p_pin_scores', 'BASE TABLE', (2026, 12, 4)}
+{'persona_labeling_scratch', 'cce_v7p_q_l7_scores_v3', 'BASE TABLE', (2026, 12, 4)}
+{'cdi_anallytics_ms', 'cpc_clickstream', 'BASE TABLE', (2025, 8, 11)}
+{'campaign_raw', 'crm_order_campaign_map_v1', 'CLONE', (2026, 12, 13)}
+{'persona_labeling_campaign', 'crm_order_cmpgn_map_session_copy_v1', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_scratch', 'crm_order_cmpgn_map_session_copy_v1', 'BASE TABLE', (2026, 12, 12)}
+{'spark_hive_access_scratch', 'crm_order_cmpgn_map_session_ext', 'EXTERNAL', (2026, 11, 17)}
+{'spark_hive_access_scratch', 'crm_visit_cmpgn_map_session_ext', 'EXTERNAL', (2026, 11, 17)}
+{'persona_labeling_campaign', 'crm_visit_cmpgn_map_session_slim_copy_v1', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_scratch', 'crm_visit_cmpgn_map_session_slim_copy_v1', 'BASE TABLE', (2026, 12, 12)}
+{'campaign_features_level_2', 'customer_data_store_scores_v1', 'CLONE', (2026, 12, 13)}
+{'campaign_features_level_1', 'customer_day_rows_v1', 'CLONE', (2026, 12, 13)}
+{'campaign_features_level_1', 'customer_day_rows_v2', 'CLONE', (2026, 12, 13)}
+{'campaign_features_level_1', 'customer_day_rows_with_split_v1', 'VIEW', (2026, 12, 13)}
+{'campaign_features_level_1', 'customer_day_rows_with_split_v2', 'VIEW', (2026, 12, 13)}
+{'campaign_features_level_2', 'customer_day_spend_same_period_last_year_holiday_buffer_v1', 'CLONE', (2026, 12, 13)}
+{'campaign_features_level_2', 'customer_day_spend_same_period_last_year_v1', 'CLONE', (2026, 12, 13)}
+{'campaign_features_level_1', 'customer_geo_keys_v1', 'CLONE', (2026, 12, 13)}
+{'campaign_features_level_1', 'customer_geo_keys_v2', 'CLONE', (2026, 12, 13)}
+{'campaign_features_level_1', 'customer_geo_keys_v3', 'CLONE', (2026, 12, 13)}
+{'campaign_features_level_1', 'customer_level_cutoffs_v2', 'CLONE', (2026, 12, 13)}
+{'campaign_features_level_2', 'customer_line_summary_rich_v1', 'CLONE', (2026, 12, 13)}
+{'campaign_features_level_2', 'customer_line_summary_rich_v2', 'CLONE', (2026, 12, 13)}
+{'campaign_features_level_2', 'customer_line_summary_v1', 'BASE TABLE', (2026, 12, 13)}
+{'campaign_features_level_2', 'customer_own_item_history_v0', 'BASE TABLE', (2026, 12, 13)}
+{'campaign_features_level_2', 'customer_spend_levels_v2', 'CLONE', (2026, 12, 13)}
+{'campaign_raw', 'customer_track_snapshot_v1', 'CLONE', (2026, 12, 13)}
+{'campaign_features_level_1', 'daily_customer_push_optin_v1', 'CLONE', (2026, 12, 13)}
+{'spark_hive_access_scratch', 'ext_crm_order_cmpgn_map_gls', 'EXTERNAL', (2026, 11, 17)}
+{'persona_labeling_scratch', 'ext_crm_order_cmpgn_map_session', 'EXTERNAL', (2026, 11, 17)}
+{'spark_hive_access_scratch', 'ext_crm_visit_cmpgn_map_gls', 'EXTERNAL', (2026, 11, 17)}
+{'persona_labeling_scratch', 'ext_crm_visit_cmpgn_map_session', 'EXTERNAL', (2026, 11, 17)}
+{'spark_hive_access_scratch', 'ext_rdnc_order_cmpgn_map_gls', 'EXTERNAL', (2026, 11, 17)}
+{'spark_hive_access_scratch', 'ext_rdnc_visit_cmpgn_map_gls', 'EXTERNAL', (2026, 11, 17)}
+{'campaign_features_level_2', 'item_profile_item_v0', 'BASE TABLE', (2026, 12, 13)}
+{'campaign_features_level_2', 'item_weekly_price_v1', 'CLONE', (2026, 12, 13)}
+{'campaign_features_level_1', 'push_optin_email_customer_map_v1', 'CLONE', (2026, 12, 13)}
+{'campaign_features_level_2', 'spend_same_period_last_year_v1', 'CLONE', (2026, 12, 13)}
+{'persona_labeling_scratch', 'stage_test_customer_day_rows_v1_df1_f6dc4ada7332436591ca32a064e45d72', 'BASE TABLE', (2026, 12, 14)}
+{'persona_labeling_scratch', 'stage_test_customer_day_rows_v2_df1_dfcd88b078254e11a1170f6c8f07ce44', 'BASE TABLE', (2026, 12, 14)}
+{'persona_labeling_scratch', 'stage_test_customer_day_rows_v2_rn1_1cf844cc75d34e33b935bc4bdcd362a0', 'BASE TABLE', (2026, 12, 15)}
+{'persona_labeling_scratch', 'stage_test_customer_day_rows_v2_rn1_3b6ad132af6441d2a1c22aa364c4f280', 'BASE TABLE', (2026, 12, 15)}
+{'persona_labeling_scratch', 'stage_test_customer_day_rows_v2_rn1_5176db6e53734795bce6375ce8845f4f', 'BASE TABLE', (2026, 12, 15)}
+{'persona_labeling_scratch', 'stage_test_customer_geo_keys_v4_d1r4_3881589a4e444d38821e041af6a3b008', 'BASE TABLE', (2026, 12, 14)}
+{'persona_labeling_scratch', 'stage_test_customer_geo_keys_v4_df1_48c2b68b006948d6a2c885077d28431a', 'BASE TABLE', (2026, 12, 14)}
+{'persona_labeling_scratch', 'stage_test_customer_geo_keys_v4_geofx_4fcab912b792426986a0eb0a1ae8b8a8', 'BASE TABLE', (2026, 12, 14)}
+{'persona_labeling_scratch', 'stage_test_customer_geo_keys_v4_geok1_e40b3543aaf94493b3b7885bfd14c1d2', 'BASE TABLE', (2026, 12, 14)}
+{'persona_labeling_scratch', 'stage_test_customer_spend_history_v1_93435e7029cb4cd29e29cd6ee5f35ca5', 'BASE TABLE', (2026, 12, 13)}
+{'persona_labeling_scratch', 'stage_test_customer_spend_history_v1_d1r5_f26ab423d81d415999fd9503cbc4c567', 'BASE TABLE', (2026, 12, 14)}
+{'persona_labeling_scratch', 'stage_test_daily_customer_push_optin_v1_d1_fec4f81488174aa2855d68023ff46ffb', 'BASE TABLE', (2026, 12, 14)}
+{'persona_labeling_scratch', 'stage_test_item_price_state_weekly_v1_jvw1_018f1acbe7ee4567a721cd9f286117c0', 'BASE TABLE', (2026, 12, 15)}
+{'persona_labeling_scratch', 'test_customer_day_rows_v1_df1', 'BASE TABLE', (2026, 12, 14)}
+{'persona_labeling_scratch', 'test_customer_day_rows_v2_df1', 'BASE TABLE', (2026, 12, 14)}
+{'persona_labeling_scratch', 'test_customer_day_rows_v2_rn1', 'BASE TABLE', (2026, 12, 15)}
+{'persona_labeling_scratch', 'test_customer_geo_keys_v4_d1r4', 'BASE TABLE', (2026, 12, 14)}
+{'persona_labeling_scratch', 'test_customer_geo_keys_v4_df1', 'BASE TABLE', (2026, 12, 14)}
+{'persona_labeling_scratch', 'test_customer_geo_keys_v4_geofx', 'BASE TABLE', (2026, 12, 14)}
+{'persona_labeling_scratch', 'test_customer_geo_keys_v4_geok1', 'BASE TABLE', (2026, 12, 14)}
+{'persona_labeling_scratch', 'test_customer_spend_history_v1', 'BASE TABLE', (2026, 12, 13)}
+{'persona_labeling_scratch', 'test_customer_spend_history_v1_d1r5', 'BASE TABLE', (2026, 12, 14)}
+{'persona_labeling_scratch', 'test_daily_customer_push_optin_v1_d1', 'BASE TABLE', (2026, 12, 14)}
+{'persona_labeling_scratch', 'test_item_price_state_weekly_v1_jvw1', 'BASE TABLE', (2026, 12, 15)}
+{'persona_labeling_scratch', 'test_item_price_state_weekly_v1_jvw2', 'BASE TABLE', (2026, 12, 15)}
+{'persona_labeling_scratch', 'test_mig9_crm_order_campaign_map_v1', 'CLONE', (2026, 12, 13)}
+{'persona_labeling_scratch', 'test_mig9_customer_day_rows_with_split_v1', 'VIEW', (2026, 12, 13)}
+{'persona_labeling_scratch', 'test_mig9_customer_day_rows_with_split_v2', 'VIEW', (2026, 12, 13)}
+{'persona_labeling_scratch', 'test_mig9_customer_day_spend_same_period_last_year_holiday_buffer_v1', 'CLONE', (2026, 12, 13)}
+{'persona_labeling_scratch', 'test_mig9_customer_day_spend_same_period_last_year_v1', 'CLONE', (2026, 12, 13)}
+{'spark_hive_access_scratch', 'visit_cmpgn_agg_20261115', 'BASE TABLE', (2026, 11, 17)}
+{'persona_labeling_campaign', 'visit_cmpgn_agg_20261115_copy_v1', 'BASE TABLE', (2026, 12, 12)}
+{'persona_labeling_scratch', 'visit_cmpgn_agg_20261115_copy_v1', 'BASE TABLE', (2026, 12, 12)}
+{'spark_hive_access_scratch', 'visit_cmpgn_agg_from_gcs', 'BASE TABLE', (2026, 11, 17)}

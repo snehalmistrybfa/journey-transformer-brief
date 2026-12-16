@@ -1,0 +1,9 @@
+# job 336755e9-2dd7-42d6-bd57-7ac759c0ebb4, billed 0.02 GB, sql below; counts rounded to 100, groups of 50+ customers only
+# -- buckets: none
+# SELECT TO_JSON_STRING(STRUCT(t, CAST(MIN(EVENT_DT) AS STRING) AS first_day, CAST(MAX(EVENT_DT) AS STRING) AS last_day, COUNT(DISTINCT EVENT_DT) AS days, ROUND(COUNT(*),-2) AS rows_rounded, COUNT(DISTINCT EVENT_TYPE_NM) AS event_types, COUNTIF(CATLG_ITEM_ID IS NOT NULL) / COUNT(*) AS item_id_share, COUNTIF(PG_CUST_ID IS NOT NULL) / COUNT(*) AS cust_id_share)) AS j
+# FROM (SELECT 'acc_page_clickstream' AS t, EVENT_DT, EVENT_TYPE_NM, CATLG_ITEM_ID, PG_CUST_ID FROM `wmt-rev-cdi-prod.cdi_anallytics_ms.acc_page_clickstream`
+#       UNION ALL SELECT 'cpc_clickstream', EVENT_DT, EVENT_TYPE_NM, CATLG_ITEM_ID, PG_CUST_ID FROM `wmt-rev-cdi-prod.cdi_anallytics_ms.cpc_clickstream`)
+# GROUP BY t
+t	first_day	last_day	days	rows_rounded	event_types	item_id_share	cust_id_share
+acc_page_clickstream	2025-07-28	2025-08-03	7	42300	2	0	0.9993614908007379
+cpc_clickstream	2025-08-06	2025-08-08	3	300	1	0	0.18627450980392157

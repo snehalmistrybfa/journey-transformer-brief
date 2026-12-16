@@ -1,0 +1,63 @@
+  warnings.warn(_CLOUD_SDK_CREDENTIALS_WARNING)
+dry run: 79.09 GB (external tables show 0 here; estimate their size another way)
+job ac8cd3ca-1f8c-4523-93e7-2ac4ec91f190: billed 79.09 GB
+budget: 104.520 TB billed since 2026-12-12T08:45Z (pause at 300 TB)
+{'f': 'fl.fulfillment_level_1', 'v': 'SCHEDULED_DELIVERY', 'line_rows': 48292900.0, 'customers': 300000.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'fl.fulfillment_level_1', 'v': 'SCHEDULED_PICKUP', 'line_rows': 21576000.0, 'customers': 323000.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'fl.fulfillment_level_1', 'v': 'UNSCHEDULED_DELIVERY', 'line_rows': 11851300.0, 'customers': 854900.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'fl.fulfillment_level_1', 'v': 'UNSCHEDULED_PICKUP', 'line_rows': 2035600.0, 'customers': 302600.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'fl.fulfillment_level_2', 'v': 'SCHEDULED_DELIVERY_EXCL_EXPRESS', 'line_rows': 31351300.0, 'customers': 255500.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'fl.fulfillment_level_2', 'v': 'SCHEDULED_PICKUP_EXCL_EXPRESS', 'line_rows': 21331200.0, 'customers': 320200.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'fl.fulfillment_level_2', 'v': 'EXPRESS_DELIVERY', 'line_rows': 16941600.0, 'customers': 205900.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'fl.fulfillment_level_2', 'v': 'UNSCHEDULED_DELIVERY', 'line_rows': 11851300.0, 'customers': 854900.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'fl.fulfillment_level_2', 'v': 'UNSCHEDULED_PICKUP', 'line_rows': 2035600.0, 'customers': 302600.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'fl.fulfillment_level_2', 'v': 'EXPRESS_PICKUP', 'line_rows': 244800.0, 'customers': 22400.0, 'first_d': datetime.date(2026, 1, 12), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'fl.platform_type_bucketed', 'v': 'APP', 'line_rows': 70164700.0, 'customers': 612000.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'fl.platform_type_bucketed', 'v': 'WEB', 'line_rows': 13550200.0, 'customers': 620900.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'fl.platform_type_bucketed', 'v': 'OTHER', 'line_rows': 40800.0, 'customers': 24300.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'fl.walmart_plus_status', 'v': 'PAID', 'line_rows': 56194900.0, 'customers': 233100.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'fl.walmart_plus_status', 'v': None, 'line_rows': 26251200.0, 'customers': 836200.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'fl.walmart_plus_status', 'v': 'TRIAL', 'line_rows': 1309700.0, 'customers': 76500.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.app_type', 'v': 'IPHONE APP', 'line_rows': 111902800.0, 'customers': 480200.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.app_type', 'v': 'ANDROID APP', 'line_rows': 44650700.0, 'customers': 207800.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.app_type', 'v': 'CORESITE', 'line_rows': 28624200.0, 'customers': 668800.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.brand_type', 'v': 'national', 'line_rows': 131291600.0, 'customers': 1026600.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.brand_type', 'v': 'private', 'line_rows': 53886200.0, 'customers': 598300.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.channel', 'v': 'OG', 'line_rows': 166587700.0, 'customers': 483800.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.channel', 'v': 'DOTCOM', 'line_rows': 18590100.0, 'customers': 985500.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.fulfillment_method', 'v': 'delivery', 'line_rows': 109746600.0, 'customers': 319400.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.fulfillment_method', 'v': 'pickup', 'line_rows': 59940600.0, 'customers': 456400.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.fulfillment_method', 'v': 'ship', 'line_rows': 15490500.0, 'customers': 931000.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.fulfillment_type_id', 'v': '7', 'line_rows': 71075800.0, 'customers': 269800.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.fulfillment_type_id', 'v': '6', 'line_rows': 56487600.0, 'customers': 306900.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.fulfillment_type_id', 'v': '9', 'line_rows': 37347800.0, 'customers': 217600.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.fulfillment_type_id', 'v': '15', 'line_rows': 15490500.0, 'customers': 931000.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.fulfillment_type_id', 'v': '14', 'line_rows': 2909500.0, 'customers': 310100.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.fulfillment_type_id', 'v': '11', 'line_rows': 1323000.0, 'customers': 4100.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.fulfillment_type_id', 'v': '8', 'line_rows': 543500.0, 'customers': 22900.0, 'first_d': datetime.date(2026, 1, 12), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.marketing_vehicle', 'v': 'Apps', 'line_rows': 101999500.0, 'customers': 546700.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.marketing_vehicle', 'v': 'SEM', 'line_rows': 20039200.0, 'customers': 524700.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.marketing_vehicle', 'v': 'DisplayAds', 'line_rows': 15574400.0, 'customers': 340700.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.marketing_vehicle', 'v': 'Organic', 'line_rows': 14991600.0, 'customers': 362300.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.marketing_vehicle', 'v': 'Affiliates', 'line_rows': 14687700.0, 'customers': 242800.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.marketing_vehicle', 'v': 'SEO', 'line_rows': 9455400.0, 'customers': 309800.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.marketing_vehicle', 'v': 'Push', 'line_rows': 5774900.0, 'customers': 114100.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.marketing_vehicle', 'v': 'Email', 'line_rows': 1053000.0, 'customers': 47100.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.marketing_vehicle', 'v': None, 'line_rows': 885000.0, 'customers': 64600.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 24)}
+{'f': 'ool.marketing_vehicle', 'v': 'AEO', 'line_rows': 424100.0, 'customers': 30600.0, 'first_d': datetime.date(2026, 5, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.marketing_vehicle', 'v': 'Social', 'line_rows': 293000.0, 'customers': 19600.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.platform_type', 'v': 'APP', 'line_rows': 156553600.0, 'customers': 653300.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'ool.platform_type', 'v': 'CORESITE', 'line_rows': 28624200.0, 'customers': 668800.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'pl.channel', 'v': 'store', 'line_rows': 1178499600.0, 'customers': 2404300.0, 'first_d': datetime.date(2024, 6, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'pl.channel', 'v': 'online', 'line_rows': 329292300.0, 'customers': 1324500.0, 'first_d': datetime.date(2024, 6, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'pl.fulfillment_method', 'v': 'in_store', 'line_rows': 1178499600.0, 'customers': 2404300.0, 'first_d': datetime.date(2024, 6, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'pl.fulfillment_method', 'v': 'delivery', 'line_rows': 184493100.0, 'customers': 382000.0, 'first_d': datetime.date(2024, 6, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'pl.fulfillment_method', 'v': 'pickup', 'line_rows': 118818500.0, 'customers': 615500.0, 'first_d': datetime.date(2024, 6, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'pl.fulfillment_method', 'v': 'ship', 'line_rows': 25980800.0, 'customers': 1199200.0, 'first_d': datetime.date(2024, 6, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'pl.line_source', 'v': 'store', 'line_rows': 1178499600.0, 'customers': 2404300.0, 'first_d': datetime.date(2024, 6, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'pl.line_source', 'v': 'online', 'line_rows': 329292300.0, 'customers': 1324500.0, 'first_d': datetime.date(2024, 6, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'sol.brand_type', 'v': None, 'line_rows': 326165800.0, 'customers': 2029300.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'sol.brand_type', 'v': 'national', 'line_rows': 191035400.0, 'customers': 1869200.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'sol.brand_type', 'v': 'private', 'line_rows': 68308100.0, 'customers': 1528700.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'sol.channel', 'v': 'STORE', 'line_rows': 585509300.0, 'customers': 2063400.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}
+{'f': 'sol.fulfillment_method', 'v': 'in_store', 'line_rows': 585509300.0, 'customers': 2063400.0, 'first_d': datetime.date(2025, 9, 1), 'last_d': datetime.date(2026, 11, 30)}

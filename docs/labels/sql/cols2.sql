@@ -1,0 +1,4 @@
+-- buckets: none
+SELECT table_name, column_name, clustering_ordinal_position, is_partitioning_column FROM `wmt-rev-cdi-prod.campaign_raw.INFORMATION_SCHEMA.COLUMNS` WHERE (clustering_ordinal_position IS NOT NULL OR is_partitioning_column='YES') AND table_name IN ('campaign_send_history_v3','crm_sends_v1','crm_activity_daily_v1','crm_engagement_daily_v1','purchase_lines_health_free_v1','store_order_lines_with_health_v1','customer_track_snapshot_v1')
+UNION ALL SELECT table_name, column_name, clustering_ordinal_position, is_partitioning_column FROM `wmt-rev-cdi-prod.campaign_features_level_1.INFORMATION_SCHEMA.COLUMNS` WHERE (clustering_ordinal_position IS NOT NULL OR is_partitioning_column='YES') AND table_name IN ('customer_day_rows_v2','daily_customer_category_activity_v1','daily_customer_trips_v1','daily_customer_browsing_v4','daily_customer_activity_with_health_v1')
+ORDER BY 1,3

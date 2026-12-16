@@ -1,0 +1,5 @@
+-- buckets: none
+SELECT table_schema, table_name, table_type
+FROM `wmt-rev-cdi-prod`.`region-us`.INFORMATION_SCHEMA.TABLES
+WHERE REGEXP_CONTAINS(table_name, r'^(campaign_sends|campaign_send_history|item_attributes|item_price_state|item_deal_share|customer_geo_keys|category_hierarchy|campaign_labels|item_dimension|item_popularity|daily_customer_order_days|campaign_department_category|campaign_text_labels|customer_own_item|item_price_position|customer_returns_cancels|customer_spend_history|monthly_customer_spend|customer_journey_svd|item_repeat|pspc|campaign_exposure_daily|crm_activity_daily|crm_unsubscribes|crm_engagement)')
+ORDER BY 2,1

@@ -1,0 +1,42 @@
+# job 40818ab1-dccb-4935-9df3-5187f3f83538, billed 13.03 GB, sql below; counts rounded to 100, groups of 50+ customers only
+# -- buckets: 0-9
+# WITH s AS (
+#   SELECT snapshot_end_dt, customer_id, code
+#   FROM (SELECT snapshot_end_dt, customer_id, customer_walmart_plus_membership_code AS code, MOD(ABS(FARM_FINGERPRINT(CAST(customer_id AS STRING))),1000) AS bucket
+#         FROM `wmt-rev-cdi-prod.campaign_raw.customer_track_snapshot_v1`
+#         WHERE snapshot_end_dt IN (DATE '2025-08-01', DATE '2026-07-31'))
+#   WHERE bucket BETWEEN 0 AND 9),
+# f AS (
+#   SELECT customer_id, STRING_AGG(DISTINCT walmart_plus_status, '+' ORDER BY walmart_plus_status) AS st
+#   FROM `wmt-rev-cdi-prod.campaign_raw.online_fulfilment_lines_with_health_v1`
+#   WHERE customer_bucket BETWEEN 0 AND 9 AND visit_date BETWEEN DATE '2026-07-01' AND DATE '2026-07-31'
+#   GROUP BY customer_id),
+# a AS (
+#   SELECT CAST(s.snapshot_end_dt AS STRING) AS snap, s.code, IFNULL(f.st, 'no online order in Jul 2026') AS jul26_online_wplus_status, ROUND(COUNT(*),-2) AS customers
+#   FROM s LEFT JOIN f ON f.customer_id=s.customer_id AND s.snapshot_end_dt=DATE '2026-07-31'
+#   GROUP BY 1,2,3 HAVING COUNT(*)>=50)
+# SELECT TO_JSON_STRING(STRUCT(snap, code, jul26_online_wplus_status, customers)) AS j FROM a ORDER BY snap, code, customers DESC
+snap	code	jul26_online_wplus_status	customers
+2025-08-01		no online order in Jul 2026	171400
+2025-08-01	1	no online order in Jul 2026	71700
+2025-08-01	2	no online order in Jul 2026	72700
+2025-08-01	3	no online order in Jul 2026	7500
+2025-08-01	4	no online order in Jul 2026	274900
+2025-08-01	5	no online order in Jul 2026	2096200
+2026-07-31		no online order in Jul 2026	225000
+2026-07-31	1	PAID	70600
+2026-07-31	1	no online order in Jul 2026	23200
+2026-07-31	1	PAID+TRIAL	400
+2026-07-31	1	TRIAL	100
+2026-07-31	2	PAID	54800
+2026-07-31	2	no online order in Jul 2026	33400
+2026-07-31	2	PAID+TRIAL	400
+2026-07-31	2	TRIAL	300
+2026-07-31	3	TRIAL	4000
+2026-07-31	3	no online order in Jul 2026	2900
+2026-07-31	4	no online order in Jul 2026	329800
+2026-07-31	4	PAID	2400
+2026-07-31	4	TRIAL	800
+2026-07-31	5	no online order in Jul 2026	2047400
+2026-07-31	5	PAID	1100
+2026-07-31	5	TRIAL	100

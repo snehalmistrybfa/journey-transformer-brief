@@ -1,0 +1,40 @@
+# job 147af42e-4d0f-4fba-a3d9-51e42f8253c6, billed 16.54 GB, sql below; counts rounded to 100, groups of 50+ customers only
+# -- buckets: 0-9
+# WITH b AS (
+#   SELECT cut_id, hierarchy_level, hierarchy_node_id, customer_id, event_date, sessions, session_orders, sessions_email, sessions_push, page_views, search, add_to_cart_count, checkout_attempts
+#   FROM `wmt-rev-cdi-prod.campaign_features_level_1.daily_customer_browsing_v4`
+#   WHERE customer_bucket BETWEEN 0 AND 9),
+# lv AS (SELECT cut_id, hierarchy_level, COUNT(DISTINCT hierarchy_node_id) AS nodes, ROUND(COUNT(*),-2) AS row_count, CAST(MIN(event_date) AS STRING) AS first_day, CAST(MAX(event_date) AS STRING) AS last_day, COUNT(DISTINCT event_date) AS days,
+#         COUNTIF(sessions_email IS NOT NULL) AS email_nonnull, COUNTIF(sessions_push IS NOT NULL) AS push_nonnull, COUNTIF(session_orders IS NULL)/COUNT(*) AS orders_null_share
+#         FROM b GROUP BY 1,2),
+# m AS (SELECT cut_id, FORMAT_DATE('%Y-%m', event_date) AS month, customer_id, COUNT(*) AS days_active FROM b GROUP BY 1,2,3),
+# mm AS (SELECT cut_id, month, ROUND(COUNT(*),-2) AS customers, APPROX_QUANTILES(days_active,100)[OFFSET(50)] AS p50_days, APPROX_QUANTILES(days_active,100)[OFFSET(95)] AS p95_days FROM m GROUP BY 1,2)
+# SELECT TO_JSON_STRING(STRUCT('level' AS kind, cut_id, hierarchy_level AS k, nodes, row_count, first_day, last_day, days, email_nonnull, push_nonnull, orders_null_share)) AS j FROM lv
+# UNION ALL
+# SELECT TO_JSON_STRING(STRUCT('month' AS kind, cut_id, month AS k, customers, p50_days, p95_days)) FROM mm
+kind	cut_id	k	nodes	row_count	first_day	last_day	days	email_nonnull	push_nonnull	orders_null_share	customers	p50_days	p95_days
+level	c0531	site	1	58668900	2025-08-01	2026-05-31	304	0	0	0.47516190998963115			
+level	c0831	site	1	76660000	2025-08-01	2026-08-31	396	0	0	0.47683276401182806			
+month	c0531	2025-08									774600	4	23
+month	c0831	2026-03									784600	5	23
+month	c0831	2025-12									881600	5	25
+month	c0831	2025-08									774600	4	23
+month	c0831	2025-11									841700	5	24
+month	c0831	2026-04									777900	5	22
+month	c0831	2026-05									775500	5	23
+month	c0831	2026-06									781900	5	23
+month	c0531	2026-05									775500	5	23
+month	c0531	2025-10									788200	5	23
+month	c0531	2025-12									881600	5	25
+month	c0831	2026-02									769100	4	21
+month	c0531	2026-04									777900	5	22
+month	c0531	2025-11									841700	5	24
+month	c0831	2025-09									769600	4	22
+month	c0531	2026-02									769100	4	21
+month	c0831	2025-10									788200	5	23
+month	c0831	2026-07									793700	5	24
+month	c0831	2026-08									787400	5	24
+month	c0531	2026-03									784600	5	23
+month	c0831	2026-01									822000	5	23
+month	c0531	2025-09									769600	4	22
+month	c0531	2026-01									822000	5	23

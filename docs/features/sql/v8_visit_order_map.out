@@ -1,0 +1,7 @@
+dry run: 3.20 GB (external tables show 0 here; estimate their size another way)
+job 42b11aaf-8d9d-445a-9a09-fd8719a12f3a: billed 3.20 GB
+budget: 105.011 TB billed since 2026-12-12T08:45Z (pause at 300 TB)
+{'k': 'order_map_sendlog', 'v': 'all', 'n': 795200.0, 'ids': 514500.0, 'mapped_customers_0_9': 5100.0}
+{'k': 'visit_mv', 'v': 'eml', 'n': 10177900.0, 'ids': 162100.0, 'mapped_customers_0_9': 1600.0}
+{'k': 'visit_mv', 'v': 'push', 'n': 33259800.0, 'ids': 549800.0, 'mapped_customers_0_9': 5500.0}
+{'k': 'order_map_order', 'v': 'all', 'n': 795200.0, 'ids': 699900.0, 'mapped_customers_0_9': 7000.0}

@@ -1,0 +1,5 @@
+dry run: 17.91 GB (external tables show 0 here; estimate their size another way)
+job 014ba24b-4084-47a1-b68e-f45f7bd51139: billed 17.91 GB
+budget: 104.597 TB billed since 2026-12-12T08:45Z (pause at 300 TB)
+{'cut_id': 'c0831', 'hierarchy_level': 'site', 'node_all': True, 'first_d': datetime.date(2025, 8, 1), 'last_d': datetime.date(2026, 8, 31), 'customers': 1363200.0, 'row_count': 76660000.0, 'email_nonnull': 0, 'atc_pos_rows': 24828063}
+{'cut_id': 'c0531', 'hierarchy_level': 'site', 'node_all': True, 'first_d': datetime.date(2025, 8, 1), 'last_d': datetime.date(2026, 5, 31), 'customers': 1315900.0, 'row_count': 58668900.0, 'email_nonnull': 0, 'atc_pos_rows': 18943100}
