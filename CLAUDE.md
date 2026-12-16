@@ -51,3 +51,29 @@ Goal: one customer embedding (with a geo cold-start embedding built in) that lea
 - No item ids and no search terms. Clicks, impressions and searches are counts per session.
 - Identification is uneven: app sessions about 93-96 in 100 carry a customer id, website about 22-28 in 100. Carry the app share of sessions as a feature, and re-run the cold-start slices with browse features off to show how much of any gain is really identification.
 - Specs: `docs/data_reference/BROWSING_SOLVED.md` and `docs/features/BROWSE_FEATURES_AND_LABELS.md`.
+
+## T52 customer-level inputs (added 2026-12-16 — read before writing any T52 code)
+
+The raw per-customer T52 SQL now lives in `docs/data_reference/t52_customer_reference/`.
+Read its `README.md` first. Five SQL files, all reference only — nothing was run.
+
+- Private label **is** in T52, for store, online and omni (`*_purchase_subseg_PRIVATE_LABEL`
+  and its status and active-week columns). Earlier notes said it was not; they were wrong.
+- 13 blocks carry a subsegment, a status and an active-week count: store, store FOOD,
+  store PRIVATE_LABEL, online, online FOOD, online PRIVATE_LABEL, online OPD,
+  online SCHEDULED_DELIVERY, online SCHEDULED_PICKUP, online EXPRESS_DELIVERY, omni,
+  omni EBT, browse_app. Walmart+ has status text only, no tier and no active weeks.
+- Tier is the first digit of any `*_subseg` text. It counts Saturday-start weeks with at
+  least one purchase in the 364 days ending on the snapshot: 0 none, 1 = 1-11 weeks,
+  2 = 12-23, 3 = 24-47, 4 = 48 or more.
+- **As-of rule.** For an anchor day A use the latest snapshot with `snapshot_end_dt`
+  strictly before A. Never join every anchor to one fixed snapshot.
+- **The paired table's `post_*` and `*_change` columns look one year AFTER the snapshot.**
+  They are future data for any anchor before `snapshot_end_dt + 364`. Use them as labels
+  only. For moves a model may see, rebuild from
+  `t52_lastyear_transitions_reference.sql`, which only looks backward.
+- Never use the paired snapshot 2025-07-25: its post side is empty, so every customer
+  reads as churn.
+- A customer with no activity in the 364 days is not in the snapshot at all. Missing is
+  not zero; last-year transitions read a missing row as tier 0.
+- These files read customer buckets 0-9 and 20-119. Keep those ranges.
