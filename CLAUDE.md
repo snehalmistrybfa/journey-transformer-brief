@@ -3,6 +3,10 @@
 Goal: one customer embedding (with a geo cold-start embedding built in) that learns how casual customers became active, trained as a causal transformer over each customer's full history, with multitask heads. Built on simulated data with Walmart's real table and column names; we run it on real BigQuery later.
 
 ## Read first
+0. **`AGENTS.md` before writing any pipeline code.** It is how every data pipeline here is
+   built: pool first, one time axis, window functions instead of a join per anchor date,
+   measured byte caps, resumable chunks, missing is never zero, settings in YAML, nothing
+   run by hand. This file says what the data is; `AGENTS.md` says how the code is written.
 1. `docs/brief/BRIEF.md` in full (its section "Rules that settle conflicts" wins over anything else), then the other files in `docs/brief/` by number, then `PLAN.md`.
 2. `docs/brief/02_data_contract_tables.md` for every table and column.
 3. `docs/research/` for the research done so far (starting points, not final answers).

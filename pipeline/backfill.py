@@ -59,6 +59,37 @@ STATE = HERE / "backfill_state.tsv"
 _lock = threading.Lock()
 
 
+def pool_params(spec: dict) -> dict[str, str]:
+    """The pool settings, as query parameters.
+
+    Every rate is passed in from the YAML, so the pool size is a setting and the SQL
+    never changes. The nesting check runs here rather than in SQL: if a wider pool had a
+    lower rate for any stratum, a customer could fall out of it when it grew, and
+    features already built for the smaller pool would quietly stop matching.
+    """
+    p = spec["pool"]
+    out = {
+        "@as_of": f'DATE "{p["as_of"]}"',
+        "@pre_start": f'DATE "{p["pre_start"]}"',
+        "@pool_size": f'"{p["size"]}"',
+    }
+    sizes = ["5m", "10m", "20m"]
+    for smaller, bigger in zip(sizes, sizes[1:]):
+        for stratum, rate in p["rates"][smaller].items():
+            wider = p["rates"][bigger][stratum]
+            if wider < rate:
+                raise SystemExit(
+                    f"pool rates are not nested: stratum '{stratum}' has rate {rate} in "
+                    f"the {smaller} pool but only {wider} in the {bigger} pool. A wider "
+                    f"pool must never have a lower rate, or customers drop out of it as "
+                    f"it grows and features already built stop matching. Fix "
+                    f"pipeline.yaml.")
+    for size in sizes:
+        for stratum, rate in p["rates"][size].items():
+            out[f"@rate_{size}_{stratum}"] = str(float(rate))
+    return out
+
+
 def chunks(start: dt.date, end: dt.date, days: int) -> list[tuple[dt.date, dt.date]]:
     out = []
     cur = start
@@ -149,6 +180,9 @@ def main() -> int:
         raise SystemExit("--redo only makes sense with --run")
 
     spec = yaml.safe_load((HERE / "pipeline.yaml").read_text())
+    # Check the pool settings before anything else. A bad rate is a problem with the
+    # plan, not with a step, and it should stop the run before a single query is sent.
+    pool = pool_params(spec)
     steps = [s for s in spec["steps"] if s.get("enabled", True)]
     if a.step:
         steps = [s for s in steps if s["name"] == a.step]
@@ -197,6 +231,7 @@ def main() -> int:
             "@data_end": f'DATE "{window["end"]}"',
             "@source_start": f'DATE "{window["start"]}"',
         }
+        common.update(pool)
         common.update({k if k.startswith("@") else "@" + k: str(v)
                        for k, v in (s.get("params") or {}).items()})
 
@@ -204,6 +239,13 @@ def main() -> int:
         if s.get("per_snapshot"):
             units = [(d, d, str(d), dict(common, **{"@snapshot": f'DATE "{d}"'}))
                      for d in s["snapshots"]]
+        # A `once` step has one row per customer, not per day, so there is nothing to
+        # chunk. It still gets the date range, because some of them use it as a bound.
+        elif s.get("once"):
+            as_of = spec["pool"]["as_of"]
+            units = [(as_of, as_of, f"as_of_{as_of}",
+                      dict(common, **{"@from": f'DATE "{d_from}"',
+                                      "@to": f'DATE "{d_to}"'}))]
         else:
             units = [(f, t, f"{f}..{t}",
                       dict(common, **{"@from": f'DATE "{f}"', "@to": f'DATE "{t}"',
