@@ -1,0 +1,8 @@
+# Compiled Python. These were committed once by mistake; keep them out.
+__pycache__/
+*.pyc
+
+# Run logs, written by pipeline/run.py and experiments/run.py. One per machine, not
+# shared state, and they carry local paths.
+pipeline/manifest.tsv
+runs/
