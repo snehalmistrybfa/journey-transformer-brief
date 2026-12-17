@@ -37,6 +37,89 @@ Because we will run your code on real data:
 - Small modules, clear errors, one place for each setting. We expect to fix small things
   on the move to real data; make that easy.
 
+## What you must deliver
+
+Six things. None of them is optional, and none of them counts as done until it runs end to
+end on simulated data.
+
+**1. The feature pipeline, as code that a driver runs.** Not a folder of queries someone
+runs by hand. One command builds any table for any date range:
+
+    python3 -m pipeline.run --step browse_windows --from 2026-01-01 --to 2026-03-31
+
+Every table, final **and** intermediate, must be rebuildable for a date range on its own,
+so a fix to one month does not mean rebuilding two years. Steps know what they read, so the
+driver works out the order and refuses to run a step whose inputs are not there yet. Re-running
+the same range twice gives the same table, not doubled rows.
+
+**2. The label pipeline, to the same standard.** Same driver, same date ranges. Every label
+carries its availability rule: a window that reaches past the data end is NULL, dropped from
+that head's loss, never read as a no.
+
+**3. Output that is ready to consume.** The last step writes training rows that a model can
+read with no further cleaning: one row per customer per anchor day, every feature with its
+coverage flag, every label with its availability flag, the bucket column, and a written
+schema. "Ready to consume" means someone can point a data loader at it and train, without
+asking you what a column means.
+
+**4. Modelling code with parts you can swap from YAML.** Every piece behind a name in a
+registry: the item encoder, the basket pooler, the browse pooler, the time encoding, the
+prefix tokens, the backbone, each head, each loss. Changing a backbone is a one-line config
+change, not a code change, and that includes **replacing the transformer with something
+else entirely** — a gradient-boosted tree on flat features must be a valid arm, because on
+our own next-purchase work the tree beat the deep model and we need to be able to show that
+again. A new part is added by registering it, not by editing the trainer.
+
+**5. The experiment system.** Driven by YAML, as described in
+`configs/experiments/experiments.yaml`, which is our sketch of it and not the finished
+thing. It must have:
+
+- **Four speeds**, so a decision costs what it is worth: a smoke run in minutes, a fast run
+  for a first read, a medium run for a real comparison, a long run for the final answer.
+- **Several hold-outs**, each answering a different question: unseen customers, future
+  weeks, cold-start customers with little history, and website-only customers.
+- **Arms**: one named change each, against a shared base.
+- **Mega experiments**: one name that runs a whole matrix of arms against hold-outs, in
+  parallel, and prints how the question is decided before it starts.
+- **A run folder per run** holding the exact config it was given. A number that cannot be
+  traced to a config in a run folder is not a result.
+- **A guard that refuses to start** anything reading buckets 10-19 or 160-179. Test it by
+  planting a bad bucket range and checking it stops.
+
+**6. A simulated-data generator, and it is what proves the other five work.**
+`docs/data_reference/simulator_spec.md` holds measured row counts, date ranges and gaps to
+copy. Build a generator that writes synthetic tables with **the same names, columns and
+types as the real ones**, including the awkward parts:
+
+- the real gaps and short histories, so coverage flags get exercised,
+- tables that end on different days, so a label window really does run off the end,
+- the string-typed columns that look like flags, so a type error shows up locally,
+- customers spread across all 1,000 buckets, so the split logic is tested,
+- a few customers with one event and a few with thousands.
+
+Then run **the whole thing** on it: build every feature table, build every label, train
+every arm, run a mega experiment, and produce a report. That full pass on simulated data is
+your test suite. It must run on CPU, from a clean checkout, in one command, and it must be
+green before you say any step is finished.
+
+**Plant faults in the simulated data and check your own code catches them.** Put a leak in
+(a feature that reads the anchor day), a doubled row, a label filled with 0 instead of NULL.
+If your checks pass on data you broke on purpose, your checks are worth nothing. We learned
+this the hard way: our first column checker reported "0 problems" because it was comparing
+nothing, and only a planted fault exposed it.
+
+## Everything runs from a script, in parallel
+
+We do not want to drive this step by step, and neither should you. Assume whole matrices of
+runs and whole date ranges, started together:
+
+    python3 -m pipeline.run --from 2024-06-01 --to 2026-11-30 --jobs 8
+    python3 experiments/run.py --mega everything --tier medium --jobs 8
+
+Independent steps run at the same time; dependent ones wait. Every long job is resumable:
+killed halfway and restarted, it skips what finished and does not redo it. Every script
+prints what it is about to do, and `--plan` shows the work without starting it.
+
 ## What is fixed, and what is yours
 
 **Fixed. Never relax these.** The goal. The no-leak rules. The bucket rules. The banned
