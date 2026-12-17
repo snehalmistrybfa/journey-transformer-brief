@@ -1,0 +1,227 @@
+# Experiments, as data. One file, many runs.
+#
+#   python3 experiments/run.py --tier smoke          # minutes, is the wiring alive
+#   python3 experiments/run.py --tier fast           # about an hour, does it beat the rule
+#   python3 experiments/run.py --tier medium         # a few hours, which design wins
+#   python3 experiments/run.py --tier long           # overnight, the real answer
+#   python3 experiments/run.py --mega browse_value   # a whole matrix of runs at once
+#
+# The point of the tiers is to decide fast and cheaply most of the time. A smoke run tells
+# you the code is alive. A fast run tells you whether an idea is worth a medium run. Only
+# an idea that survives both earns a long run. Do not read a fast run as a result: it uses
+# a small slice and a short history on purpose.
+#
+# Every arm says which hold-out it is judged on, and there is more than one kind, because
+# a model can look good on one and be useless on another:
+#   random_customers  customers the model never saw. Answers: does it generalise?
+#   future_weeks      weeks after training ended. Answers: will it work next month?
+#   cold_start        customers with almost no history. Answers: is the geo start any good?
+#   website_only      customers we rarely identify. Answers: did it just learn "app user"?
+#
+# Nothing here chooses a split by itself. Every split is read from the `split` column of
+# campaign_training.journey_training_rows_v1, which is set from the customer bucket.
+# Buckets 10-19 and 160-179 are never read.
+
+defaults:
+  table: wmt-rev-cdi-prod.campaign_training.journey_training_rows_v1
+  priors: configs/experiments/owner_prior_defaults.yaml
+  seed: 20261217
+  # every run writes here, one folder per run id
+  out_root: runs/
+  # a run is thrown away if these are not true
+  must_hold:
+    - no row from buckets 10-19 or 160-179 was read
+    - every feature on anchor day S used only data known before S
+    - a NULL label was dropped from that head's loss, never read as a no
+    - the baseline ran on exactly the same rows as the model
+
+# ---------------------------------------------------------------------------- tiers
+tiers:
+
+  smoke:
+    why: Is the wiring alive? Not a result. Never quote a number from this.
+    expect_minutes: 5
+    anchors: {from: 2026-09-01, to: 2026-09-07}
+    buckets: {train: "0", early_stop: "5", tune: "7", calibrate: "9"}
+    max_customers: 20000
+    max_events_per_customer: 64
+    epochs: 1
+    heads: [next_purchase_30d]
+    holdout: random_customers
+    baselines: [most_recent_behaviour]
+
+  fast:
+    why: >
+      Is this idea worth more machine time? Judged against the simple rule only. A win
+      here is permission to run medium, not a finding.
+    expect_minutes: 60
+    anchors: {from: 2026-06-01, to: 2026-09-30}
+    buckets: {train: "0-4", early_stop: "5", tune: "7", calibrate: "9"}
+    max_customers: 500000
+    max_events_per_customer: 128
+    epochs: 3
+    heads: [next_purchase_30d, add_to_cart_7d]
+    holdout: random_customers
+    baselines: [most_recent_behaviour, gradient_boosted_trees]
+
+  medium:
+    why: >
+      Which design wins. Two hold-outs, so a model that only generalises to familiar
+      customers is caught here rather than in the long run.
+    expect_minutes: 300
+    anchors: {from: 2025-06-01, to: 2026-09-30}
+    buckets: {train: "0-4,20-59", early_stop: "5-6", tune: "7-8", calibrate: "9"}
+    max_customers: 3000000
+    max_events_per_customer: 256
+    epochs: 8
+    heads: [next_purchase_14d, next_purchase_30d, add_to_cart_7d, add_to_cart_30d,
+            spend_30d, stage_move_30d]
+    holdout: [random_customers, future_weeks]
+    baselines: [most_recent_behaviour, gradient_boosted_trees]
+
+  long:
+    why: The answer we would act on. All four hold-outs. Run only what survived medium.
+    expect_minutes: 1200
+    anchors: {from: 2023-03-15, to: 2026-09-30}
+    buckets: {train: "0-4,20-99", early_stop: "5-6", tune: "7-8", calibrate: "9"}
+    max_customers: null              # everything in those buckets
+    max_events_per_customer: 512
+    epochs: 30
+    heads: [next_purchase_14d, next_purchase_30d, add_to_cart_7d, add_to_cart_30d,
+            spend_30d, spend_91d, stage_move_30d, stage_move_91d,
+            walmart_plus_signup_30d]
+    holdout: [random_customers, future_weeks, cold_start, website_only]
+    baselines: [most_recent_behaviour, gradient_boosted_trees, per_head_single_task]
+
+# ------------------------------------------------------------------------- hold-outs
+holdouts:
+
+  random_customers:
+    what: Customers the model never saw, same weeks as training.
+    rows: split = 'tune'
+    answers: Does it work on a customer it has not met?
+
+  future_weeks:
+    what: >
+      Weeks after training ended, same customers allowed. Train to the cut, judge after
+      it.
+    rows: split IN ('train','tune') AND anchor_date > @train_end
+    train_end_offset_days: 90
+    answers: Will it still work next month, or did it learn this season?
+
+  cold_start:
+    what: >
+      Customers with almost no history before the anchor: fewer than 3 events and no
+      purchase in 365 days.
+    rows: >
+      split = 'tune' AND events_before_anchor < 3 AND purchase_days_365d = 0
+    answers: >
+      Is the geo start worth anything? This is the group the whole geo encoder exists
+      for, and it is the group a strong overall score hides.
+
+  website_only:
+    what: Customers whose app session share is under 0.1 over 365 days.
+    rows: split = 'tune' AND app_session_share_365d < 0.1
+    answers: >
+      Did the browse features teach it to shop, or just to spot an app user? If the
+      browse model wins on app users and loses here, it learned the wrong thing.
+
+# ------------------------------------------------------------------------------ arms
+# An arm is one change against the base. Keep them one change each, or a win cannot be
+# attributed.
+arms:
+
+  base:
+    what: The design as written in the brief, with the owner's default priors.
+    changes: {}
+
+  no_browse:
+    what: Every browse feature removed.
+    changes: {feature_groups_off: [browse_daily, browse_windows]}
+    why: >
+      The control that matters most. If base does not beat this, browsing earned
+      nothing and the whole browse pipeline is not worth running.
+
+  browse_counts_only:
+    what: Browse page and session counts, but no add-to-cart and no cart abandonment.
+    changes: {feature_groups_off: [browse_intent]}
+    why: Separates "they were around" from "they nearly bought".
+
+  no_t52:
+    what: Every T52 feature removed.
+    changes: {feature_groups_off: [t52_asof]}
+
+  t52_fresh_only:
+    what: T52 used only when the snapshot is under 120 days old, else dropped.
+    changes: {t52_max_age_days: 120}
+    why: >
+      There is no snapshot after 2026-07-31, so late anchors carry stale state. This
+      asks whether stale state helps or hurts.
+
+  add_to_cart_head_off:
+    what: The add-to-cart head switched off; it stays as an input.
+    changes: {heads_off: [add_to_cart_7d, add_to_cart_30d]}
+    why: Does predicting cart adds help the purchase heads, or distract from them?
+
+  item_demand_on:
+    what: Item day demand joined in as item context.
+    changes: {feature_groups_on: [item_day_demand]}
+
+  geo_pretrain_off:
+    what: The geo encoder starts cold instead of pre-trained on zip purchase mix.
+    changes: {geo_pretrain: false}
+    why: Judge this one on cold_start, not on the overall score.
+
+# ------------------------------------------------------------------- mega experiments
+# A mega experiment is a matrix: every arm against every hold-out, run together and
+# reported as one table. Use it when you want a decision, not a single number.
+mega:
+
+  browse_value:
+    why: >
+      Is browsing worth it, and which part of it? This is the question the browse
+      pipeline has to answer before anyone builds on it.
+    tier: medium
+    arms: [base, no_browse, browse_counts_only, add_to_cart_head_off]
+    holdouts: [random_customers, future_weeks, website_only]
+    decide: >
+      Browsing is worth keeping if base beats no_browse on random_customers AND on
+      website_only. If it only wins on random_customers, it learned "is an app user"
+      and must not ship.
+
+  history_value:
+    why: Does the long history and the T52 state earn their cost?
+    tier: medium
+    arms: [base, no_t52, t52_fresh_only]
+    holdouts: [random_customers, future_weeks, cold_start]
+
+  cold_start:
+    why: Can we say anything useful about a customer we have barely seen?
+    tier: medium
+    arms: [base, geo_pretrain_off, no_browse]
+    holdouts: [cold_start, random_customers]
+    decide: >
+      The geo start is worth keeping only if base beats geo_pretrain_off on cold_start
+      by more than the noise band, and does not lose on random_customers.
+
+  everything:
+    why: The full picture, once the medium runs have narrowed it down. Overnight.
+    tier: long
+    arms: [base, no_browse, no_t52, item_demand_on, geo_pretrain_off]
+    holdouts: [random_customers, future_weeks, cold_start, website_only]
+
+# -------------------------------------------------------------------------- reporting
+report:
+  # Every run prints these, for every head and every hold-out, with the baseline beside it.
+  metrics: [auc, pr_auc, calibration_slope, brier, lift_at_top_decile]
+  # A difference smaller than this is not a difference. Measured by re-running the base
+  # arm with three seeds and taking the spread.
+  noise_band_from: three_seed_spread_of_base
+  always_report:
+    - the number of rows and customers each arm actually used
+    - how many rows each head dropped for a NULL label
+    - the share of rows in each coverage state (ok, no_data, short_history)
+    - the baseline score on exactly the same rows
+  never_report:
+    - a score without its baseline on the same rows
+    - a win inside the noise band, stated as a win

@@ -1,0 +1,232 @@
+# The feature and label pipeline, as data.
+#
+# Every step names its SQL file, what it reads, what it writes and how it is laid out.
+# `python3 pipeline/run.py --dry` checks every step against live BigQuery without
+# writing anything. `--run` builds, in dependency order, one date range at a time.
+#
+# Rules baked in here, do not loosen them:
+#   - buckets 10-19 and 160-179 are never read, by anyone, for any reason
+#   - a feature for anchor day S may only use data known strictly before S
+#   - nothing is dropped and no table gets an expiry
+#   - a missing value is missing, never zero
+#
+# Column names in the SQL were checked against live BigQuery on 2026-12-16 by
+# tools/check_columns.py. Re-run it after any edit.
+
+defaults:
+  project: wmt-rev-cdi-prod
+  location: US
+  write_dataset: campaign_features_level_1
+  label_dataset: campaign_labels
+  buckets: "0-9,20-119"          # train + early stop + tune + calibrate
+  never_read_buckets: "10-19,160-179"
+  partition_expiry: none          # owner rule: never set one
+
+# One place to change the window. run.py walks it in chunks.
+window:
+  start: 2023-03-15               # browsing starts here; earlier days have no browse rows
+  end: 2026-12-10
+  chunk_days: 30
+
+steps:
+
+  # ---------------------------------------------------------------- raw copies
+  - name: browse_sessions
+    sql: sql/10_browse_sessions.sql
+    writes: campaign_raw.browse_sessions_v1
+    reads:
+      - wmt-ecommerce-operations.annie.genai_ecomm_session_daily_summary_v_vw
+      - wmt-rev-cdi-prod.persona_labeling_scratch.idmap_pcid_all_v1
+    partition_by: session_start_dt
+    cluster_by: [customer_bucket, customer_id]
+    known_lag_days: 1
+    external_input: true          # dry run reports 0 bytes; always pass a byte cap
+    max_gb_per_chunk: 700
+    note: >
+      One row per session, bots removed, joined to our customer key. This is the only
+      step that touches the browsing view; everything downstream reads this copy.
+    enabled: true
+
+  # ------------------------------------------------------------- item context
+  - name: item_day_demand
+    sql: sql/11_item_day_demand.sql
+    writes: campaign_features_level_1.item_day_demand_v1
+    reads:
+      - wmt-ecommerce-operations.annie.GENAI_CSD_ITEM_WITH_ORDERS
+    partition_by: event_dt
+    cluster_by: [catlg_item_id]
+    known_lag_days: 1
+    max_gb_per_chunk: 60
+    note: >
+      Per item per day: seen, clicked, added, bought, out of stock. No customer key,
+      so no bucket rule applies. Feeds the item encoder.
+    enabled: true
+
+  # --------------------------------------------------- customer-day roll-ups
+  - name: browse_daily
+    sql: sql/20_browse_daily.sql
+    writes: campaign_features_level_1.daily_customer_browse_v6
+    reads: [campaign_raw.browse_sessions_v1]
+    partition_by: event_date
+    cluster_by: [customer_bucket, customer_id]
+    known_lag_days: 1
+    max_gb_per_chunk: 120
+    note: One row per customer per day with any browsing. Counts only, no item ids.
+    enabled: true
+
+  - name: browse_windows
+    sql: sql/21_browse_windows.sql
+    writes: campaign_features_level_2.browse_windows_v1
+    reads: [campaign_features_level_1.daily_customer_browse_v6]
+    partition_by: anchor_date
+    cluster_by: [customer_bucket, customer_id]
+    known_lag_days: 1
+    lookback_days: 365
+    max_gb_per_chunk: 400
+    note: >
+      Rolled up over 7, 28, 91 and 365 days ending the day BEFORE the anchor. The
+      window must end at anchor minus one day; ending it on the anchor leaks.
+    enabled: true
+
+  # ------------------------------------------------------------- as-of T52
+  - name: t52_snapshot_slim
+    sql: sql/30a_t52_snapshot_slim.sql
+    writes: campaign_features_level_2.t52_snapshot_slim_v1
+    reads: [wmt-mnm-core-intel.cds_core.t52_snapshots_cust_uniq_id]
+    partition_by: snapshot_end_dt
+    cluster_by: [customer_bucket, customer_id]
+    per_snapshot: true            # run once for each date in t52_snapshots, not per date chunk
+    snapshots: [2026-07-31, 2026-07-24, 2026-05-01, 2026-01-30, 2025-10-31, 2025-08-01,
+                2025-07-25, 2025-05-02, 2025-01-31, 2024-11-01, 2024-08-02, 2024-05-03]
+    max_gb_per_chunk: 600
+    measured_gb: 457              # per snapshot, dry run 2026-12-16
+    note: >
+      Read each snapshot once; keep our buckets and the 204 columns we use. Doing this
+      first turns the whole T52 build from about 235 TB into about 5.5 TB. The bucket is
+      a hash, so BigQuery cannot prune on it and the full snapshot is scanned either way:
+      that is the reason to scan it once.
+    enabled: true
+
+  - name: t52_asof
+    sql: sql/30b_t52_asof.sql
+    writes: campaign_features_level_2.t52_asof_v1
+    reads:
+      - campaign_features_level_2.t52_snapshot_slim_v1
+      - campaign_features_level_1.sampling_days_v3
+    partition_by: anchor_date
+    cluster_by: [customer_bucket, customer_id]
+    known_lag_days: 0
+    max_gb_per_chunk: 400
+    note: >
+      Joins each anchor to the newest snapshot STRICTLY BEFORE it. Never one fixed
+      snapshot. An anchor before the first snapshot gets no row, which means not known
+      yet, not zero. snapshot_age_days says how old the evidence is; nothing after
+      2026-07-31 exists, so late anchors carry a large age.
+    enabled: true
+
+  # ----------------------------------------------------------------- labels
+  - name: label_add_to_cart
+    sql: ../docs/labels/queries/L08_add_to_cart_site.sql
+    params:
+      cut_id: '"c0831"'          # which frozen id map the browse rows came from
+    writes: campaign_labels.customer_day_add_to_cart_outcomes_v1
+    reads: [campaign_features_level_1.daily_customer_browse_v6]
+    partition_by: anchor_date
+    cluster_by: [customer_bucket, customer_id]
+    windows_days: [1, 7, 14, 30]
+    max_gb_per_chunk: 200
+    note: >
+      Did the customer add anything to the cart in the window after the anchor. Right
+      censored: a window that reaches past the data end is NULL, not 0.
+    enabled: true
+
+  - name: label_next_purchase
+    sql: ../docs/labels/queries/L01_next_purchase_session.sql
+    writes: campaign_labels.customer_day_outcomes_v4
+    reads: [campaign_raw.online_fulfilment_lines_with_health_v1]
+    partition_by: anchor_date
+    cluster_by: [customer_bucket, customer_id]
+    windows_days: [14, 30]
+    max_gb_per_chunk: 600
+    enabled: true
+
+  - name: label_stage_move
+    sql: ../docs/labels/queries/L02_stage_move.sql
+    params:
+      history_floor: 'DATE "2024-07-01"'   # no stage move is claimed before this
+    writes: campaign_labels.customer_day_stage_outcomes_v4
+    reads: [campaign_labels.customer_day_outcomes_v4]
+    partition_by: anchor_date
+    windows_days: [30, 91]
+    max_gb_per_chunk: 300
+    enabled: true
+
+  - name: label_spend
+    sql: ../docs/labels/queries/L03_spend_window.sql
+    writes: campaign_labels.customer_day_spend_outcomes_v3
+    reads: [campaign_raw.online_fulfilment_lines_with_health_v1]
+    partition_by: anchor_date
+    windows_days: [30, 91]
+    max_gb_per_chunk: 600
+    enabled: true
+
+  - name: label_walmart_plus
+    sql: ../docs/labels/queries/L04_walmart_plus_signup_proxy.sql
+    params:
+      source_start: 'DATE "2024-05-03"'    # first T52 snapshot, so first knowable state
+    writes: campaign_labels.customer_day_walmart_plus_signup_outcomes_v3
+    reads: [campaign_raw.customer_track_snapshot_v1]
+    partition_by: anchor_date
+    windows_days: [30, 91]
+    max_gb_per_chunk: 200
+    note: >
+      A proxy, not a confirmed sign-up: the Walmart+ code list is still unconfirmed.
+      Paid means INHOME_ACTV_PD_IND = 1 OR ACTV_PD_IND = 1. Never take MAX of the
+      status text: it sorts alphabetically, so TRIAL beats PAID.
+    enabled: true
+
+  # ------------------------------------------------------- the model's input
+  - name: event_stream
+    sql: sql/40_event_stream.sql
+    writes: campaign_training.journey_event_stream_v1
+    reads:
+      - campaign_features_level_1.daily_customer_browse_v6
+      - campaign_features_level_1.daily_customer_order_days_v3
+      - campaign_features_level_2.t52_asof_v1
+      - campaign_features_level_2.browse_windows_v1
+    partition_by: event_date
+    cluster_by: [customer_bucket, customer_id, event_kind]
+    max_gb_per_chunk: 900
+    note: >
+      One row per customer per event, in time order, with an event_kind of purchase,
+      browse or campaign and an availability flag per feature group. This is what the
+      model reads.
+    enabled: true
+
+  - name: training_rows
+    sql: sql/41_training_rows.sql
+    writes: campaign_training.journey_training_rows_v1
+    reads:
+      - campaign_training.journey_event_stream_v1
+      - campaign_labels.customer_day_outcomes_v4
+      - campaign_labels.customer_day_add_to_cart_outcomes_v1
+      - campaign_labels.customer_day_stage_outcomes_v4
+      - campaign_labels.customer_day_spend_outcomes_v3
+      - campaign_labels.customer_day_walmart_plus_signup_outcomes_v3
+    partition_by: anchor_date
+    cluster_by: [split, customer_bucket, customer_id]
+    max_gb_per_chunk: 900
+    note: >
+      Events joined to every label, with the split column set from the bucket. Ready
+      to consume: the model reads this and nothing else.
+    enabled: true
+
+# Which bucket means which split. The model never chooses; it reads the column.
+splits:
+  train:      "0-4,20-99"
+  early_stop: "5-6"
+  tune:       "7-8"
+  calibrate:  "9"
+  item_pool:  "100-119"
+  journey_pool: "120-159"
+  forbidden:  "10-19,160-179"

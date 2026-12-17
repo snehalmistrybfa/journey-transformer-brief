@@ -93,7 +93,12 @@ browse_inputs:
   source: annie.genai_ecomm_session_daily_summary_v_vw   # one row per session, from 2023-03-15
   copy_to: campaign_raw.browse_sessions_v1               # read each day once, build from the copy
   join: {from: cust_id, to: persona_labeling_scratch.idmap_pcid_all_v1.pg_cust_id}
-  drop_rows: [bot_excl_ind, sps_bot_ind, internal_sess_ind, exclude_session, bstc_dup_ind]
+  # All four are INT64 and never NULL. Drop a row when any is 1.
+  # bstc_dup_ind was in this list until 2026-12-16 and was wrong: it is a STRING of
+  # dates, not a flag. Measured on the website these four drop 30.3% of sessions; on
+  # the apps they drop nothing.
+  drop_rows: [bot_excl_ind, sps_bot_ind, internal_sess_ind, exclude_session]
+  tenants: [US_GLASS_CORESITE, US_GLASS_IOS, US_GLASS_ANDROID]  # not B2B, not PHOTOS
   lookbacks_days: [7, 28, 91, 365]
   identification_guard:
     app_share_as_feature: true    # app sessions ~93-96 in 100 identified, website ~22-28 in 100

@@ -77,3 +77,31 @@ Read its `README.md` first. Five SQL files, all reference only — nothing was r
 - A customer with no activity in the 364 days is not in the snapshot at all. Missing is
   not zero; last-year transitions read a missing row as tier 0.
 - These files read customer buckets 0-9 and 20-119. Keep those ranges.
+
+## Column traps, measured (added 2026-12-17 — read before writing SQL)
+
+You cannot check your own SQL if you have no BigQuery access. These were all measured.
+Each one fails silently, with no error message:
+
+- **`bstc_dup_ind` is not a flag.** It is a STRING of dates. Never filter on it.
+- **`checkout_ind` is a STRING** holding `'0'` and `'1'`. Write `= '1'`. The neighbouring
+  `a2c_ind` and `purchase_ind` are INT64 and take `= 1`.
+- **`agg_lvl` in `GENAI_CSD_ITEM_WITH_ORDERS` is always `'ITEM'`.** Filtering for
+  `'TOTAL'` matches nothing and builds an empty table without error.
+- **`window` is a real column name in six of our tables** and a BigQuery reserved word.
+  Write `` `window` ``. So are `group`, `rows` and `exists` elsewhere.
+- **`membership_wplus_end_ind` is not churn.** It was 1 for every active member.
+- **The browse bot filter removes 30.3% of website sessions and 0% of app sessions.**
+  Checking it on app data alone tells you it does nothing. It does not.
+- **94 plausible T52 column names do not exist.** `store_purchase_gmv_FOOD` is real;
+  `store_purchase_gmv_EBT` is not. Take names from the cards, never from the pattern.
+
+Proved rather than assumed:
+
+- `MOD(ABS(FARM_FINGERPRINT(CAST(customer_id AS STRING))), 1000)` reproduces the stored
+  `customer_bucket` exactly, on 135,328,828 rows, 0 mismatches.
+- Walmart+ state: paying = `membership_wplus_paid_status = '1. ACTIVE'`; trial = status
+  ACTIVE and paid status INACTIVE; lapsed = status INACTIVE and `prior_ind = 1`.
+
+Re-check anything here with `tools/verify_pack.py` and `tools/check_columns.py`.
+Full account in `VERIFICATION.md`.

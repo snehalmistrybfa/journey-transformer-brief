@@ -26,7 +26,8 @@ Always drop bot and internal rows first and record how many that removed:
       AND NOT COALESCE(sps_bot_ind, FALSE)
       AND NOT COALESCE(internal_sess_ind, FALSE)
       AND NOT COALESCE(exclude_session, FALSE)
-      AND NOT COALESCE(bstc_dup_ind, FALSE)
+      -- NOTE: bstc_dup_ind is NOT a flag. Measured 2026-12-16: it is a STRING holding
+      -- dates ('2026-11-01', 29 distinct values in one day). Never filter on it.
 
 Keep sessions with no `cust_id` out of the customer tables, but **count them**: they are
 most of the website traffic and the count is the honest denominator for coverage.

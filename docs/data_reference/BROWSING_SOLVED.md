@@ -1,3 +1,6 @@
+> **Superseded in part by `BROWSING_VERIFIED_20261216.md`.** That page was measured
+> against live BigQuery and corrects three claims made here. Read it first.
+
 # Browsing is solved: the Annie session view works (2026-12-16)
 
 **Checked against live BigQuery. This section wins over any other line in the brief.**
@@ -47,7 +50,8 @@ before relying on it). A date filter is required. Columns we can use as journey 
   `ref_domain`. **This is the campaign-click input we wanted** - an email or push click
   that started a session, without needing the CRM click table.
 - **Hygiene flags**: `bot_excl_ind`, `sps_bot_ind`, `internal_sess_ind`,
-  `exclude_session`, `bstc_dup_ind`. Filter these out, and say so in the recipe.
+  `exclude_session`. Filter these four out, and say so in the recipe.
+  (`bstc_dup_ind` was listed here and was wrong: it holds dates, not a flag.)
 
 ## What changes in the brief and the design
 
