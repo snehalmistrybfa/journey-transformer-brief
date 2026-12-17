@@ -28,6 +28,37 @@ The brief asks for something this folder is not:
 
 So: build the real thing. Use this to check yourself against.
 
+## Running it over all dates
+
+There are two drivers. `run.py` checks or builds one date range. `backfill.py` walks the
+whole window in chunks, which is what you want for a real build:
+
+    # measure, plan and check everything over all dates. Costs nothing, writes nothing.
+    ./pipeline/backfill_all_dates.sh check
+
+    # build for real, four chunks at a time
+    ./pipeline/backfill_all_dates.sh build 4
+
+Over the window in `pipeline.yaml` that is 46 chunks of 30 days per step. Every finished
+chunk is written to `backfill_state.tsv`, so a second run skips what already worked: it is
+safe to stop it and start it again. A chunk is written once; `--redo` replaces a range in
+one transaction instead of inserting it twice.
+
+`--measure` is worth running before any build. It dry-runs one chunk of each step and
+prints what a chunk really costs. That is how the byte caps in `pipeline.yaml` were set,
+and it immediately found one that was wrong: `item_day_demand` was capped at 60 GB from a
+one-day sample, but a 30-day chunk reads 310 GB, so the build would have stopped on its
+first chunk. Measured on 2026-12-17:
+
+| Step | A 30-day chunk reads | Cap now |
+|---|---|---|
+| `browse_sessions` | external, a dry run cannot see it | 700 GB |
+| `item_day_demand` | 310 GB | 450 GB |
+| `t52_snapshot_slim` | 439-457 GB per snapshot, 12 snapshots | 600 GB |
+| `label_next_purchase` | 8-12 GB | 40 GB |
+| `label_spend` | 6-24 GB | 40 GB |
+| `label_walmart_plus` | 0.9 GB | 20 GB |
+
 ## The parts worth taking
 
 Take the **facts**, not the files:

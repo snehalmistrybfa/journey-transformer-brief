@@ -1,8 +1,9 @@
 # Compiled Python. These were committed once by mistake; keep them out.
-__pycache__/
 *.pyc
+__pycache__/
 
-# Run logs, written by pipeline/run.py and experiments/run.py. One per machine, not
-# shared state, and they carry local paths.
+# What has been built and what has run. One per machine, not shared state, and they
+# carry local paths. The tables themselves are the record, and so is the guard's own log.
 pipeline/manifest.tsv
+pipeline/backfill_state.tsv
 runs/

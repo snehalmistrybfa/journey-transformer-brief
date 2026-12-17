@@ -85,6 +85,14 @@ thing. It must have:
   traced to a config in a run folder is not a result.
 - **A guard that refuses to start** anything reading buckets 10-19 or 160-179. Test it by
   planting a bad bucket range and checking it stops.
+- **Suggestions for what to run next, worked out from the results.** A command that reads
+  every finished run and says what the results call for: which arms are answered and should
+  stop, which earned a longer run, which won on one hold-out and must be tried on the
+  others before anyone believes it, and which two winners are worth combining because they
+  change different things. It prints a new arm as YAML for a person to paste; it never
+  edits the spec and never starts a run on its own. It must refuse to call a difference
+  inside the noise band a win, and it must say plainly when the noise band has not been
+  measured yet. `experiments/suggest.py` is our version — read it, then write yours.
 
 **6. A simulated-data generator, and it is what proves the other five work.**
 `docs/data_reference/simulator_spec.md` holds measured row counts, date ranges and gaps to
@@ -119,6 +127,12 @@ runs and whole date ranges, started together:
 Independent steps run at the same time; dependent ones wait. Every long job is resumable:
 killed halfway and restarted, it skips what finished and does not redo it. Every script
 prints what it is about to do, and `--plan` shows the work without starting it.
+
+**Measure before you build.** Add a mode that dry-runs one chunk of each step and prints
+what a chunk really costs, so the byte caps come from a measurement rather than a guess.
+Ours found a cap set from a one-day sample that was five times too small for a 30-day
+chunk: the backfill would have stopped on its first chunk. `pipeline/backfill.py` and
+`pipeline/backfill_all_dates.sh` show the shape, including the measured table.
 
 ## What is fixed, and what is yours
 

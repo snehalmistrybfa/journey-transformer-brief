@@ -56,7 +56,7 @@ steps:
     partition_by: event_dt
     cluster_by: [catlg_item_id]
     known_lag_days: 1
-    max_gb_per_chunk: 60
+    max_gb_per_chunk: 450      # 310 GB measured for Nov 2026, 30-day chunk
     note: >
       Per item per day: seen, clicked, added, bought, out of stock. No customer key,
       so no bucket rule applies. Feeds the item encoder.
@@ -147,7 +147,7 @@ steps:
     partition_by: anchor_date
     cluster_by: [customer_bucket, customer_id]
     windows_days: [14, 30]
-    max_gb_per_chunk: 600
+    max_gb_per_chunk: 40      # 8-12 GB measured, 30-day chunk
     enabled: true
 
   - name: label_stage_move
@@ -167,7 +167,7 @@ steps:
     reads: [campaign_raw.online_fulfilment_lines_with_health_v1]
     partition_by: anchor_date
     windows_days: [30, 91]
-    max_gb_per_chunk: 600
+    max_gb_per_chunk: 40      # 6-24 GB measured, 30-day chunk
     enabled: true
 
   - name: label_walmart_plus
@@ -178,7 +178,7 @@ steps:
     reads: [campaign_raw.customer_track_snapshot_v1]
     partition_by: anchor_date
     windows_days: [30, 91]
-    max_gb_per_chunk: 200
+    max_gb_per_chunk: 20      # 0.9 GB measured, 30-day chunk
     note: >
       A proxy, not a confirmed sign-up: the Walmart+ code list is still unconfirmed.
       Paid means INHOME_ACTV_PD_IND = 1 OR ACTV_PD_IND = 1. Never take MAX of the

@@ -109,6 +109,21 @@ than a top-up.
 And it exposed a trap: `membership_wplus_end_ind` was **1 for every active member**, so it
 does not mean the membership ended.
 
+## 5b. A sixth bug, found on 2026-12-17 by measuring the backfill
+
+The byte cap on `item_day_demand` was 60 GB, set from a one-day sample. A 30-day chunk of
+that table reads **310 GB**. The guard would have refused the very first chunk, so the
+whole-window build could never have started.
+
+It was found by adding `backfill.py --measure`, which dry-runs one chunk of every step and
+prints what it really costs. Dry runs are free, so there was no reason to guess. The same
+pass showed four other caps were far too generous (600 GB on label steps that read 6-24 GB),
+which is its own risk: a cap that high stops nothing. All six are now set from the
+measurement and carry the measured number as a comment.
+
+> A cap copied from a one-day sample is not a cap. Measure the chunk you are actually
+> going to run.
+
 ## 6. How to repeat all of it
 
 ```bash
@@ -140,3 +155,14 @@ Honest list, so nobody reads more into the above than it says:
   quotes them as stable.
 - `label_spend` dry-runs at 0.00 GB, which may mean its date range selects nothing. Worth
   a look before that step is run for real.
+
+```bash
+# what a 30-day chunk of each step really costs, before building anything
+python3 pipeline/backfill.py --measure --from 2026-11-01 --to 2026-11-30
+
+# every step over the whole window, writing nothing
+./pipeline/backfill_all_dates.sh check
+
+# what the finished experiments say to run next
+python3 experiments/suggest.py --yaml
+```

@@ -91,13 +91,14 @@ def fill(sql: str, params: dict[str, str]) -> str:
     return sql
 
 
-def call_guard(sql: str, step: str, mode: str, max_gb: int) -> tuple[bool, str, str]:
+def call_guard(sql: str, step: str, mode: str, max_gb: int,
+               extra: list[str] | None = None) -> tuple[bool, str, str]:
     fd, path = tempfile.mkstemp(suffix=".sql")
     with os.fdopen(fd, "w") as fh:
         fh.write(sql)
     try:
         cmd = [PY, TOOL, mode, path, "--step", step, "--worker", "claude-opus",
-               "--max-gb", str(max_gb)]
+               "--max-gb", str(max_gb)] + list(extra or [])
         p = subprocess.run(cmd, capture_output=True, text=True, timeout=7200)
         out = (p.stdout + p.stderr)
         gb = ""
@@ -112,8 +113,13 @@ def call_guard(sql: str, step: str, mode: str, max_gb: int) -> tuple[bool, str, 
         if mj:
             job = mj.group(1)
         ok = p.returncode == 0 and "REFUSED" not in out
-        tail = " | ".join(l.strip() for l in out.strip().splitlines()[-3:])
-        return ok, f"{gb}|{job}", tail[:300]
+        # Say why it failed, not whatever happened to be printed last. The guard's
+        # reason is a REFUSED or Error line, and a Google auth UserWarning is usually
+        # the last thing on stderr, so the plain tail hides the actual cause.
+        said = [l.strip() for l in out.strip().splitlines()
+                if re.search(r"REFUSED|Error|Traceback|denied|not found", l)]
+        tail = " | ".join(said or out.strip().splitlines()[-3:])
+        return ok, f"{gb}|{job}", tail[:400]
     finally:
         try:
             os.unlink(path)
